@@ -112,14 +112,15 @@ function renderBenchmark(){
     const note=document.createElement("p");note.className="fine-print";note.textContent="No FPS number will be invented for this card. Add a benchmark record for this exact GPU before displaying performance.";
     card.append(title,note);$("benchmark-status").textContent="No record";return;
   }
-  const value=document.createElement("div");value.className="benchmark-value";value.textContent=record.index[resolution].toFixed(1)+"%";
-  const label=document.createElement("div");label.className="benchmark-label";label.textContent="Relative raster GPU index · "+resolution+" Ultra";
+  const value=document.createElement("div");value.className="benchmark-value";value.textContent=record.geomeanFps[resolution].toFixed(1)+" FPS";
+  const label=document.createElement("div");label.className="benchmark-label";label.textContent="11-game geometric-mean result · "+resolution+" Ultra";
+  const relative=document.createElement("p");relative.className="benchmark-label";relative.textContent=record.index[resolution].toFixed(1)+"% of the RTX 5090 reference at this resolution";
   const meta=document.createElement("div");meta.className="benchmark-meta";
   [["Source date",benchmarkData.source.updated],["Reference GPU",benchmarkData.source.reference],["Test platform",benchmarkData.source.platform],["Test suite",benchmarkData.source.testSuite]].forEach(([key,val])=>{
     const box=document.createElement("div"),span=document.createElement("span"),strong=document.createElement("strong");
     span.textContent=key;strong.textContent=val;box.append(span,strong);meta.append(box);
   });
-  card.append(value,label,meta);
+  card.append(value,label,relative,meta);
   $("benchmark-status").textContent="Sourced GPU index";
 }
 function renderSummary(){
