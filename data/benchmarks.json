@@ -3,17 +3,19 @@
     "publisher": "Tom's Hardware",
     "page": "GPU Benchmarks Hierarchy 2026",
     "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
-    "updated": "18 November 2026",
-    "testSuite": "11 rasterization games; native rendering, no upscaling or frame generation",
+    "pageDateShown": "24 June 2026",
+    "retrieved": "9 December 2026",
+    "testSuite": "11 rasterization games; high/ultra settings depending on game; native rendering; no upscaling or frame generation",
+    "aggregation": "Geometric mean (equal weighting) across the 11 raster games",
     "resolutions": [
       "1080p Ultra",
       "1440p Ultra",
       "4K Ultra"
     ],
-    "reference": "GeForce RTX 5090 = 100%",
+    "reference": "GeForce RTX 5090 = 100% at each resolution",
     "platform": "AMD Ryzen 7 9800X3D; 32GB DDR5-6000 CL30",
-    "measure": "Relative GPU performance index, not FPS",
-    "note": "Published multi-game hierarchy data. It does not measure the selected complete PC build or an individual game."
+    "measure": "Per-suite geometric-mean FPS and relative GPU index; not per-game FPS or a prediction for a selected PC build",
+    "note": "GPU testbed result from the publisher's suite. A user's CPU, memory, game versions and settings may differ."
   },
   "records": [
     {
@@ -23,6 +25,11 @@
         "1080p": 62.2,
         "1440p": 54.5,
         "4k": 44.4
+      },
+      "geomeanFps": {
+        "1080p": 126.7,
+        "1440p": 91.2,
+        "4k": 49.2
       }
     },
     {
@@ -32,6 +39,11 @@
         "1080p": 58.1,
         "1440p": 50.7,
         "4k": 40.7
+      },
+      "geomeanFps": {
+        "1080p": 118.4,
+        "1440p": 84.7,
+        "4k": 45.1
       }
     },
     {
@@ -41,6 +53,11 @@
         "1080p": 79.3,
         "1440p": 73.1,
         "4k": 63.7
+      },
+      "geomeanFps": {
+        "1080p": 161.5,
+        "1440p": 122.3,
+        "4k": 70.6
       }
     }
   ]
