@@ -1,33 +1,50 @@
-# Data sourcing and accuracy policy
+# PCForge hardware data sourcing and accuracy policy
 
-## Indian component prices
+## Local hardware catalogue
 
-PCForge stores user-entered price observations locally in the browser. A record contains a selected catalogue item, INR amount, retailer, product URL and date checked. It is not a live feed and is not committed to the repository.
+`data/hardware.json` is a curated desktop PC catalogue covering CPU, GPU, motherboard, memory, storage, PSU, case and CPU cooler categories. Its purpose is to provide useful selectable models and compatibility metadata; it is not a complete global retail SKU export.
 
-Public Indian price-discovery references:
+Manufacturer sources are preferred for technical specifications. Records marked `manufacturer` link to model-level product specifications; records marked `manufacturer-family` link to a product-family specification page; records marked `India-catalogue-index` are discovery entries and require a manufacturer model page, exact SKU or support-list check before relying on all dimensions or compatibility fields.
 
-- [PCSpecs price tracker](https://pcspecs.in/price-tracker) and [collection methodology](https://pcspecs.in/methodology).
-- [PriceRig](https://pricerig.in/) and its [price report](https://pricerig.in/price-report).
-- [PC Part Hunt](https://pcparthunt.com/) and its [methodology](https://pcparthunt.com/methodology).
-- [PCPartsPicker India](https://cdn.pcpartspicker.in/parts/).
+GPU catalogue rows are GPU family/reference records aligned with the separate benchmark hierarchy. A board-partner card may have a different cooler, length, power limit, clock, connector layout or even memory variant. Do not treat reference-family data as the full physical specification of a retail card.
 
-These references are for users to inspect, not confirmed APIs or permission for PCForge to scrape. Before automated ingestion, verify and comply with current site terms, documented API availability, rate limits, attribution and caching permissions. Prefer authorised feeds or licensed datasets.
+## Indian product discovery
 
-For each future offer, retain exact model and manufacturer part number/SKU, seller, product URL, displayed INR price, stock state, capture timestamp, GST treatment where known, delivery/coupon exclusions where known, source attribution and product-match confidence. Do not silently reuse stale data as current. The retailer's checkout amount and availability are final.
+PCSpecs publishes indexed Indian hardware directories. Its directory pages show large and changing catalogue counts by category. PCForge links to these pages for additional discovery rather than copying their entire catalogue or using their prices as a live feed.
 
-## Gaming benchmarks
+- [Processors](https://pcspecs.in/hardwaredb/cpu)
+- [Graphics cards](https://pcspecs.in/hardwaredb/gpu)
+- [Motherboards](https://pcspecs.in/hardwaredb/motherboard)
+- [Memory](https://pcspecs.in/hardwaredb/memory)
+- [Storage](https://pcspecs.in/hardwaredb/storage)
+- [Power supplies](https://pcspecs.in/hardwaredb/psu)
+- [CPU coolers](https://pcspecs.in/hardwaredb/cooler)
+- [Cases](https://pcspecs.in/hardwaredb/case)
 
-The bundled records come from Tom's Hardware's [GPU Benchmarks Hierarchy 2026](https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html), last updated **18 November 2026**. The 2026 raster test suite comprises 11 games, and the FPS score is the geometric mean (equal weighting) of those titles. Tom's Hardware tests at 1080p, 1440p and 4K using a mix of high and ultra settings depending on the game. The raster table includes native-rendered results without upscaling or frame generation. The testbed uses an AMD Ryzen 7 9800X3D.
+These are external browsing links, not a documented API or permission to scrape. Before adding automated ingestion, verify the provider's current terms, documented API, rate limits, attribution and caching permissions. Prefer authorized or licensed data sources.
 
-The table reports suite-level geometric-mean FPS and relative percentages. The hierarchy lists 48 GPUs, and the bundled JSON includes those 48 raster results. These are published testbed measurements, not per-game FPS, not 1% lows and not a prediction for the user's selected CPU/GPU build. For source details and any subsequent revisions, consult the original article.
+## Price notes
 
-Future per-game records must identify the GPU, CPU/testbed, game and version, resolution, preset, ray-tracing status, upscaling/frame-generation settings, average FPS, 1% low, test date and source URL. Never turn a generic relative GPU index into individual game FPS. If a matching source record is absent, show no verified result.
+No prices are stored in the hardware catalogue. Users can add a manual price observation containing component ID, price in INR, retailer, product-page URL and date checked. Notes are stored in browser local storage and are not uploaded to GitHub. They are not live quotes. Always verify stock, exact SKU, shipping, GST treatment and final checkout price.
 
-## Data classifications
+## CPU and motherboard compatibility
 
-- `manual-observation`: manually entered price from a retailer page;
-- `published-benchmark`: measured result published by a named test source;
-- `live-api`: authorised, documented API response with timestamp and stock state;
-- `demo`: illustrative data only; never a purchase recommendation.
+Socket and memory-family checks are preliminary. The same socket can still require a specific BIOS version or CPU support list. Memory speed may depend on CPU memory controller, board layout, DIMM population and memory QVL. Users must check the board manufacturer's exact CPU support list, BIOS version and QVL.
 
-All UI labels must reflect the actual class, scope and freshness of the record.
+## Physical and electrical compatibility
+
+Case support for a motherboard form factor does not guarantee GPU length, radiator, cooler height or cable clearance. PSU wattage alone does not verify transient capacity, connector availability, quality or compatibility. Exact model-level dimensions and connector tables are required before marking these checks fully passed.
+
+## Benchmarks
+
+The benchmark dataset is separate from hardware specifications and price observations. A multi-game geometric-mean suite FPS is not per-game FPS and is not a prediction of a selected CPU/GPU build. Add per-game benchmark rows only when the exact test setup, game/version, resolution, preset, RT/upscaling state, average FPS, 1% low, test date and source URL are traceable.
+
+## Data labels
+
+- `manufacturer`: direct manufacturer model-level specification;
+- `manufacturer-family`: official product-family page; exact retail SKU may vary;
+- `India-catalogue-index`: Indian listing directory reference; exact manufacturer SKU must be checked;
+- `manual-observation`: user-entered price record;
+- `published-benchmark`: benchmark measurement published by a named testing source.
+
+Never present missing data as zero, compatible, in-stock or currently priced.
