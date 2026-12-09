@@ -1,0 +1,47 @@
+{
+  "source": {
+    "publisher": "Tom's Hardware",
+    "page": "GPU Benchmarks Hierarchy 2026",
+    "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+    "updated": "18 November 2026",
+    "testSuite": "11 rasterization games; native rendering, no upscaling or frame generation",
+    "resolutions": [
+      "1080p Ultra",
+      "1440p Ultra",
+      "4K Ultra"
+    ],
+    "reference": "GeForce RTX 5090 = 100%",
+    "platform": "AMD Ryzen 7 9800X3D; 32GB DDR5-6000 CL30",
+    "measure": "Relative GPU performance index, not FPS",
+    "note": "Published multi-game hierarchy data. It does not measure the selected complete PC build or an individual game."
+  },
+  "records": [
+    {
+      "gpuId": "rtx-4070-super",
+      "gpuName": "GeForce RTX 4070 SUPER",
+      "index": {
+        "1080p": 62.2,
+        "1440p": 54.5,
+        "4k": 44.4
+      }
+    },
+    {
+      "gpuId": "rx-7800-xt",
+      "gpuName": "Radeon RX 7800 XT",
+      "index": {
+        "1080p": 58.1,
+        "1440p": 50.7,
+        "4k": 40.7
+      }
+    },
+    {
+      "gpuId": "rx-7900-xtx",
+      "gpuName": "Radeon RX 7900 XTX",
+      "index": {
+        "1080p": 79.3,
+        "1440p": 73.1,
+        "4k": 63.7
+      }
+    }
+  ]
+}
