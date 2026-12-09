@@ -12,7 +12,7 @@ India-focused PC planning and component research prototype. Build a parts list, 
 - 8 RAM product/family records, 9 SSD/storage records, 8 power supplies, 8 cases and 8 CPU coolers.
 - Hardware search/filter by model, brand, SKU, socket and chipset.
 - Source link and source-quality label on each catalogue card.
-- Basic checks for CPU socket, CPU family, memory generation/capacity, case board form factor, cooler socket support and M.2 availability.
+- Basic checks for CPU socket, CPU family, memory generation/capacity, cooler socket support and M.2 availability; unknown case fit remains a warning until exact case specifications are added.
 
 ## Data files
 
