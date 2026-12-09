@@ -1,82 +1,84 @@
 # PCForge 2.0
 
-A browser-based PC building and gaming-performance planning tool focused on the Indian market.
+India-focused PC planning prototype: assemble a parts list, check basic compatibility, save retailer price observations, and view sourced GPU benchmark context.
 
-> **Data integrity notice:** The current application is a prototype. Its bundled component prices and FPS figures are sample/demo values, not live retailer quotes or verified game benchmarks. Do not use them as a purchasing recommendation.
+> **Accuracy first:** PCForge does not fetch live retailer prices and does not predict per-game FPS for arbitrary CPU/GPU combinations. Price observations are entered by the user. Performance figures appear only where a matching published benchmark record is included, and describe the publisher's GPU testbed rather than your complete PC.
 
-## Current capabilities
+## Current features
 
-- Select a CPU, GPU, memory kit and storage device.
-- Choose resolution and graphics preset.
-- View a prototype cost total and illustrative performance score.
-- Generate a random sample configuration.
-- View illustrative per-game FPS outputs.
+- CPU, GPU, motherboard platform, memory, storage, PSU, case and cooler selection.
+- Basic CPU socket and memory-generation compatibility checks.
+- Explicit warnings where validation requires exact model-level dimensions, connector maps, BIOS data or electrical specifications.
+- Manual component price observations in INR with retailer name, product URL and date checked.
+- Price notes saved only in the current browser using local storage.
+- A partial price subtotal that includes only selected components with a saved price note.
+- Sourced multi-game GPU benchmark context at 1080p, 1440p and 4K for three cards.
+- Responsive desktop and mobile layout.
 
-## Accuracy and limitations
+## Performance data: what the numbers mean
 
-The prototype uses fixed JavaScript arrays for hardware specifications and prices. It estimates FPS using a generic weighted CPU/GPU score and applies the same game multipliers to every build. It does not model a real game benchmark suite, 1% lows, CPU bottlenecks by game, memory speed/timings, power limits, thermals, drivers, upscaling, ray tracing, or frame generation.
+The bundled data is from Tom's Hardware's [GPU Benchmarks Hierarchy 2026](https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html), whose page currently displays **24 June 2026** as its last-updated date. Its rasterisation score is the geometric mean (equal weighting) of 11 games. Testing uses native rendering without upscaling or frame generation, at 1080p, 1440p and 4K, with a mix of high and ultra settings depending on the game. The latest testbed described by the publisher uses a Ryzen 7 9800X3D and 32GB DDR5-6000 CL30 memory.
 
-The current fixed INR 11,500 allowance for motherboard, PSU, case and cooler is not a component quote. The displayed total is therefore incomplete.
+PCForge displays the suite-level geometric-mean FPS and the relative index (RTX 5090 = 100%) for the three GPU records in `data/benchmarks.json`: RTX 4070 SUPER, RX 7800 XT and RX 7900 XTX. These are published results from the source test platform, not a prediction for a particular game or the selected PC build. No per-game FPS or 1% lows are invented. GPUs without a bundled record show no result.
 
-Until validated data sources are integrated, treat all figures as demo-only.
+Check the linked source for later revisions before relying on any benchmark record.
 
-## PCForge 2.0 roadmap
+## Indian component pricing
 
-1. Replace demo catalogue rows with sourced Indian component records. Store exact model/SKU, retailer, product URL, price in INR, stock status, capture timestamp and source attribution.
-2. Add an explicit price status: live, observed, manual or demo. Never describe cached/manual data as live.
-3. Build a benchmark dataset keyed by exact GPU, CPU, game, resolution, preset, API, upscaling and ray-tracing settings, test platform, average FPS, 1% low, source URL and test date.
-4. Display measured results separately from estimates. Where no matching benchmark exists, show 'No verified result' instead of inventing a number.
-5. Add compatibility validation for CPU socket, motherboard socket/chipset, memory generation, board form factor, case clearance, GPU length, PSU connectors and estimated system power.
-6. Add tests for price aggregation, compatibility rules, missing data and benchmark selection.
-7. Improve accessibility, mobile layout, error states and build export.
+PCForge does not currently integrate retailer APIs. Enter a price only after checking the exact product listing. Each manual note contains the selected catalogue part, INR price, retailer, product URL and date checked. Notes remain in this browser; they are not synced to GitHub.
 
-## Data sources and attribution
+The displayed total is a **known-price subtotal**, not a full build quote. It excludes parts without saved observations and may not include shipping, checkout changes, or other fees. Always verify availability, exact variant and final checkout price with the seller.
 
-Potential sources to evaluate before integration:
+Price discovery references:
 
-- [PCPartsPicker India](https://cdn.pcpartspicker.in/parts/)
-- [PriceRig](https://pricerig.in/)
-- [PC Part Hunt](https://pcparthunt.com/)
-- [PCSpecs price tracker](https://pcspecs.in/price-tracker)
-- [FPSHQ open datasets](https://fpshq.com/en/data/) - verify the current CC BY 4.0 attribution requirements before reuse.
-- [Tom's Hardware GPU hierarchy](https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html) - useful benchmark context; respect publisher terms.
+- [PCSpecs price tracker](https://pcspecs.in/price-tracker) and [collection methodology](https://pcspecs.in/methodology).
+- [PriceRig](https://pricerig.in/) and its [price report](https://pricerig.in/price-report).
+- [PC Part Hunt](https://pcparthunt.com/) and its [editorial methodology](https://pcparthunt.com/methodology).
 
-These are candidate references, not confirmed APIs or permission to scrape. Before integration, verify current terms, API availability, rate limits, attribution rules and permitted caching. Prefer official APIs, licensed datasets or manually curated source-linked records.
+These are external references, not authorised data feeds for PCForge. Automated integrations require documented API access or permission and must comply with current terms, attribution, rate limits and caching rules.
 
-## Running locally
+## Run locally
 
-No build step is required for the current single-file prototype.
-
-1. Clone or download the repository.
-2. Open index.html in a modern browser.
-3. Select components and try the simulation.
-
-For a local development server, use VS Code Live Server or run:
+The benchmark catalogue is loaded with `fetch()`, so serve the project over HTTP rather than opening `index.html` via `file://`.
 
 ```bash
+git clone https://github.com/Shesha-007/PCForge2.git
+cd PCForge2
 python -m http.server 8000
 ```
 
-Then open http://localhost:8000.
+Open [http://localhost:8000](http://localhost:8000).
 
-## Current repository structure
+## Repository structure
 
 ```text
 PCForge2/
 ├── index.html
-└── README.md
+├── styles.css
+├── app.js
+├── data/
+│   └── benchmarks.json
+└── docs/
+    └── data-sourcing.md
 ```
 
-This describes the current repository, not the proposed future architecture.
+## Roadmap
 
-## Contribution principles
+1. Expand the catalogue with exact manufacturer part numbers and validated specifications.
+2. Integrate retailer prices only through authorised feeds; retain capture time, seller, stock and exact SKU matching.
+3. Add source-backed per-game test records with CPU/testbed, game version, preset, RT/upscaling state, average FPS, 1% low, date and URL.
+4. Improve compatibility checks for BIOS support, chipset, form factor, cooler/radiator fit, GPU length, PSU connectors and power headroom.
+5. Add automated tests for price freshness, partial totals, compatibility and benchmark selection.
+6. Add build export and optional server-backed synchronisation.
 
-- Keep source URLs and timestamps with external data.
-- Do not invent prices, availability or FPS values.
-- Label estimated outputs and show their methodology.
-- Keep retailer data separate from benchmark data.
-- Add tests when calculation or compatibility logic changes.
+## Data integrity rules
+
+- Never label manual or cached records as live.
+- Never convert generic GPU scores into invented per-game FPS.
+- Display source, test setup, date and scope for benchmark records.
+- Treat missing data as unknown, not as compatible or zero.
+- Keep retailer price observations separate from benchmark measurements.
 
 ## License
 
-No license is currently declared. Do not assume the code is open for reuse until a license is added by the repository owner.
+No license is currently declared. Add a license before inviting external reuse or redistribution.
