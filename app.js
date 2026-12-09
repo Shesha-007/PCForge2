@@ -116,7 +116,7 @@ function renderBenchmark(){
   const label=document.createElement("div");label.className="benchmark-label";label.textContent="11-game geometric-mean result · "+resolution+" Ultra";
   const relative=document.createElement("p");relative.className="benchmark-label";relative.textContent=record.index[resolution].toFixed(1)+"% of the RTX 5090 reference at this resolution";
   const meta=document.createElement("div");meta.className="benchmark-meta";
-  [["Source date",benchmarkData.source.updated],["Reference GPU",benchmarkData.source.reference],["Test platform",benchmarkData.source.platform],["Test suite",benchmarkData.source.testSuite]].forEach(([key,val])=>{
+  [["Source page date",benchmarkData.source.pageDateShown],["Data checked",benchmarkData.source.retrieved],["Reference GPU",benchmarkData.source.reference],["Test platform",benchmarkData.source.platform],["Test suite",benchmarkData.source.testSuite]].forEach(([key,val])=>{
     const box=document.createElement("div"),span=document.createElement("span"),strong=document.createElement("strong");
     span.textContent=key;strong.textContent=val;box.append(span,strong);meta.append(box);
   });
