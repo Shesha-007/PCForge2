@@ -1,0 +1,696 @@
+{
+  "source": {
+    "publisher": "Tom's Hardware",
+    "page": "GPU Benchmarks Hierarchy 2026",
+    "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+    "pageDateShown": "18 November 2026",
+    "retrieved": "9 December 2026",
+    "testSuite": "11 rasterization games in the 2026 raster suite; hierarchy covers 48 GPUs across 19 tests including ray-tracing titles",
+    "aggregation": "Geometric mean (equal weighting) of the 11 raster games",
+    "rendering": "Native resolution; no upscaling or frame generation included in the raster table",
+    "settings": "A mix of high and ultra settings depending on the game",
+    "resolutions": [
+      "1080p Ultra",
+      "1440p Ultra",
+      "4K Ultra"
+    ],
+    "reference": "GeForce RTX 5090 is the top reference; each resolution column is reported as a relative index and suite FPS",
+    "platform": "AMD Ryzen 7 9800X3D testbed",
+    "measure": "Raster test-suite geometric-mean FPS and relative index, not per-game FPS or a prediction for a selected full PC build",
+    "note": "The publisher's testbed results. A user's CPU, memory, game versions and settings may differ."
+  },
+  "records": [
+    {
+      "gpuId": "rtx-5090",
+      "gpuName": "NVIDIA GeForce RTX 5090",
+      "index": {
+        "1080p": 100,
+        "1440p": 100,
+        "4k": 100
+      },
+      "geomeanFps": {
+        "1080p": 203.8,
+        "1440p": 167.3,
+        "4k": 110.8
+      }
+    },
+    {
+      "gpuId": "rtx-4090",
+      "gpuName": "NVIDIA GeForce RTX 4090",
+      "index": {
+        "1080p": 90.1,
+        "1440p": 85.7,
+        "4k": 80.4
+      },
+      "geomeanFps": {
+        "1080p": 183.6,
+        "1440p": 143.4,
+        "4k": 89.1
+      }
+    },
+    {
+      "gpuId": "rtx-5080",
+      "gpuName": "NVIDIA GeForce RTX 5080",
+      "index": {
+        "1080p": 81.9,
+        "1440p": 76.7,
+        "4k": 69.8
+      },
+      "geomeanFps": {
+        "1080p": 166.9,
+        "1440p": 128.3,
+        "4k": 77.4
+      }
+    },
+    {
+      "gpuId": "rx-7900-xtx",
+      "gpuName": "AMD Radeon RX 7900 XTX",
+      "index": {
+        "1080p": 79.3,
+        "1440p": 73.1,
+        "4k": 63.7
+      },
+      "geomeanFps": {
+        "1080p": 161.5,
+        "1440p": 122.3,
+        "4k": 70.6
+      }
+    },
+    {
+      "gpuId": "rtx-4080-super",
+      "gpuName": "NVIDIA GeForce RTX 4080 SUPER",
+      "index": {
+        "1080p": 78,
+        "1440p": 70.9,
+        "4k": 62.6
+      },
+      "geomeanFps": {
+        "1080p": 158.9,
+        "1440p": 118.6,
+        "4k": 69.4
+      }
+    },
+    {
+      "gpuId": "rtx-4080",
+      "gpuName": "NVIDIA GeForce RTX 4080",
+      "index": {
+        "1080p": 77.2,
+        "1440p": 70.3,
+        "4k": 60.9
+      },
+      "geomeanFps": {
+        "1080p": 157.3,
+        "1440p": 117.5,
+        "4k": 67.5
+      }
+    },
+    {
+      "gpuId": "rtx-5070-ti",
+      "gpuName": "NVIDIA GeForce RTX 5070 Ti",
+      "index": {
+        "1080p": 76.2,
+        "1440p": 69.8,
+        "4k": 61.9
+      },
+      "geomeanFps": {
+        "1080p": 155.4,
+        "1440p": 116.8,
+        "4k": 68.6
+      }
+    },
+    {
+      "gpuId": "rx-9070-xt",
+      "gpuName": "AMD Radeon RX 9070 XT",
+      "index": {
+        "1080p": 76.9,
+        "1440p": 69.7,
+        "4k": 59.4
+      },
+      "geomeanFps": {
+        "1080p": 156.6,
+        "1440p": 116.5,
+        "4k": 65.8
+      }
+    },
+    {
+      "gpuId": "rx-7900-xt",
+      "gpuName": "AMD Radeon RX 7900 XT",
+      "index": {
+        "1080p": 71.3,
+        "1440p": 64.6,
+        "4k": 54
+      },
+      "geomeanFps": {
+        "1080p": 145.4,
+        "1440p": 108,
+        "4k": 59.8
+      }
+    },
+    {
+      "gpuId": "rtx-4070-ti-super",
+      "gpuName": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "index": {
+        "1080p": 69.3,
+        "1440p": 62.1,
+        "4k": 52.8
+      },
+      "geomeanFps": {
+        "1080p": 141.2,
+        "1440p": 104,
+        "4k": 58.5
+      }
+    },
+    {
+      "gpuId": "rx-9070",
+      "gpuName": "AMD Radeon RX 9070",
+      "index": {
+        "1080p": 69.1,
+        "1440p": 62.1,
+        "4k": 52.1
+      },
+      "geomeanFps": {
+        "1080p": 140.9,
+        "1440p": 104,
+        "4k": 57.7
+      }
+    },
+    {
+      "gpuId": "rtx-3090-ti",
+      "gpuName": "NVIDIA GeForce RTX 3090 Ti",
+      "index": {
+        "1080p": 64.7,
+        "1440p": 59.7,
+        "4k": 53.5
+      },
+      "geomeanFps": {
+        "1080p": 131.7,
+        "1440p": 99.9,
+        "4k": 59.3
+      }
+    },
+    {
+      "gpuId": "rtx-4070-ti",
+      "gpuName": "NVIDIA GeForce RTX 4070 Ti",
+      "index": {
+        "1080p": 66.3,
+        "1440p": 58.6,
+        "4k": 48.6
+      },
+      "geomeanFps": {
+        "1080p": 135.1,
+        "1440p": 97.9,
+        "4k": 53.9
+      }
+    },
+    {
+      "gpuId": "rtx-5070",
+      "gpuName": "NVIDIA GeForce RTX 5070",
+      "index": {
+        "1080p": 65.1,
+        "1440p": 57.6,
+        "4k": 49
+      },
+      "geomeanFps": {
+        "1080p": 132.6,
+        "1440p": 96.4,
+        "4k": 54.3
+      }
+    },
+    {
+      "gpuId": "rtx-3090",
+      "gpuName": "NVIDIA GeForce RTX 3090",
+      "index": {
+        "1080p": 60.3,
+        "1440p": 54.7,
+        "4k": 47.9
+      },
+      "geomeanFps": {
+        "1080p": 122.9,
+        "1440p": 91.5,
+        "4k": 53.1
+      }
+    },
+    {
+      "gpuId": "rtx-4070-super",
+      "gpuName": "NVIDIA GeForce RTX 4070 SUPER",
+      "index": {
+        "1080p": 62.2,
+        "1440p": 54.5,
+        "4k": 44.4
+      },
+      "geomeanFps": {
+        "1080p": 126.7,
+        "1440p": 91.2,
+        "4k": 49.2
+      }
+    },
+    {
+      "gpuId": "rx-6950-xt",
+      "gpuName": "AMD Radeon RX 6950 XT",
+      "index": {
+        "1080p": 60.5,
+        "1440p": 53.5,
+        "4k": 43.6
+      },
+      "geomeanFps": {
+        "1080p": 123.3,
+        "1440p": 89.5,
+        "4k": 48.3
+      }
+    },
+    {
+      "gpuId": "rtx-3080-ti",
+      "gpuName": "NVIDIA GeForce RTX 3080 Ti",
+      "index": {
+        "1080p": 58.7,
+        "1440p": 53.3,
+        "4k": 46
+      },
+      "geomeanFps": {
+        "1080p": 119.6,
+        "1440p": 89.1,
+        "4k": 51
+      }
+    },
+    {
+      "gpuId": "rx-9070-gre",
+      "gpuName": "AMD Radeon RX 9070 GRE",
+      "index": {
+        "1080p": 59.2,
+        "1440p": 51.8,
+        "4k": 41.8
+      },
+      "geomeanFps": {
+        "1080p": 120.6,
+        "1440p": 86.6,
+        "4k": 46.3
+      }
+    },
+    {
+      "gpuId": "rx-7800-xt",
+      "gpuName": "AMD Radeon RX 7800 XT",
+      "index": {
+        "1080p": 58.1,
+        "1440p": 50.7,
+        "4k": 40.7
+      },
+      "geomeanFps": {
+        "1080p": 118.4,
+        "1440p": 84.7,
+        "4k": 45.1
+      }
+    },
+    {
+      "gpuId": "rx-6900-xt",
+      "gpuName": "AMD Radeon RX 6900 XT",
+      "index": {
+        "1080p": 57.4,
+        "1440p": 50.2,
+        "4k": 40.5
+      },
+      "geomeanFps": {
+        "1080p": 117.1,
+        "1440p": 83.9,
+        "4k": 44.9
+      }
+    },
+    {
+      "gpuId": "rtx-3080",
+      "gpuName": "NVIDIA GeForce RTX 3080",
+      "index": {
+        "1080p": 54.8,
+        "1440p": 49,
+        "4k": 39.6
+      },
+      "geomeanFps": {
+        "1080p": 111.6,
+        "1440p": 82,
+        "4k": 43.9
+      }
+    },
+    {
+      "gpuId": "rx-6800-xt",
+      "gpuName": "AMD Radeon RX 6800 XT",
+      "index": {
+        "1080p": 54.9,
+        "1440p": 47.6,
+        "4k": 38.1
+      },
+      "geomeanFps": {
+        "1080p": 111.8,
+        "1440p": 79.6,
+        "4k": 42.2
+      }
+    },
+    {
+      "gpuId": "rtx-4070",
+      "gpuName": "NVIDIA GeForce RTX 4070",
+      "index": {
+        "1080p": 54.7,
+        "1440p": 46.5,
+        "4k": 37.2
+      },
+      "geomeanFps": {
+        "1080p": 111.5,
+        "1440p": 77.8,
+        "4k": 41.3
+      }
+    },
+    {
+      "gpuId": "rtx-5060-ti-16gb",
+      "gpuName": "NVIDIA GeForce RTX 5060 Ti 16GB",
+      "index": {
+        "1080p": 51.6,
+        "1440p": 43.9,
+        "4k": 36.3
+      },
+      "geomeanFps": {
+        "1080p": 105.2,
+        "1440p": 73.4,
+        "4k": 40.2
+      }
+    },
+    {
+      "gpuId": "rx-7700-xt",
+      "gpuName": "AMD Radeon RX 7700 XT",
+      "index": {
+        "1080p": 50.5,
+        "1440p": 43.4,
+        "4k": 34.3
+      },
+      "geomeanFps": {
+        "1080p": 102.9,
+        "1440p": 72.7,
+        "4k": 38
+      }
+    },
+    {
+      "gpuId": "rx-9060-xt-16gb",
+      "gpuName": "AMD Radeon RX 9060 XT 16GB",
+      "index": {
+        "1080p": 48.2,
+        "1440p": 40.2,
+        "4k": 31.7
+      },
+      "geomeanFps": {
+        "1080p": 98.3,
+        "1440p": 67.3,
+        "4k": 35.2
+      }
+    },
+    {
+      "gpuId": "rtx-5060-ti-8gb",
+      "gpuName": "NVIDIA GeForce RTX 5060 Ti 8GB",
+      "index": {
+        "1080p": 49.3,
+        "1440p": 41,
+        "4k": 25.4
+      },
+      "geomeanFps": {
+        "1080p": 100.4,
+        "1440p": 68.6,
+        "4k": 28.1
+      }
+    },
+    {
+      "gpuId": "rtx-3070-ti",
+      "gpuName": "NVIDIA GeForce RTX 3070 Ti",
+      "index": {
+        "1080p": 46.4,
+        "1440p": 40,
+        "4k": 23.5
+      },
+      "geomeanFps": {
+        "1080p": 94.6,
+        "1440p": 66.9,
+        "4k": 26
+      }
+    },
+    {
+      "gpuId": "rx-9060-xt-8gb",
+      "gpuName": "AMD Radeon RX 9060 XT 8GB",
+      "index": {
+        "1080p": 45.7,
+        "1440p": 37.3,
+        "4k": 26.8
+      },
+      "geomeanFps": {
+        "1080p": 93.2,
+        "1440p": 62.5,
+        "4k": 29.7
+      }
+    },
+    {
+      "gpuId": "rtx-4060-ti-16gb",
+      "gpuName": "NVIDIA GeForce RTX 4060 Ti 16GB",
+      "index": {
+        "1080p": 43.8,
+        "1440p": 36.2,
+        "4k": 28.2
+      },
+      "geomeanFps": {
+        "1080p": 89.3,
+        "1440p": 60.5,
+        "4k": 31.3
+      }
+    },
+    {
+      "gpuId": "rx-7600-xt",
+      "gpuName": "AMD Radeon RX 7600 XT",
+      "index": {
+        "1080p": 50.1,
+        "1440p": 30,
+        "4k": 23.1
+      },
+      "geomeanFps": {
+        "1080p": 102.1,
+        "1440p": 50.2,
+        "4k": 25.5
+      }
+    },
+    {
+      "gpuId": "rtx-3070",
+      "gpuName": "NVIDIA GeForce RTX 3070",
+      "index": {
+        "1080p": 42.8,
+        "1440p": 34.8,
+        "4k": 23.6
+      },
+      "geomeanFps": {
+        "1080p": 87.2,
+        "1440p": 58.2,
+        "4k": 26.2
+      }
+    },
+    {
+      "gpuId": "rtx-4060-ti-8gb",
+      "gpuName": "NVIDIA GeForce RTX 4060 Ti 8GB",
+      "index": {
+        "1080p": 43.2,
+        "1440p": 35.2,
+        "4k": 21.5
+      },
+      "geomeanFps": {
+        "1080p": 88,
+        "1440p": 58.9,
+        "4k": 23.9
+      }
+    },
+    {
+      "gpuId": "rx-6750-xt",
+      "gpuName": "AMD Radeon RX 6750 XT",
+      "index": {
+        "1080p": 40.8,
+        "1440p": 34.4,
+        "4k": 26.7
+      },
+      "geomeanFps": {
+        "1080p": 83.2,
+        "1440p": 57.6,
+        "4k": 29.6
+      }
+    },
+    {
+      "gpuId": "rtx-5060",
+      "gpuName": "NVIDIA GeForce RTX 5060",
+      "index": {
+        "1080p": 43.4,
+        "1440p": 35.8,
+        "4k": 19.6
+      },
+      "geomeanFps": {
+        "1080p": 88.5,
+        "1440p": 59.8,
+        "4k": 21.8
+      }
+    },
+    {
+      "gpuId": "rx-6700-xt",
+      "gpuName": "AMD Radeon RX 6700 XT",
+      "index": {
+        "1080p": 38.9,
+        "1440p": 32.5,
+        "4k": 25.3
+      },
+      "geomeanFps": {
+        "1080p": 79.2,
+        "1440p": 54.3,
+        "4k": 28
+      }
+    },
+    {
+      "gpuId": "arc-b580",
+      "gpuName": "Intel Arc B580",
+      "index": {
+        "1080p": 35.1,
+        "1440p": 30.3,
+        "4k": 24.9
+      },
+      "geomeanFps": {
+        "1080p": 71.5,
+        "1440p": 50.7,
+        "4k": 27.6
+      }
+    },
+    {
+      "gpuId": "rtx-3060-ti",
+      "gpuName": "NVIDIA GeForce RTX 3060 Ti",
+      "index": {
+        "1080p": 36.4,
+        "1440p": 30.5,
+        "4k": 17.5
+      },
+      "geomeanFps": {
+        "1080p": 74.2,
+        "1440p": 51,
+        "4k": 19.4
+      }
+    },
+    {
+      "gpuId": "rtx-4060",
+      "gpuName": "NVIDIA GeForce RTX 4060",
+      "index": {
+        "1080p": 35.1,
+        "1440p": 28.4,
+        "4k": 15.7
+      },
+      "geomeanFps": {
+        "1080p": 71.5,
+        "1440p": 47.6,
+        "4k": 17.4
+      }
+    },
+    {
+      "gpuId": "rx-7600",
+      "gpuName": "AMD Radeon RX 7600",
+      "index": {
+        "1080p": 34.3,
+        "1440p": 27.2,
+        "4k": 16.6
+      },
+      "geomeanFps": {
+        "1080p": 69.9,
+        "1440p": 45.4,
+        "4k": 18.4
+      }
+    },
+    {
+      "gpuId": "rtx-5050",
+      "gpuName": "NVIDIA GeForce RTX 5050",
+      "index": {
+        "1080p": 34,
+        "1440p": 27.1,
+        "4k": 15.4
+      },
+      "geomeanFps": {
+        "1080p": 69.3,
+        "1440p": 45.2,
+        "4k": 17
+      }
+    },
+    {
+      "gpuId": "arc-b570",
+      "gpuName": "Intel Arc B570",
+      "index": {
+        "1080p": 31.1,
+        "1440p": 26.5,
+        "4k": 17.7
+      },
+      "geomeanFps": {
+        "1080p": 63.5,
+        "1440p": 44.3,
+        "4k": 19.6
+      }
+    },
+    {
+      "gpuId": "rtx-3060-12gb",
+      "gpuName": "NVIDIA GeForce RTX 3060 12GB",
+      "index": {
+        "1080p": 30.2,
+        "1440p": 25,
+        "4k": 20
+      },
+      "geomeanFps": {
+        "1080p": 61.5,
+        "1440p": 41.9,
+        "4k": 22.2
+      }
+    },
+    {
+      "gpuId": "rx-6650-xt",
+      "gpuName": "AMD Radeon RX 6650 XT",
+      "index": {
+        "1080p": 31.5,
+        "1440p": 22.7,
+        "4k": 17.1
+      },
+      "geomeanFps": {
+        "1080p": 64.3,
+        "1440p": 38,
+        "4k": 19
+      }
+    },
+    {
+      "gpuId": "rx-6600-xt",
+      "gpuName": "AMD Radeon RX 6600 XT",
+      "index": {
+        "1080p": 30.8,
+        "1440p": 24.3,
+        "4k": 15.6
+      },
+      "geomeanFps": {
+        "1080p": 62.7,
+        "1440p": 40.7,
+        "4k": 17.3
+      }
+    },
+    {
+      "gpuId": "rx-6600",
+      "gpuName": "AMD Radeon RX 6600",
+      "index": {
+        "1080p": 25.5,
+        "1440p": 14.9,
+        "4k": 13.1
+      },
+      "geomeanFps": {
+        "1080p": 51.9,
+        "1440p": 24.8,
+        "4k": 14.5
+      }
+    },
+    {
+      "gpuId": "rtx-3050",
+      "gpuName": "NVIDIA GeForce RTX 3050",
+      "index": {
+        "1080p": 21.9,
+        "1440p": 17.8,
+        "4k": 11.4
+      },
+      "geomeanFps": {
+        "1080p": 44.6,
+        "1440p": 29.8,
+        "4k": 12.6
+      }
+    }
+  ]
+}
