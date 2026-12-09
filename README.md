@@ -10,6 +10,7 @@ India-focused PC planning and component research prototype. Build a parts list, 
 - 48 GPU family records aligned with the bundled GPU benchmark hierarchy.
 - 15 motherboard records across AM4, AM5, LGA1700 and LGA1851.
 - 8 RAM product/family records, 9 SSD/storage records, 8 power supplies, 8 cases and 8 CPU coolers.
+- **158 curated records total** across the eight categories. The linked PCSpecs India directory separately displays 8,454 indexed listings at the 9 December 2026 snapshot (counts change); those external listings are not copied into this project's local database.
 - Hardware search/filter by model, brand, SKU, socket and chipset.
 - Source link and source-quality label on each catalogue card.
 - Basic checks for CPU socket, CPU family, memory generation/capacity, cooler socket support and M.2 availability; unknown case fit remains a warning until exact case specifications are added.
