@@ -238,7 +238,7 @@ function resetBuild(){
   $("cpu").value="r5-5600";
   $("gpu").value="rtx-4070-super";
   $("motherboard").value="asrock-b550m-hdv";
-  $("memory").value="kingston-fury-beast-ddr4-32";
+  $("memory").value="kingston-fury-beast-ddr4-32gb";
   $("storage").value="crucial-p3plus-1tb";
   $("psu").value="corsair-rm750e-atx31";
   $("case").value="msi-100r-pano";
