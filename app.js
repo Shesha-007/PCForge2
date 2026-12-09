@@ -213,7 +213,7 @@ function renderHardwareBrowser(){
   const links=$("hardware-directory-links");
   links.replaceChildren(...hardwareDatabase.directories.map(entry=>{
     const link=document.createElement("a");link.href=entry.url;link.target="_blank";link.rel="noopener noreferrer";
-    link.textContent=entry.label+" ↗";return link;
+    link.textContent=entry.label+" ("+Number(entry.indexedItems||0).toLocaleString("en-IN")+" indexed) ↗";return link;
   }));
 }
 function renderAll(){
