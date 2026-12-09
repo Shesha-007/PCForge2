@@ -7,13 +7,10 @@ const $=id=>document.getElementById(id);
 const getPart=type=>CATALOG[type].find(part=>part.id===$(type).value);
 const allParts=()=>Object.entries(CATALOG).flatMap(([type,parts])=>parts.map(part=>({...part,type})));
 const money=value=>new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(value);
-let benchmarkData=null;
-
 function fillSelect(type){
   const select=$(type);
   select.replaceChildren(...CATALOG[type].map(part=>{const option=document.createElement("option");option.value=part.id;option.textContent=part.name;return option;}));
 }
-Object.keys(CATALOG).forEach(fillSelect);
 
 function loadPrices(){
   try{const value=JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]");return Array.isArray(value)?value:[];}
@@ -238,9 +235,16 @@ function toast(message){
   window.clearTimeout(toast.timer);toast.timer=window.setTimeout(()=>node.classList.remove("show"),2300);
 }
 function resetBuild(){
-  $("cpu").value="r5-5600";$("gpu").value="rtx-4070-super";$("motherboard").value="am4-ddr4";$("memory").value="32-ddr4";
-  $("storage").value="1tb-nvme";$("psu").value="750w";$("case").value="atx-case";$("cooler").value="tower-air";
-  $("resolution").value="1080p";renderAll();
+  $("cpu").value="r5-5600";
+  $("gpu").value="rtx-4070-super";
+  $("motherboard").value="asrock-b550m-hdv";
+  $("memory").value="kingston-fury-beast-ddr4-32";
+  $("storage").value="crucial-p3plus-1tb";
+  $("psu").value="corsair-rm750e-atx31";
+  $("case").value="msi-100r-pano";
+  $("cooler").value="deepcool-ak620";
+  $("resolution").value="1080p";
+  renderAll();
 }
 function randomBuild(){
   const cpu=CATALOG.cpu[Math.floor(Math.random()*CATALOG.cpu.length)];
