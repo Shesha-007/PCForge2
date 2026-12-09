@@ -2,34 +2,31 @@
 
 ## Indian component prices
 
-PCForge 2.0 stores user-entered price observations locally in the browser. Each record includes a component selection, price in INR, retailer name, product URL and date checked. The displayed build subtotal is explicitly partial and includes only selected components with a saved observation.
+PCForge stores user-entered price observations locally in the browser. A record contains a selected catalogue item, INR amount, retailer, product URL and date checked. It is not a live feed and is not committed to the repository.
 
-Potential Indian price discovery references:
+Public Indian price-discovery references:
 
-- [PCSpecs price tracker](https://pcspecs.in/price-tracker) publishes price observations for Indian retailers and describes its sourcing and stock validation in its [methodology](https://pcspecs.in/methodology).
-- [PC Part Hunt](https://pcparthunt.com/) publishes Indian retailer comparisons and explains its collection approach in its [editorial methodology](https://pcparthunt.com/methodology).
-- [PriceRig](https://pricerig.in/) publishes Indian seller listings, stock observations and price history.
-- [PCPartsPicker India](https://cdn.pcpartspicker.in/parts/) is another catalogue reference.
+- [PCSpecs price tracker](https://pcspecs.in/price-tracker) and [collection methodology](https://pcspecs.in/methodology). PCSpecs describes its use of retailer catalogue feeds and page checks, in-stock filtering, product-variant matching and offer freshness rules.
+- [PriceRig](https://pricerig.in/) and its [price report](https://pricerig.in/price-report). PriceRig publishes tracked listings and comparison snapshots; its report explains that the observed sample is not the entire market.
+- [PC Part Hunt](https://pcparthunt.com/) and its [editorial methodology](https://pcparthunt.com/methodology). It describes the Indian stores it checks, price/stock freshness, matching rules and limitations.
 
-These are discovery references, not confirmed APIs or permission to scrape. Before automated ingestion, obtain permission or verify documented API terms, rate limits, attribution and caching rules. Use licensed or documented feeds where possible.
+These references are for users to inspect, not confirmed APIs or permission for PCForge to scrape. Before automated ingestion, verify and comply with current site terms, documented API availability, rate limits, attribution and caching permissions. Prefer authorised feeds or licensed datasets.
 
-For each future offer, keep exact model and SKU, seller, exact product URL, displayed price in INR, stock status, capture timestamp, GST treatment where known, delivery/coupon exclusions, and source attribution. Never present a stale price as current. The retailer checkout amount is the final price to verify.
+For each future offer, retain exact model and manufacturer part number/SKU, seller, product URL, displayed INR price, stock state, capture timestamp, GST treatment where known, delivery/coupon exclusions where known, source attribution and product-match confidence. Do not silently reuse stale data as current. The retailer's checkout amount and availability are final.
 
-## Gaming benchmark data
+## Gaming benchmarks
 
-The initial bundled reference comes from Tom's Hardware's [GPU Benchmarks Hierarchy 2026](https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html), updated 18 November 2026.
+The bundled records come from Tom's Hardware's [GPU Benchmarks Hierarchy 2026](https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html). The page displays **24 June 2026** as its last-updated date. The raster score is the geometric mean (equal weighting) of 11 games. It is native rendering without upscaling or frame generation, across 1080p, 1440p and 4K using a mix of high and ultra settings depending on the game. The latest described testbed uses an AMD Ryzen 7 9800X3D and 32GB DDR5-6000 CL30.
 
-The listed figures are multi-game relative raster performance indices at native resolution and Ultra settings. The suite comprises 11 rasterization games; the GeForce RTX 5090 is the 100% reference. Tom's Hardware describes a Ryzen 7 9800X3D test platform with 32GB DDR5-6000 CL30 memory.
+The bundled records cover GeForce RTX 4070 SUPER, Radeon RX 7800 XT and Radeon RX 7900 XTX. Each record contains suite-level geometric-mean FPS and a relative percentage using the GeForce RTX 5090 as the 100% reference. These are published testbed measurements, not per-game FPS or a prediction for the user's selected CPU/GPU build. The app currently does not show per-game FPS or 1% lows.
 
-These percentages are not FPS and are not a measurement of the selected CPU/GPU combination. PCForge shows them only as GPU benchmark context.
-
-For per-game FPS, require an identifiable published result with exact GPU, CPU or testbed, game/version, resolution, preset, ray-tracing status, upscaling/frame-generation status, average FPS, 1% low, test date and source URL. Do not turn a generic score into FPS using arbitrary multipliers. If no matching source exists, show no FPS result.
+Future per-game records must identify the GPU, CPU/testbed, game and version, resolution, preset, ray-tracing status, upscaling/frame-generation settings, average FPS, 1% low, test date and source URL. Never turn a generic relative GPU index into individual game FPS. If a matching source record is absent, show no verified result.
 
 ## Data classifications
 
-- `manual-observation`: entered by the user from a retailer page;
-- `published-benchmark`: published measured test from a named source;
-- `live-api`: authorized documented API with timestamp and stock state;
-- `demo`: illustrative data only, never a purchase recommendation.
+- `manual-observation`: manually entered price from a retailer page;
+- `published-benchmark`: measured result published by a named test source;
+- `live-api`: authorised, documented API response with timestamp and stock state;
+- `demo`: illustrative data only; never a purchase recommendation.
 
-The UI must accurately disclose the class and freshness of every displayed record.
+All UI labels must reflect the actual class, scope and freshness of the record.
