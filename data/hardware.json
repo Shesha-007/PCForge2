@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-09",
   "coverage": {
     "title": "PCForge curated desktop hardware catalogue",
-    "note": "This is a curated compatibility/building catalogue, not an exhaustive list of every worldwide retail SKU. It includes desktop product families and selected exact model/SKU records. Board-partner GPU variants, RAM revisions, regional PSU revisions and BIOS-specific CPU support must be checked against the manufacturer's exact product page.",
+    "note": "This is a curated compatibility/building catalogue, not an exhaustive list of every worldwide retail SKU. It includes desktop product families and selected exact model/SKU records. Board-partner GPU variants, RAM revisions, regional PSU revisions and BIOS-specific CPU support must be checked against the manufacturer's exact product page. Unknown case board formats and cooler mounting kits are intentionally left unverified.",
     "prices": "No static prices are stored in the hardware database. Add a dated manual observation in the Price notes section, or check the linked Indian listing index.",
     "sources": "Manufacturer pages are preferred for technical specifications. India catalogue index entries are discovery leads only and are clearly marked for exact-SKU verification.",
     "benchmarkNote": "GPU family records are linked to the separate benchmark reference database. Their suite FPS results are testbed context, not per-game predictions."
@@ -448,7 +448,7 @@
         "threads": 32,
         "maxBoostGHz": 4.9,
         "tdpW": 105,
-        "integratedGraphics": true,
+        "integratedGraphics": false,
         "memoryGenerations": [
           "DDR4"
         ],
@@ -466,7 +466,7 @@
         "threads": 24,
         "maxBoostGHz": 4.8,
         "tdpW": 105,
-        "integratedGraphics": true,
+        "integratedGraphics": false,
         "memoryGenerations": [
           "DDR4"
         ],
@@ -484,7 +484,7 @@
         "threads": 16,
         "maxBoostGHz": 4.5,
         "tdpW": 105,
-        "integratedGraphics": true,
+        "integratedGraphics": false,
         "memoryGenerations": [
           "DDR4"
         ],
@@ -502,7 +502,7 @@
         "threads": 16,
         "maxBoostGHz": 4.1,
         "tdpW": 105,
-        "integratedGraphics": true,
+        "integratedGraphics": false,
         "memoryGenerations": [
           "DDR4"
         ],
@@ -556,7 +556,7 @@
         "threads": 12,
         "maxBoostGHz": 4.6,
         "tdpW": 65,
-        "integratedGraphics": true,
+        "integratedGraphics": false,
         "memoryGenerations": [
           "DDR4"
         ],
@@ -641,7 +641,7 @@
         "name": "Intel Core Ultra 7 270K Plus",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 24,
         "threads": 24,
         "maxBoostGHz": 5.5,
@@ -659,7 +659,7 @@
         "name": "Intel Core Ultra 5 250K Plus",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 18,
         "threads": 18,
         "maxBoostGHz": 5.3,
@@ -677,7 +677,7 @@
         "name": "Intel Core Ultra 5 250KF Plus",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 18,
         "threads": 18,
         "maxBoostGHz": 5.3,
@@ -695,7 +695,7 @@
         "name": "Intel Core Ultra 9 285K",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 24,
         "threads": 24,
         "maxBoostGHz": 5.7,
@@ -713,7 +713,7 @@
         "name": "Intel Core Ultra 7 265K",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 20,
         "threads": 20,
         "maxBoostGHz": 5.5,
@@ -731,7 +731,7 @@
         "name": "Intel Core Ultra 7 265KF",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 20,
         "threads": 20,
         "maxBoostGHz": 5.5,
@@ -749,7 +749,7 @@
         "name": "Intel Core Ultra 5 245K",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 14,
         "threads": 14,
         "maxBoostGHz": 5.2,
@@ -767,7 +767,7 @@
         "name": "Intel Core Ultra 5 245KF",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 14,
         "threads": 14,
         "maxBoostGHz": 5.2,
@@ -785,7 +785,7 @@
         "name": "Intel Core Ultra 9 285",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 24,
         "threads": 24,
         "maxBoostGHz": 5.6,
@@ -803,7 +803,7 @@
         "name": "Intel Core Ultra 7 265",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 20,
         "threads": 20,
         "maxBoostGHz": 5.3,
@@ -821,7 +821,7 @@
         "name": "Intel Core Ultra 7 265F",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 20,
         "threads": 20,
         "maxBoostGHz": 5.3,
@@ -839,7 +839,7 @@
         "name": "Intel Core Ultra 5 245",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 14,
         "threads": 14,
         "maxBoostGHz": 5.1,
@@ -857,7 +857,7 @@
         "name": "Intel Core Ultra 5 235",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 14,
         "threads": 14,
         "maxBoostGHz": 5,
@@ -875,7 +875,7 @@
         "name": "Intel Core Ultra 5 225",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 10,
         "threads": 10,
         "maxBoostGHz": 4.9,
@@ -893,7 +893,7 @@
         "name": "Intel Core Ultra 5 225F",
         "brand": "Intel",
         "socket": "LGA1851",
-        "platformFamily": "Core Ultra Series 2",
+        "platformFamily": "Intel Core Ultra Series 2",
         "cores": 10,
         "threads": 10,
         "maxBoostGHz": 4.9,
@@ -2153,121 +2153,88 @@
         "name": "MSI 100R Pano",
         "brand": "MSI",
         "caseType": "Mid tower",
-        "boardFormats": [
-          "ATX",
-          "Micro-ATX",
-          "Mini-ITX"
-        ],
+        "boardFormats": null,
         "maxGpuLengthMm": null,
         "sourceUrl": "https://pcspecs.in/hardwaredb/case",
         "sourceType": "India-catalogue-index",
-        "specStatus": "Catalogue listing; exact GPU clearance depends on case revision and installed fans/radiator."
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
       },
       {
         "id": "corsair-5000t",
         "name": "Corsair 5000T Mid-Tower",
         "brand": "Corsair",
         "caseType": "Mid tower",
-        "boardFormats": [
-          "ATX",
-          "Micro-ATX",
-          "Mini-ITX"
-        ],
+        "boardFormats": null,
         "maxGpuLengthMm": null,
         "sourceUrl": "https://pcspecs.in/hardwaredb/case",
         "sourceType": "India-catalogue-index",
-        "specStatus": "Catalogue listing; verify exact dimensions and clearance with Corsair."
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
       },
       {
         "id": "aerocool-cronus-argb",
         "name": "AeroCool Cronus ARGB E-ATX",
         "brand": "AeroCool",
         "caseType": "Mid tower",
-        "boardFormats": [
-          "E-ATX",
-          "ATX",
-          "Micro-ATX",
-          "Mini-ITX"
-        ],
+        "boardFormats": null,
         "maxGpuLengthMm": null,
         "sourceUrl": "https://pcspecs.in/hardwaredb/case",
         "sourceType": "India-catalogue-index",
-        "specStatus": "Catalogue listing; verify exact GPU/radiator clearance."
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
       },
       {
         "id": "aerocool-cylon-rgb",
         "name": "AeroCool Cylon RGB ATX",
         "brand": "AeroCool",
         "caseType": "Mid tower",
-        "boardFormats": [
-          "ATX",
-          "Micro-ATX",
-          "Mini-ITX"
-        ],
+        "boardFormats": null,
         "maxGpuLengthMm": null,
         "sourceUrl": "https://pcspecs.in/hardwaredb/case",
         "sourceType": "India-catalogue-index",
-        "specStatus": "Catalogue listing; check exact card length and cooler height limits."
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
       },
       {
         "id": "cougar-airface-180-argb",
         "name": "Cougar Airface 180 ARGB",
         "brand": "Cougar",
         "caseType": "Mid tower",
-        "boardFormats": [
-          "ATX",
-          "Micro-ATX",
-          "Mini-ITX"
-        ],
+        "boardFormats": null,
         "maxGpuLengthMm": null,
         "sourceUrl": "https://pcspecs.in/hardwaredb/case",
         "sourceType": "India-catalogue-index",
-        "specStatus": "Catalogue listing; verify exact revision and clearance."
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
       },
       {
         "id": "ant-esports-205-mini-6f",
         "name": "Ant Esports 205 Mini 6F",
         "brand": "Ant Esports",
         "caseType": "Mini tower",
-        "boardFormats": [
-          "Micro-ATX",
-          "Mini-ITX"
-        ],
+        "boardFormats": null,
         "maxGpuLengthMm": null,
         "sourceUrl": "https://pcspecs.in/hardwaredb/case",
         "sourceType": "India-catalogue-index",
-        "specStatus": "Catalogue listing; confirm exact card length and cooling clearance."
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
       },
       {
         "id": "ant-esports-511-air-5f",
         "name": "Ant Esports 511 Air 5F ARGB",
         "brand": "Ant Esports",
         "caseType": "Mid tower",
-        "boardFormats": [
-          "E-ATX",
-          "ATX",
-          "Micro-ATX",
-          "Mini-ITX"
-        ],
+        "boardFormats": null,
         "maxGpuLengthMm": null,
         "sourceUrl": "https://pcspecs.in/hardwaredb/case",
         "sourceType": "India-catalogue-index",
-        "specStatus": "Catalogue listing; verify exact GPU/cooler clearance."
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
       },
       {
         "id": "ant-esports-621-c3-argb",
         "name": "Ant Esports 621 C3 ARGB",
         "brand": "Ant Esports",
         "caseType": "Mid tower",
-        "boardFormats": [
-          "ATX",
-          "Micro-ATX",
-          "Mini-ITX"
-        ],
+        "boardFormats": null,
         "maxGpuLengthMm": null,
         "sourceUrl": "https://pcspecs.in/hardwaredb/case",
         "sourceType": "India-catalogue-index",
-        "specStatus": "Catalogue listing; verify exact GPU/cooler clearance."
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
       }
     ],
     "cooler": [
@@ -2356,12 +2323,11 @@
         "supportedSockets": [
           "AM4",
           "AM5",
-          "LGA1700",
-          "LGA1851"
+          "LGA1700"
         ],
         "sourceUrl": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK620/2021/13067.shtml",
         "sourceType": "manufacturer-family",
-        "specStatus": "Verify the exact retail package includes the required mounting kit, especially on newer sockets."
+        "specStatus": "Manufacturer product family; confirm the exact package includes the mounting kit for the intended motherboard socket. LGA1851 support is not assumed."
       },
       {
         "id": "thermalright-peerless-assassin-120-se",
