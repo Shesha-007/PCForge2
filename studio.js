@@ -3,12 +3,10 @@ import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 
 const $ = (id) => document.getElementById(id);
-const API_URL = "https://opengpubenchmarks.com/api/v1/gpus.json";
 const state = {
   renderer: null, scene: null, camera: null, controls: null, rig: null,
   exploded: false, soloPart: null, parts: [], partMap: Object.create(null), fans: [],
   particleField: null, gpuTest: false, gpuStart: 0, gpuFrames: [], lastFrame: 0,
-  gpuData: null, games: [], selectedGpu: null,
   cameraGoal: null, targetGoal: null
 };
 
@@ -537,7 +535,6 @@ function updateViewerText() {
     case: "viewer-case-name", cooler: "viewer-cooler-name"
   };
   Object.keys(ids).forEach((key) => text(ids[key], selectedOption(key) || "Select component"));
-  text("game-selected-gpu-name", selectedOption("gpu") || "Select GPU in PC Builder");
   if(state.soloPart){
     const names={fans:"Case fans"};
     const chosen=selectedOption(state.soloPart)||names[state.soloPart]||"Component";
@@ -603,169 +600,6 @@ async function runCpuTest() {
   text("cpu-bench-status", "Completed · JavaScript throughput, one browser thread");
   button.disabled = false;
 }
-function normalName(value) {
-  return String(value || "").toLowerCase()
-    .replace(/\b(nvidia|amd|geforce|radeon|graphics|card|desktop|founders|edition|gaming|video|gpu)\b/g, " ")
-    .replace(/\b\d+\s?gb\b/g, " ")
-    .replace(/[^a-z0-9]+/g, " ").trim().replace(/\s+/g, " ");
-}
-function safeHtml(value) {
-  return String(value == null ? "" : value).replace(/[&<>"']/g, function (c) {
-    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-  });
-}
-function gameSummaries(gpu) {
-  const official = Array.isArray(gpu?.official?.game_summaries) ? gpu.official.game_summaries : [];
-  const community = Array.isArray(gpu?.community?.game_summaries) ? gpu.community.game_summaries : [];
-  return official.concat(community).filter((record) =>
-    record && record.benchmark_type === "game" && record.game_type !== "synthetic" &&
-    record.synthetic !== true && Number(record.avg_fps ?? record.metrics?.avg_fps) > 0
-  );
-}
-function findGpu(data, partName, partId) {
-  const target = normalName(partName);
-  const candidates = (data.gpus || []).filter((gpu) => {
-    const name = normalName(gpu?.identity?.name || gpu?.name || "");
-    return name && (name === target || name.startsWith(target + " ") || target.startsWith(name + " "));
-  });
-  const idVram = String(partId || "").match(/(?:^|-)(\d+)gb(?:-|$)/i);
-  const wantedVram = idVram ? Number(idVram[1]) : null;
-  candidates.sort((a, b) => {
-    const aVram = Number(a?.memory?.capacity_gb || 0);
-    const bVram = Number(b?.memory?.capacity_gb || 0);
-    const aMatch = wantedVram && aVram === wantedVram ? 1 : 0;
-    const bMatch = wantedVram && bVram === wantedVram ? 1 : 0;
-    const aRuns = Number(a?.official?.run_count || 0) + Number(a?.community?.run_count || 0);
-    const bRuns = Number(b?.official?.run_count || 0) + Number(b?.community?.run_count || 0);
-    return (bMatch - aMatch) || (bRuns - aRuns);
-  });
-  return candidates[0] || null;
-}
-async function loadGameData() {
-  if (state.gpuData) return state.gpuData;
-  text("game-data-status", "LOADING PUBLISHED RESULTS");
-  try {
-    const response = await fetch(API_URL, { cache: "no-cache" });
-    if (!response.ok) throw new Error("HTTP " + response.status);
-    const data = await response.json();
-    if (!Array.isArray(data.gpus)) throw new Error("Invalid GPU data feed");
-    state.gpuData = data;
-    const date = data?._source?.generated_at ? new Date(data._source.generated_at).toLocaleDateString("en-IN") : "date not provided";
-    text("game-data-status", "DATASET UPDATED " + date.toUpperCase());
-    return data;
-  } catch (error) {
-    console.error("Game FPS data unavailable:", error);
-    text("game-data-status", "SOURCE UNAVAILABLE");
-    showGameMessage("Published benchmark data could not be loaded.", "Check the internet connection and reopen this section. No FPS values are fabricated.");
-    throw error;
-  }
-}
-function showGameMessage(title, description) {
-  const panel = $("game-result");
-  panel.innerHTML = '<div class="game-empty"><span class="game-empty-icon">▹</span><strong>' + safeHtml(title) + '</strong><p>' + safeHtml(description || "") + '</p></div>';
-}
-function selectedGameRecords() {
-  return state.games.filter((record) => {
-    const resolution = String(record.resolution || record.metrics?.resolution || "").toLowerCase();
-    const preset = String(record.graphics_preset || record.metrics?.graphics_preset || "").toLowerCase();
-    return record.game_id === $("game-select").value &&
-      resolution === $("game-resolution").value.toLowerCase() &&
-      preset === $("game-preset").value.toLowerCase();
-  });
-}
-function fillPresets() {
-  const game = $("game-select").value;
-  const resolution = $("game-resolution").value;
-  const presets = Array.from(new Set(state.games.filter((r) =>
-    r.game_id === game && String(r.resolution || r.metrics?.resolution || "").toLowerCase() === resolution.toLowerCase()
-  ).map((r) => r.graphics_preset || r.metrics?.graphics_preset).filter(Boolean))).sort();
-  const select = $("game-preset");
-  select.replaceChildren();
-  presets.forEach((preset) => select.add(new Option(preset, preset)));
-  select.disabled = !presets.length;
-  if (presets.includes("High")) select.value = "High";
-  else if (presets.length) select.selectedIndex = 0;
-}
-function valueRange(record, mainKey, rangeKey) {
-  const range = record[rangeKey] || record.metrics?.[rangeKey];
-  const value = Number(record[mainKey] ?? record.metrics?.[mainKey]);
-  if (Array.isArray(range) && range.length === 2) {
-    const low = Math.min(Number(range[0]), Number(range[1]));
-    const high = Math.max(Number(range[0]), Number(range[1]));
-    if (Number.isFinite(low) && Number.isFinite(high) && Math.abs(high - low) > 0.1) return Math.round(low) + "–" + Math.round(high) + " FPS";
-  }
-  return Number.isFinite(value) ? Math.round(value) + " FPS" : "Not reported";
-}
-function renderGame() {
-  const records = selectedGameRecords();
-  if (!records.length) {
-    showGameMessage("No matching measured game run.", "Try another resolution or preset. Pixetronics does not estimate or invent missing game results.");
-    return;
-  }
-  records.sort((a, b) => {
-    const official = Number(b.source === "official") - Number(a.source === "official");
-    return official || Number(b.run_count || 1) - Number(a.run_count || 1) || String(b.date || "").localeCompare(String(a.date || ""));
-  });
-  const r = records[0];
-  const average = valueRange(r, "avg_fps", "avg_fps_range");
-  const low = valueRange(r, "p1_low", "p1_low_range");
-  const details = [
-    ["Test CPU", r.testbench_name || r.cpu || "Not listed"],
-    ["Preset", r.graphics_preset || ""],
-    ["Upscaling", r.upscaling || "Not listed"],
-    ["Test date", r.date || "Not provided"],
-    ["Result type", r.source === "community" ? "Community result" : "Official result"],
-    ["GPU tested", r.gpu_name || state.selectedGpu?.identity?.name || ""]
-  ];
-  const detailHtml = details.map((item) => '<div><span>' + safeHtml(item[0]) + '</span><strong>' + safeHtml(item[1]) + '</strong></div>').join("");
-  $("game-result").innerHTML =
-    '<div class="game-result-card">' +
-      '<div class="game-result-primary"><span>Published average FPS</span><strong>' + safeHtml(average.replace(" FPS", "")) + '</strong><small>' + safeHtml(r.game || "Selected game") + ' · ' + safeHtml(r.resolution || "") + '</small></div>' +
-      '<div class="game-metric"><span>1% low</span><strong>' + safeHtml(low) + '</strong></div>' +
-      '<div class="game-metric"><span>Recorded runs</span><strong>' + Number(r.run_count || 1).toLocaleString("en-IN") + '</strong></div>' +
-      '<div class="game-result-details">' + detailHtml + '</div>' +
-    '</div><p class="game-warning">Measured on the source test PC. This is not a live reading from your device or an exact prediction for your selected full build.</p>';
-}
-function refreshGpu() {
-  const gpuSelect = $("gpu");
-  const name = selectedOption("gpu");
-  text("game-selected-gpu-name", name || "Select GPU in PC Builder");
-  if (!state.gpuData || !name) return;
-  const record = findGpu(state.gpuData, name, gpuSelect?.value);
-  state.selectedGpu = record;
-  state.games = record ? gameSummaries(record) : [];
-  const select = $("game-select");
-  const names = new Map();
-  state.games.forEach((item) => { if (item.game_id && !names.has(item.game_id)) names.set(item.game_id, item.game || item.game_id); });
-  const ids = Array.from(names.keys()).sort((a, b) => names.get(a).localeCompare(names.get(b)));
-  select.replaceChildren();
-  ids.forEach((id) => select.add(new Option(names.get(id), id)));
-  select.disabled = !ids.length;
-  $("game-resolution").disabled = !ids.length;
-  if (!record) {
-    $("game-preset").replaceChildren(new Option("No matching GPU data", ""));
-    $("game-preset").disabled = true;
-    showGameMessage("No direct GPU match was found.", "The selected family is not mapped to a source test model. Choose another GPU; we will not substitute another model's score.");
-    return;
-  }
-  if (!ids.length) {
-    $("game-preset").replaceChildren(new Option("No published game runs", ""));
-    $("game-preset").disabled = true;
-    showGameMessage("No game runs are published for this GPU.", "The source may add results later.");
-    return;
-  }
-  select.selectedIndex = 0;
-  fillPresets();
-  renderGame();
-}
-async function openGameExplorer() {
-  try {
-    await loadGameData();
-    refreshGpu();
-  } catch (_) {
-    // The status panel already explains the error and keeps the rest of the page usable.
-  }
-}
 function initMenu() {
   const links = Array.from(document.querySelectorAll(".sidebar-nav a[href^='#']"));
   const targets = links.map((link) => $(link.hash.slice(1))).filter(Boolean);
@@ -778,7 +612,6 @@ function initMenu() {
   }
   links.forEach((link) => {
     link.addEventListener("click", () => {
-      if (link.hash === "#game-fps") openGameExplorer();
       if (link.hash === "#studio3d") updateViewerText();
     });
   });
@@ -789,23 +622,16 @@ function initBuildIntegration() {
   form.addEventListener("change", (event) => {
     if (event.target && event.target.tagName === "SELECT") {
       updateViewerText();
-      if (event.target.id === "gpu" && state.gpuData) refreshGpu();
     }
   });
   const observer = new MutationObserver(updateViewerText);
   observer.observe(form, { childList: true, subtree: true });
   updateViewerText();
 }
-function initGameControls() {
-  $("game-select")?.addEventListener("change", () => { fillPresets(); renderGame(); });
-  $("game-resolution")?.addEventListener("change", () => { fillPresets(); renderGame(); });
-  $("game-preset")?.addEventListener("change", renderGame);
-}
 function init() {
   init3D();
   initMenu();
   initBuildIntegration();
-  initGameControls();
   $("run-gpu-bench")?.addEventListener("click", startGpuTest);
   $("run-cpu-bench")?.addEventListener("click", runCpuTest);
   window.addEventListener("beforeunload", () => {
