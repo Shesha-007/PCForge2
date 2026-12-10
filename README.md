@@ -1,6 +1,6 @@
 # Pixetronics — PC Building & Hardware Intelligence
 
-India-focused PC planning and component research prototype. Build a parts list, check basic platform compatibility, browse a curated desktop hardware catalogue, save manual retailer price observations, and view source-linked GPU benchmark context.
+India-focused PC planning and component research prototype. Build a parts list, check basic platform compatibility, inspect a detailed 3D PC and its individual components, browse a curated desktop hardware catalogue, and view source-linked GPU game benchmark context.
 
 > **Scope note:** “Complete” here means all eight major desktop build categories are represented in a structured local catalogue. The local dataset is curated rather than exhaustive of every global or regional retail SKU. The linked Indian listing directories contain much larger, changing catalogues. Exact variant, BIOS, dimensions and stock details must be checked against the selected product page.
 
@@ -19,13 +19,14 @@ India-focused PC planning and component research prototype. Build a parts list, 
 
 - `data/hardware.json` — curated hardware catalogue and category directory links.
 - `data/benchmarks.json` — separate published GPU benchmark reference dataset.
-- `app.js` — catalogue loading, searching, build summary, compatibility checks and manual price notes.
+- `app.js` — catalogue loading, searching, build summary and compatibility checks.
+- `studio.js` — interactive Three.js component viewer, Game FPS explorer and browser Bench Lab.
 - `docs/data-sourcing.md` — provenance, limitations and data rules.
 
 ## Accuracy and data integrity
 
-- No static retail prices are stored in `hardware.json` because prices and availability change frequently.
-- Manual INR price notes are saved in the current browser only; they are not live prices or synced to GitHub.
+- Price tracking and manual price-entry controls have intentionally been removed from the current interface.
+- No retail prices or live stock values are shown in this version.
 - Manufacturer-sourced records are labelled separately from Indian catalogue discovery entries that need exact model/SKU verification.
 - GPU entries identify reference GPU families, not every board-partner graphics card. Board-partner dimensions, power limit, boost and connectors can differ.
 - CPU socket checks are preliminary. Always check motherboard CPU support lists, BIOS version and memory QVL.
@@ -62,7 +63,7 @@ Open `http://localhost:8000`.
 ## Future work
 
 1. Add more exact SKU variants for motherboards, memory kits, SSDs, PSUs, cases and coolers.
-2. Add authorized retailer price feeds only after checking terms, rate limits, API access and caching rights.
+2. Add licensed, exact manufacturer GLB/GLTF assets for more product-accurate component visualisation.
 3. Add exact per-game benchmark records and 1% lows from traceable test sources.
 4. Add board-partner GPU size/power/connector checks and more exact CPU BIOS/QVL support.
 5. Add automated unit tests and browser end-to-end tests.
@@ -74,7 +75,8 @@ No repository license is currently declared. Add a license before inviting exter
 ## Pixetronics Performance Studio
 
 The Studio workspace adds:
-- A Three.js interactive stylised PC model with orbit, zoom, reset and exploded-view controls.
+- A Three.js interactive PC model with orbit, zoom, reset, exploded-view controls, detailed case internals, motherboard slots and heatsinks, GPU fans/heatsink, RAM, NVMe storage, PSU grille, and dual-tower CPU cooler.
+- Individual inspection mode for the case, motherboard, CPU, GPU, RAM, NVMe SSD, PSU, CPU cooler and case fans.
 - A Game FPS explorer that fetches published per-game benchmark records from Open GPU Benchmarks when the user opens that section. Matching is by GPU model family; only records available for the selected GPU/game/resolution/preset are displayed.
 - A browser 3D rendering test that measures this tab's render loop, plus a single-thread JavaScript calculation-throughput test.
 
@@ -83,7 +85,7 @@ The Studio workspace adds:
 - Published game FPS values are measurements from the source test systems, not live telemetry from the visitor's computer and not guaranteed predictions for a custom full build.
 - Browser tests measure the current browser/device workload only. They do not measure native game FPS, CPU/GPU temperature, power, clock speed or utilisation.
 - True live telemetry from a running game would require an optional desktop companion application installed and running on the user's computer.
-- The 3D case is a stylised visualiser, not an exact manufacturer CAD model. Verify exact part dimensions and SKU fit separately.
+- The 3D parts are detailed representative models, not exact manufacturer CAD files. Exact product shapes, dimensions and fit require licensed model assets or manufacturer CAD files for each specific SKU.
 - The Open GPU Benchmarks feed is an external source and may be unavailable, change schema or update on its own schedule. Pixetronics displays the feed's reported generation date where supplied.
 
 ### Benchmark attribution
