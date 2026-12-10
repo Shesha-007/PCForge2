@@ -434,6 +434,7 @@ function init3D(){
     text("pc3d-status","");
     $("pc3d-status")?.classList.add("hidden");
     $("viewer-reset")?.addEventListener("click",reset3D);
+    $("viewer-all")?.addEventListener("click",()=>focusModelPart("all"));
     $("viewer-explode")?.addEventListener("click",toggleExplode);
     document.querySelectorAll("[data-model-part]").forEach((button)=>{
       button.addEventListener("click",()=>focusModelPart(button.dataset.modelPart));
@@ -471,11 +472,14 @@ function focusModelPart(key){
   state.targetGoal=profile.target.clone();
   state.cameraGoal=profile.target.clone().add(direction.multiplyScalar(profile.distance));
   if(state.controls)state.controls.autoRotate=true;
-  text("viewer-selection-label",fullBuild?"Full PC build":({
+  const genericLabel=fullBuild?"Full PC build":({
     motherboard:"Motherboard close-up",cpu:"CPU package close-up",gpu:"Graphics card close-up",
     memory:"Memory module close-up",storage:"NVMe drive close-up",psu:"Power supply close-up",
     cooler:"CPU cooler close-up",case:"PC chassis close-up",fans:"Case fan close-up"
-  }[key]||"Component inspection"));
+  }[key]||"Component inspection");
+  const configuredName=fullBuild?"":selectedOption(key);
+  text("viewer-selection-label",configuredName?configuredName+" · isolated 3D view":genericLabel);
+  text("stage-focus-label",fullBuild?"FULL SYSTEM VIEW":(key.toUpperCase()+" · ISOLATED COMPONENT"));
   document.querySelectorAll("[data-model-part]").forEach((button)=>{
     const active=button.dataset.modelPart===key;
     button.classList.toggle("active",active);
@@ -533,6 +537,10 @@ function updateViewerText() {
   };
   Object.keys(ids).forEach((key) => text(ids[key], selectedOption(key) || "Select component"));
   text("game-selected-gpu-name", selectedOption("gpu") || "Select GPU in PC Builder");
+  if(state.soloPart){
+    const chosen=selectedOption(state.soloPart);
+    text("viewer-selection-label",chosen?chosen+" · isolated 3D view":"Component close-up");
+  }
 }
 function startGpuTest() {
   if (!state.renderer || !state.particleField) {
