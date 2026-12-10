@@ -1,0 +1,2350 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-09",
+  "coverage": {
+    "title": "PCForge curated desktop hardware catalogue",
+    "note": "This is a curated compatibility/building catalogue, not an exhaustive list of every worldwide retail SKU. It includes desktop product families and selected exact model/SKU records. Board-partner GPU variants, RAM revisions, regional PSU revisions and BIOS-specific CPU support must be checked against the manufacturer's exact product page. Unknown case board formats and cooler mounting kits are intentionally left unverified.",
+    "prices": "No static prices are stored in the hardware database. Add a dated manual observation in the Price notes section, or check the linked Indian listing index.",
+    "sources": "Manufacturer pages are preferred for technical specifications. India catalogue index entries are discovery leads only and are clearly marked for exact-SKU verification.",
+    "benchmarkNote": "GPU family records are linked to the separate benchmark reference database. Their suite FPS results are testbed context, not per-game predictions."
+  },
+  "directories": [
+    {
+      "category": "cpu",
+      "label": "Processors",
+      "url": "https://pcspecs.in/hardwaredb/cpu",
+      "indexedItems": 432
+    },
+    {
+      "category": "gpu",
+      "label": "Graphics cards",
+      "url": "https://pcspecs.in/hardwaredb/gpu",
+      "indexedItems": 1077
+    },
+    {
+      "category": "motherboard",
+      "label": "Motherboards",
+      "url": "https://pcspecs.in/hardwaredb/motherboard",
+      "indexedItems": 997
+    },
+    {
+      "category": "memory",
+      "label": "Memory / RAM",
+      "url": "https://pcspecs.in/hardwaredb/memory",
+      "indexedItems": 1126
+    },
+    {
+      "category": "storage",
+      "label": "Storage",
+      "url": "https://pcspecs.in/hardwaredb/storage",
+      "indexedItems": 985
+    },
+    {
+      "category": "psu",
+      "label": "Power supplies",
+      "url": "https://pcspecs.in/hardwaredb/psu",
+      "indexedItems": 750
+    },
+    {
+      "category": "cooler",
+      "label": "CPU coolers",
+      "url": "https://pcspecs.in/hardwaredb/cooler",
+      "indexedItems": 1239
+    },
+    {
+      "category": "case",
+      "label": "Cases / cabinets",
+      "url": "https://pcspecs.in/hardwaredb/case",
+      "indexedItems": 1848
+    }
+  ],
+  "categories": {
+    "cpu": [
+      {
+        "id": "r9-9950x3d2",
+        "name": "AMD Ryzen 9 9950X3D2 Dual Edition",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 16,
+        "threads": 32,
+        "maxBoostGHz": 5.6,
+        "tdpW": 200,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r9-9950x3d",
+        "name": "AMD Ryzen 9 9950X3D",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 16,
+        "threads": 32,
+        "maxBoostGHz": 5.7,
+        "tdpW": 170,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r9-9950x",
+        "name": "AMD Ryzen 9 9950X",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 16,
+        "threads": 32,
+        "maxBoostGHz": 5.7,
+        "tdpW": 170,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r9-9900x3d",
+        "name": "AMD Ryzen 9 9900X3D",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 12,
+        "threads": 24,
+        "maxBoostGHz": 5.5,
+        "tdpW": 120,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r9-9900x",
+        "name": "AMD Ryzen 9 9900X",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 12,
+        "threads": 24,
+        "maxBoostGHz": 5.6,
+        "tdpW": 120,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-9850x3d",
+        "name": "AMD Ryzen 7 9850X3D",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 5.6,
+        "tdpW": 120,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9850x3d.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-9800x3d",
+        "name": "AMD Ryzen 7 9800X3D",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 5.2,
+        "tdpW": 120,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-9700x",
+        "name": "AMD Ryzen 7 9700X",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 5.5,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-9700f",
+        "name": "AMD Ryzen 7 9700F",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 5.5,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-9600x",
+        "name": "AMD Ryzen 5 9600X",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 5.4,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9600x.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-9600",
+        "name": "AMD Ryzen 5 9600",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 5.2,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-9500f",
+        "name": "AMD Ryzen 5 9500F",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 9000",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 5,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-8700g",
+        "name": "AMD Ryzen 7 8700G",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 8000G",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 5.1,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8700g.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-8600g",
+        "name": "AMD Ryzen 5 8600G",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 8000G",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 5,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8600g.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-8500g",
+        "name": "AMD Ryzen 5 8500G",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 8000G",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 5,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-7800x3d",
+        "name": "AMD Ryzen 7 7800X3D",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 7000",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 5,
+        "tdpW": 120,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-7700x",
+        "name": "AMD Ryzen 7 7700X",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 7000",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 5.4,
+        "tdpW": 105,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-7700",
+        "name": "AMD Ryzen 7 7700",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 7000",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 5.3,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-7600x",
+        "name": "AMD Ryzen 5 7600X",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 7000",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 5.3,
+        "tdpW": 105,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-7600",
+        "name": "AMD Ryzen 5 7600",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 7000",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 5.1,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-7500f",
+        "name": "AMD Ryzen 5 7500F",
+        "brand": "AMD",
+        "socket": "AM5",
+        "platformFamily": "Ryzen 7000",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 5,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r9-5950x",
+        "name": "AMD Ryzen 9 5950X",
+        "brand": "AMD",
+        "socket": "AM4",
+        "platformFamily": "Ryzen 5000",
+        "cores": 16,
+        "threads": 32,
+        "maxBoostGHz": 4.9,
+        "tdpW": 105,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r9-5900x",
+        "name": "AMD Ryzen 9 5900X",
+        "brand": "AMD",
+        "socket": "AM4",
+        "platformFamily": "Ryzen 5000",
+        "cores": 12,
+        "threads": 24,
+        "maxBoostGHz": 4.8,
+        "tdpW": 105,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-5800x3d",
+        "name": "AMD Ryzen 7 5800X3D",
+        "brand": "AMD",
+        "socket": "AM4",
+        "platformFamily": "Ryzen 5000",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 4.5,
+        "tdpW": 105,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-5700x3d",
+        "name": "AMD Ryzen 7 5700X3D",
+        "brand": "AMD",
+        "socket": "AM4",
+        "platformFamily": "Ryzen 5000",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 4.1,
+        "tdpW": 105,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-5700x",
+        "name": "AMD Ryzen 7 5700X",
+        "brand": "AMD",
+        "socket": "AM4",
+        "platformFamily": "Ryzen 5000",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 4.6,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r7-5700g",
+        "name": "AMD Ryzen 7 5700G",
+        "brand": "AMD",
+        "socket": "AM4",
+        "platformFamily": "Ryzen 5000G",
+        "cores": 8,
+        "threads": 16,
+        "maxBoostGHz": 4.6,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR4"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-5600x",
+        "name": "AMD Ryzen 5 5600X",
+        "brand": "AMD",
+        "socket": "AM4",
+        "platformFamily": "Ryzen 5000",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 4.6,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-5600",
+        "name": "AMD Ryzen 5 5600",
+        "brand": "AMD",
+        "socket": "AM4",
+        "platformFamily": "Ryzen 5000",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 4.4,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-5600g",
+        "name": "AMD Ryzen 5 5600G",
+        "brand": "AMD",
+        "socket": "AM4",
+        "platformFamily": "Ryzen 5000G",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 4.4,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR4"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-5500",
+        "name": "AMD Ryzen 5 5500",
+        "brand": "AMD",
+        "socket": "AM4",
+        "platformFamily": "Ryzen 5000",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 4.2,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "r5-5500gt",
+        "name": "AMD Ryzen 5 5500GT",
+        "brand": "AMD",
+        "socket": "AM4",
+        "platformFamily": "Ryzen 5000G",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 4.4,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR4"
+        ],
+        "sourceUrl": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u7-270k-plus",
+        "name": "Intel Core Ultra 7 270K Plus",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 24,
+        "threads": 24,
+        "maxBoostGHz": 5.5,
+        "tdpW": 125,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-550-ghz/specifications.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u5-250k-plus",
+        "name": "Intel Core Ultra 5 250K Plus",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 18,
+        "threads": 18,
+        "maxBoostGHz": 5.3,
+        "tdpW": 125,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-530-ghz/specifications.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u5-250kf-plus",
+        "name": "Intel Core Ultra 5 250KF Plus",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 18,
+        "threads": 18,
+        "maxBoostGHz": 5.3,
+        "tdpW": 125,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/sku/245695/intel-core-ultra-5-processor-250kf-plus/specifications.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u9-285k",
+        "name": "Intel Core Ultra 9 285K",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 24,
+        "threads": 24,
+        "maxBoostGHz": 5.7,
+        "tdpW": 125,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/sku/241060/intel-core-ultra-9-processor-285k-36m-cache-up-to-570-ghz/specifications.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u7-265k",
+        "name": "Intel Core Ultra 7 265K",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 20,
+        "threads": 20,
+        "maxBoostGHz": 5.5,
+        "tdpW": 125,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/core-ultra-desktop-processors-series-2-brief.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u7-265kf",
+        "name": "Intel Core Ultra 7 265KF",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 20,
+        "threads": 20,
+        "maxBoostGHz": 5.5,
+        "tdpW": 125,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/core-ultra-desktop-processors-series-2-brief.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u5-245k",
+        "name": "Intel Core Ultra 5 245K",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 14,
+        "threads": 14,
+        "maxBoostGHz": 5.2,
+        "tdpW": 125,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/core-ultra-desktop-processors-series-2-brief.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u5-245kf",
+        "name": "Intel Core Ultra 5 245KF",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 14,
+        "threads": 14,
+        "maxBoostGHz": 5.2,
+        "tdpW": 125,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/core-ultra-desktop-processors-series-2-brief.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u9-285",
+        "name": "Intel Core Ultra 9 285",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 24,
+        "threads": 24,
+        "maxBoostGHz": 5.6,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/core-ultra-desktop-processors-series-2-brief.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u7-265",
+        "name": "Intel Core Ultra 7 265",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 20,
+        "threads": 20,
+        "maxBoostGHz": 5.3,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/core-ultra-desktop-processors-series-2-brief.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u7-265f",
+        "name": "Intel Core Ultra 7 265F",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 20,
+        "threads": 20,
+        "maxBoostGHz": 5.3,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/core-ultra-desktop-processors-series-2-brief.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u5-245",
+        "name": "Intel Core Ultra 5 245",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 14,
+        "threads": 14,
+        "maxBoostGHz": 5.1,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/core-ultra-desktop-processors-series-2-brief.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u5-235",
+        "name": "Intel Core Ultra 5 235",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 14,
+        "threads": 14,
+        "maxBoostGHz": 5,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/core-ultra-desktop-processors-series-2-brief.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u5-225",
+        "name": "Intel Core Ultra 5 225",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 10,
+        "threads": 10,
+        "maxBoostGHz": 4.9,
+        "tdpW": 65,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/core-ultra-desktop-processors-series-2-brief.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "u5-225f",
+        "name": "Intel Core Ultra 5 225F",
+        "brand": "Intel",
+        "socket": "LGA1851",
+        "platformFamily": "Intel Core Ultra Series 2",
+        "cores": 10,
+        "threads": 10,
+        "maxBoostGHz": 4.9,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/core-ultra-desktop-processors-series-2-brief.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "i9-14900k",
+        "name": "Intel Core i9-14900K",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "platformFamily": "Intel Core 14th Gen",
+        "cores": 24,
+        "threads": 32,
+        "maxBoostGHz": 6,
+        "tdpW": 125,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR4",
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/details/processors/core.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "i7-14700k",
+        "name": "Intel Core i7-14700K",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "platformFamily": "Intel Core 14th Gen",
+        "cores": 20,
+        "threads": 28,
+        "maxBoostGHz": 5.6,
+        "tdpW": 125,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR4",
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/details/processors/core.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "i7-14700f",
+        "name": "Intel Core i7-14700F",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "platformFamily": "Intel Core 14th Gen",
+        "cores": 20,
+        "threads": 28,
+        "maxBoostGHz": 5.4,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4",
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/details/processors/core.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "i5-14600k",
+        "name": "Intel Core i5-14600K",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "platformFamily": "Intel Core 14th Gen",
+        "cores": 14,
+        "threads": 20,
+        "maxBoostGHz": 5.3,
+        "tdpW": 125,
+        "integratedGraphics": true,
+        "memoryGenerations": [
+          "DDR4",
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/details/processors/core.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "i5-14400f",
+        "name": "Intel Core i5-14400F",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "platformFamily": "Intel Core 14th Gen",
+        "cores": 10,
+        "threads": 16,
+        "maxBoostGHz": 4.7,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4",
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/details/processors/core.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "i5-13400f",
+        "name": "Intel Core i5-13400F",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "platformFamily": "Intel Core 13th Gen",
+        "cores": 10,
+        "threads": 16,
+        "maxBoostGHz": 4.6,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4",
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/details/processors/core.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      },
+      {
+        "id": "i5-12400f",
+        "name": "Intel Core i5-12400F",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "platformFamily": "Intel Core 12th Gen",
+        "cores": 6,
+        "threads": 12,
+        "maxBoostGHz": 4.4,
+        "tdpW": 65,
+        "integratedGraphics": false,
+        "memoryGenerations": [
+          "DDR4",
+          "DDR5"
+        ],
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/details/processors/core.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Selected published specifications; consult exact CPU support list and BIOS version before purchase."
+      }
+    ],
+    "gpu": [
+      {
+        "id": "rtx-5090",
+        "name": "NVIDIA GeForce RTX 5090",
+        "brand": "NVIDIA",
+        "vramGB": 32,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-4090",
+        "name": "NVIDIA GeForce RTX 4090",
+        "brand": "NVIDIA",
+        "vramGB": 24,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-5080",
+        "name": "NVIDIA GeForce RTX 5080",
+        "brand": "NVIDIA",
+        "vramGB": 16,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-7900-xtx",
+        "name": "AMD Radeon RX 7900 XTX",
+        "brand": "AMD",
+        "vramGB": 24,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-4080-super",
+        "name": "NVIDIA GeForce RTX 4080 SUPER",
+        "brand": "NVIDIA",
+        "vramGB": 16,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-4080",
+        "name": "NVIDIA GeForce RTX 4080",
+        "brand": "NVIDIA",
+        "vramGB": 16,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-5070-ti",
+        "name": "NVIDIA GeForce RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vramGB": 16,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-9070-xt",
+        "name": "AMD Radeon RX 9070 XT",
+        "brand": "AMD",
+        "vramGB": 16,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-7900-xt",
+        "name": "AMD Radeon RX 7900 XT",
+        "brand": "AMD",
+        "vramGB": 20,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-4070-ti-super",
+        "name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+        "brand": "NVIDIA",
+        "vramGB": 16,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-9070",
+        "name": "AMD Radeon RX 9070",
+        "brand": "AMD",
+        "vramGB": 16,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-3090-ti",
+        "name": "NVIDIA GeForce RTX 3090 Ti",
+        "brand": "NVIDIA",
+        "vramGB": 24,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-4070-ti",
+        "name": "NVIDIA GeForce RTX 4070 Ti",
+        "brand": "NVIDIA",
+        "vramGB": 12,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-5070",
+        "name": "NVIDIA GeForce RTX 5070",
+        "brand": "NVIDIA",
+        "vramGB": 12,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-3090",
+        "name": "NVIDIA GeForce RTX 3090",
+        "brand": "NVIDIA",
+        "vramGB": 24,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-4070-super",
+        "name": "NVIDIA GeForce RTX 4070 SUPER",
+        "brand": "NVIDIA",
+        "vramGB": 12,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-6950-xt",
+        "name": "AMD Radeon RX 6950 XT",
+        "brand": "AMD",
+        "vramGB": 16,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-3080-ti",
+        "name": "NVIDIA GeForce RTX 3080 Ti",
+        "brand": "NVIDIA",
+        "vramGB": 12,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-9070-gre",
+        "name": "AMD Radeon RX 9070 GRE",
+        "brand": "AMD",
+        "vramGB": 12,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-7800-xt",
+        "name": "AMD Radeon RX 7800 XT",
+        "brand": "AMD",
+        "vramGB": 16,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-6900-xt",
+        "name": "AMD Radeon RX 6900 XT",
+        "brand": "AMD",
+        "vramGB": 16,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-3080",
+        "name": "NVIDIA GeForce RTX 3080",
+        "brand": "NVIDIA",
+        "vramGB": null,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-6800-xt",
+        "name": "AMD Radeon RX 6800 XT",
+        "brand": "AMD",
+        "vramGB": 16,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-4070",
+        "name": "NVIDIA GeForce RTX 4070",
+        "brand": "NVIDIA",
+        "vramGB": 12,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-5060-ti-16gb",
+        "name": "NVIDIA GeForce RTX 5060 Ti 16GB",
+        "brand": "NVIDIA",
+        "vramGB": 16,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-7700-xt",
+        "name": "AMD Radeon RX 7700 XT",
+        "brand": "AMD",
+        "vramGB": 12,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-9060-xt-16gb",
+        "name": "AMD Radeon RX 9060 XT 16GB",
+        "brand": "AMD",
+        "vramGB": 16,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-5060-ti-8gb",
+        "name": "NVIDIA GeForce RTX 5060 Ti 8GB",
+        "brand": "NVIDIA",
+        "vramGB": 8,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-3070-ti",
+        "name": "NVIDIA GeForce RTX 3070 Ti",
+        "brand": "NVIDIA",
+        "vramGB": 8,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-9060-xt-8gb",
+        "name": "AMD Radeon RX 9060 XT 8GB",
+        "brand": "AMD",
+        "vramGB": 8,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-4060-ti-16gb",
+        "name": "NVIDIA GeForce RTX 4060 Ti 16GB",
+        "brand": "NVIDIA",
+        "vramGB": 16,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-7600-xt",
+        "name": "AMD Radeon RX 7600 XT",
+        "brand": "AMD",
+        "vramGB": 16,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-3070",
+        "name": "NVIDIA GeForce RTX 3070",
+        "brand": "NVIDIA",
+        "vramGB": 8,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-4060-ti-8gb",
+        "name": "NVIDIA GeForce RTX 4060 Ti 8GB",
+        "brand": "NVIDIA",
+        "vramGB": 8,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-6750-xt",
+        "name": "AMD Radeon RX 6750 XT",
+        "brand": "AMD",
+        "vramGB": 12,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-5060",
+        "name": "NVIDIA GeForce RTX 5060",
+        "brand": "NVIDIA",
+        "vramGB": 8,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-6700-xt",
+        "name": "AMD Radeon RX 6700 XT",
+        "brand": "AMD",
+        "vramGB": 12,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "arc-b580",
+        "name": "Intel Arc B580",
+        "brand": "Intel",
+        "vramGB": 12,
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-3060-ti",
+        "name": "NVIDIA GeForce RTX 3060 Ti",
+        "brand": "NVIDIA",
+        "vramGB": 8,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-4060",
+        "name": "NVIDIA GeForce RTX 4060",
+        "brand": "NVIDIA",
+        "vramGB": 8,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-7600",
+        "name": "AMD Radeon RX 7600",
+        "brand": "AMD",
+        "vramGB": 8,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-5050",
+        "name": "NVIDIA GeForce RTX 5050",
+        "brand": "NVIDIA",
+        "vramGB": 8,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "arc-b570",
+        "name": "Intel Arc B570",
+        "brand": "Intel",
+        "vramGB": 10,
+        "sourceUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-3060-12gb",
+        "name": "NVIDIA GeForce RTX 3060 12GB",
+        "brand": "NVIDIA",
+        "vramGB": 12,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-6650-xt",
+        "name": "AMD Radeon RX 6650 XT",
+        "brand": "AMD",
+        "vramGB": 8,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-6600-xt",
+        "name": "AMD Radeon RX 6600 XT",
+        "brand": "AMD",
+        "vramGB": 8,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rx-6600",
+        "name": "AMD Radeon RX 6600",
+        "brand": "AMD",
+        "vramGB": 8,
+        "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      },
+      {
+        "id": "rtx-3050",
+        "name": "NVIDIA GeForce RTX 3050",
+        "brand": "NVIDIA",
+        "vramGB": null,
+        "sourceUrl": "https://www.nvidia.com/en-in/geforce/graphics-cards/50-series/",
+        "sourceType": "manufacturer-family",
+        "specStatus": "GPU family reference. VRAM shown only where the catalogue record identifies the memory variant; board-partner card dimensions, boost clocks, power limits and connector layouts vary by exact SKU."
+      }
+    ],
+    "motherboard": [
+      {
+        "id": "asus-tuf-b850-plus-wifi",
+        "name": "ASUS TUF GAMING B850-PLUS WIFI",
+        "brand": "ASUS",
+        "socket": "AM5",
+        "chipset": "B850",
+        "memoryGeneration": "DDR5",
+        "formFactor": "ATX",
+        "dimmSlots": 4,
+        "maxMemoryGB": 256,
+        "m2Slots": 3,
+        "cpuFamilies": [
+          "Ryzen 9000",
+          "Ryzen 8000G",
+          "Ryzen 7000"
+        ],
+        "sourceUrl": "https://www.asus.com/in/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/techspec/",
+        "sourceType": "manufacturer",
+        "specStatus": "Official ASUS tech specs."
+      },
+      {
+        "id": "msi-mpg-b850-edge-ti-wifi",
+        "name": "MSI MPG B850 EDGE TI WIFI",
+        "brand": "MSI",
+        "socket": "AM5",
+        "chipset": "B850",
+        "memoryGeneration": "DDR5",
+        "formFactor": "ATX",
+        "dimmSlots": 4,
+        "maxMemoryGB": 256,
+        "m2Slots": null,
+        "cpuFamilies": [
+          "Ryzen 9000",
+          "Ryzen 8000G",
+          "Ryzen 7000"
+        ],
+        "sourceUrl": "https://www.msi.com/Motherboard/MPG-B850-EDGE-TI-WIFI/Specification",
+        "sourceType": "manufacturer",
+        "specStatus": "Official MSI specifications."
+      },
+      {
+        "id": "asrock-b850m-pro-rs-wifi",
+        "name": "ASRock B850M Pro RS WiFi",
+        "brand": "ASRock",
+        "socket": "AM5",
+        "chipset": "B850",
+        "memoryGeneration": "DDR5",
+        "formFactor": "Micro-ATX",
+        "dimmSlots": 4,
+        "maxMemoryGB": 256,
+        "m2Slots": 3,
+        "cpuFamilies": [
+          "Ryzen 9000",
+          "Ryzen 8000G",
+          "Ryzen 7000"
+        ],
+        "sourceUrl": "https://www.asrock.com/mb/AMD/B850M%20Pro%20RS%20WiFi/",
+        "sourceType": "manufacturer",
+        "specStatus": "Official ASRock product specifications."
+      },
+      {
+        "id": "asrock-b850m-x-wifi-r20",
+        "name": "ASRock B850M-X WiFi R2.0",
+        "brand": "ASRock",
+        "socket": "AM5",
+        "chipset": "B850",
+        "memoryGeneration": "DDR5",
+        "formFactor": "Micro-ATX",
+        "dimmSlots": 2,
+        "maxMemoryGB": null,
+        "m2Slots": null,
+        "cpuFamilies": [
+          "Ryzen 9000",
+          "Ryzen 8000G",
+          "Ryzen 7000"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/motherboard",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Model identity from Indian catalogue index; consult the manufacturer's model support page for exact slot and CPU-support details."
+      },
+      {
+        "id": "asrock-a620am-hvs",
+        "name": "ASRock A620AM-HVS",
+        "brand": "ASRock",
+        "socket": "AM5",
+        "chipset": "A620",
+        "memoryGeneration": "DDR5",
+        "formFactor": "Micro-ATX",
+        "dimmSlots": null,
+        "maxMemoryGB": null,
+        "m2Slots": null,
+        "cpuFamilies": [
+          "Ryzen 9000",
+          "Ryzen 8000G",
+          "Ryzen 7000"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/motherboard",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Model identity from Indian catalogue index; exact BIOS and memory QVL must be checked on the manufacturer support page."
+      },
+      {
+        "id": "asrock-b650e-pg-riptide-wifi",
+        "name": "ASRock B650E PG Riptide WiFi",
+        "brand": "ASRock",
+        "socket": "AM5",
+        "chipset": "B650E",
+        "memoryGeneration": "DDR5",
+        "formFactor": "ATX",
+        "dimmSlots": 4,
+        "maxMemoryGB": null,
+        "m2Slots": null,
+        "cpuFamilies": [
+          "Ryzen 9000",
+          "Ryzen 8000G",
+          "Ryzen 7000"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/motherboard",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Model identity from Indian catalogue index; confirm CPU support and BIOS version on ASRock support page."
+      },
+      {
+        "id": "asrock-b650m-hm2-wifi",
+        "name": "ASRock B650M-H/M.2+ WiFi",
+        "brand": "ASRock",
+        "socket": "AM5",
+        "chipset": "B650",
+        "memoryGeneration": "DDR5",
+        "formFactor": "Micro-ATX",
+        "dimmSlots": 2,
+        "maxMemoryGB": null,
+        "m2Slots": null,
+        "cpuFamilies": [
+          "Ryzen 9000",
+          "Ryzen 8000G",
+          "Ryzen 7000"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/motherboard",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Model identity from Indian catalogue index; verify board revision and support list."
+      },
+      {
+        "id": "asrock-b550m-hdv",
+        "name": "ASRock B550M-HDV",
+        "brand": "ASRock",
+        "socket": "AM4",
+        "chipset": "B550",
+        "memoryGeneration": "DDR4",
+        "formFactor": "Micro-ATX",
+        "dimmSlots": 2,
+        "maxMemoryGB": null,
+        "m2Slots": 1,
+        "cpuFamilies": [
+          "Ryzen 5000",
+          "Ryzen 5000G",
+          "Ryzen 4000G",
+          "Ryzen 3000"
+        ],
+        "sourceUrl": "https://www.asrock.com/mb/AMD/B550M-HDV/index.asp",
+        "sourceType": "manufacturer",
+        "specStatus": "Official ASRock specifications; CPU support can depend on BIOS."
+      },
+      {
+        "id": "asrock-a520m-hvs",
+        "name": "ASRock A520M-HVS",
+        "brand": "ASRock",
+        "socket": "AM4",
+        "chipset": "A520",
+        "memoryGeneration": "DDR4",
+        "formFactor": "Micro-ATX",
+        "dimmSlots": 2,
+        "maxMemoryGB": null,
+        "m2Slots": null,
+        "cpuFamilies": [
+          "Ryzen 5000",
+          "Ryzen 5000G",
+          "Ryzen 4000G",
+          "Ryzen 3000"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/motherboard",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Model identity from Indian catalogue index; exact CPU support and BIOS version must be verified."
+      },
+      {
+        "id": "asrock-b550m-wifi-se",
+        "name": "ASRock B550M WiFi SE",
+        "brand": "ASRock",
+        "socket": "AM4",
+        "chipset": "B550",
+        "memoryGeneration": "DDR4",
+        "formFactor": "Micro-ATX",
+        "dimmSlots": null,
+        "maxMemoryGB": null,
+        "m2Slots": null,
+        "cpuFamilies": [
+          "Ryzen 5000",
+          "Ryzen 5000G",
+          "Ryzen 4000G",
+          "Ryzen 3000"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/motherboard",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Model identity from Indian catalogue index; verify memory slots and BIOS revision."
+      },
+      {
+        "id": "asrock-b760m-pg-lightning",
+        "name": "ASRock B760M PG Lightning",
+        "brand": "ASRock",
+        "socket": "LGA1700",
+        "chipset": "B760",
+        "memoryGeneration": "DDR5",
+        "formFactor": "Micro-ATX",
+        "dimmSlots": 4,
+        "maxMemoryGB": null,
+        "m2Slots": 3,
+        "cpuFamilies": [
+          "Intel Core 12th Gen",
+          "Intel Core 13th Gen",
+          "Intel Core 14th Gen"
+        ],
+        "sourceUrl": "https://pg.asrock.com/MB/Intel/B760M%20PG%20Lightning/index.asp",
+        "sourceType": "manufacturer",
+        "specStatus": "Official ASRock specs; BIOS version may be required for some 14th-gen CPUs."
+      },
+      {
+        "id": "asrock-b760m-pro-a",
+        "name": "ASRock B760M Pro-A",
+        "brand": "ASRock",
+        "socket": "LGA1700",
+        "chipset": "B760",
+        "memoryGeneration": "DDR5",
+        "formFactor": "Micro-ATX",
+        "dimmSlots": 4,
+        "maxMemoryGB": null,
+        "m2Slots": null,
+        "cpuFamilies": [
+          "Intel Core 12th Gen",
+          "Intel Core 13th Gen",
+          "Intel Core 14th Gen"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/motherboard",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Model identity from Indian catalogue index; check exact revision and BIOS support."
+      },
+      {
+        "id": "asrock-h610m-h2m2",
+        "name": "ASRock H610M-H2/M.2",
+        "brand": "ASRock",
+        "socket": "LGA1700",
+        "chipset": "H610",
+        "memoryGeneration": "DDR5",
+        "formFactor": "Micro-ATX",
+        "dimmSlots": null,
+        "maxMemoryGB": null,
+        "m2Slots": 1,
+        "cpuFamilies": [
+          "Intel Core 12th Gen",
+          "Intel Core 13th Gen",
+          "Intel Core 14th Gen"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/motherboard",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Model identity from Indian catalogue index; check exact BIOS support."
+      },
+      {
+        "id": "asus-prime-z890-p-wifi",
+        "name": "ASUS PRIME Z890-P WIFI",
+        "brand": "ASUS",
+        "socket": "LGA1851",
+        "chipset": "Z890",
+        "memoryGeneration": "DDR5",
+        "formFactor": "ATX",
+        "dimmSlots": 4,
+        "maxMemoryGB": 256,
+        "m2Slots": 4,
+        "cpuFamilies": [
+          "Intel Core Ultra Series 2"
+        ],
+        "sourceUrl": "https://www.asus.com/in/motherboards-components/motherboards/prime/prime-z890-p-wifi/techspec/",
+        "sourceType": "manufacturer",
+        "specStatus": "Official ASUS tech specs."
+      },
+      {
+        "id": "msi-pro-z890-p-wifi",
+        "name": "MSI PRO Z890-P WIFI",
+        "brand": "MSI",
+        "socket": "LGA1851",
+        "chipset": "Z890",
+        "memoryGeneration": "DDR5",
+        "formFactor": "ATX",
+        "dimmSlots": 4,
+        "maxMemoryGB": 256,
+        "m2Slots": null,
+        "cpuFamilies": [
+          "Intel Core Ultra Series 2"
+        ],
+        "sourceUrl": "https://www.msi.com/Motherboard/PRO-Z890-P-WIFI/Specification",
+        "sourceType": "manufacturer",
+        "specStatus": "Official MSI specifications."
+      }
+    ],
+    "memory": [
+      {
+        "id": "kingston-kf560c36bbea-32",
+        "name": "Kingston FURY Beast RGB KF560C36BBEA-32",
+        "brand": "Kingston",
+        "sku": "KF560C36BBEA-32",
+        "memoryGeneration": "DDR5",
+        "capacityGB": 32,
+        "modules": "1×32GB",
+        "speedMTs": 6000,
+        "casLatency": 36,
+        "profiles": [
+          "AMD EXPO",
+          "Intel XMP 3.0"
+        ],
+        "sourceUrl": "https://www.kingston.com/en/memory/search?partid=KF560C36BBEA-32",
+        "sourceType": "manufacturer",
+        "specStatus": "Manufacturer part listing: single 32GB UDIMM, 6000MT/s EXPO/XMP profile."
+      },
+      {
+        "id": "gskill-ripjaws-s5-32-6000",
+        "name": "G.SKILL Ripjaws S5 32GB DDR5-6000",
+        "brand": "G.SKILL",
+        "sku": "F5-6000J3644F16GX2-RS5K",
+        "memoryGeneration": "DDR5",
+        "capacityGB": 32,
+        "modules": "2×16GB",
+        "speedMTs": 6000,
+        "casLatency": 36,
+        "profiles": [
+          "Intel XMP 3.0"
+        ],
+        "sourceUrl": "https://www.gskill.com/specification/165/377/1718344931/F5-6000J3644F16GX2-RS5K-Specification",
+        "sourceType": "manufacturer",
+        "specStatus": "Manufacturer kit specification; advertised profile requires supported platform and memory tuning."
+      },
+      {
+        "id": "kingston-valueram-8gb-3200",
+        "name": "Kingston ValueRAM 8GB DDR4-3200",
+        "brand": "Kingston",
+        "sku": "KVR32N22S8/8",
+        "memoryGeneration": "DDR4",
+        "capacityGB": 8,
+        "modules": "1×8GB",
+        "speedMTs": 3200,
+        "casLatency": 22,
+        "profiles": [
+          "JEDEC"
+        ],
+        "sourceUrl": "https://www.kingston.com/en/memory/search?partid=KVR32N22S8%2F8",
+        "sourceType": "manufacturer",
+        "specStatus": "Manufacturer part listing: DDR4-3200 CL22 unbuffered desktop DIMM."
+      },
+      {
+        "id": "gskill-ripjaws-v-16gb-3600",
+        "name": "G.SKILL Ripjaws V DDR4-3600 16GB",
+        "brand": "G.SKILL",
+        "sku": null,
+        "memoryGeneration": "DDR4",
+        "capacityGB": 16,
+        "modules": "Check exact kit SKU",
+        "speedMTs": 3600,
+        "casLatency": null,
+        "profiles": [
+          "XMP"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/memory",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Family-level listing only; choose an exact kit part number and motherboard QVL before purchase."
+      },
+      {
+        "id": "gskill-trident-z5-32gb-6000",
+        "name": "G.SKILL Trident Z5 32GB DDR5-6000",
+        "brand": "G.SKILL",
+        "sku": null,
+        "memoryGeneration": "DDR5",
+        "capacityGB": 32,
+        "modules": "Check exact kit SKU",
+        "speedMTs": 6000,
+        "casLatency": null,
+        "profiles": [
+          "XMP / EXPO varies by SKU"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/memory",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Family-level listing only; timings and profiles vary by exact SKU."
+      },
+      {
+        "id": "gskill-flare-x5-32gb-6000",
+        "name": "G.SKILL Flare X5 32GB DDR5-6000",
+        "brand": "G.SKILL",
+        "sku": null,
+        "memoryGeneration": "DDR5",
+        "capacityGB": 32,
+        "modules": "Check exact kit SKU",
+        "speedMTs": 6000,
+        "casLatency": null,
+        "profiles": [
+          "AMD EXPO varies by SKU"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/memory",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Family-level listing only; confirm exact SKU, rank, timings and EXPO profile."
+      },
+      {
+        "id": "xpg-lancer-blade-rgb-32gb-6000",
+        "name": "XPG LANCER BLADE RGB 32GB DDR5-6000",
+        "brand": "ADATA XPG",
+        "sku": null,
+        "memoryGeneration": "DDR5",
+        "capacityGB": 32,
+        "modules": "Dual-channel kit listing",
+        "speedMTs": 6000,
+        "casLatency": null,
+        "profiles": [
+          "XMP / EXPO depends on model"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/memory",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue-level item; confirm complete part number and memory profile."
+      },
+      {
+        "id": "kingston-fury-beast-ddr4-32gb",
+        "name": "Kingston FURY Beast DDR4 32GB kit",
+        "brand": "Kingston",
+        "sku": null,
+        "memoryGeneration": "DDR4",
+        "capacityGB": 32,
+        "modules": "Check exact kit SKU",
+        "speedMTs": 3200,
+        "casLatency": null,
+        "profiles": [
+          "XMP varies by SKU"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/memory",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Family-level listing; exact speed and timings depend on SKU."
+      }
+    ],
+    "storage": [
+      {
+        "id": "crucial-p3plus-1tb",
+        "name": "Crucial P3 Plus 1TB NVMe SSD",
+        "brand": "Crucial",
+        "sku": "CT1000P3PSSD8",
+        "capacityGB": 1000,
+        "interface": "M.2 2280 PCIe 4.0 x4 NVMe",
+        "readMBps": 5000,
+        "writeMBps": 3600,
+        "sourceUrl": "https://eu.crucial.com/content/dam/crucial/ssd-products/p3-plus/flyers/b2c/crucial-p3plus-productflyer-consumer.pdf",
+        "sourceType": "manufacturer",
+        "specStatus": "Manufacturer datasheet performance figures."
+      },
+      {
+        "id": "crucial-p3plus-2tb",
+        "name": "Crucial P3 Plus 2TB NVMe SSD",
+        "brand": "Crucial",
+        "sku": "CT2000P3PSSD8",
+        "capacityGB": 2000,
+        "interface": "M.2 2280 PCIe 4.0 x4 NVMe",
+        "readMBps": 5000,
+        "writeMBps": 4200,
+        "sourceUrl": "https://eu.crucial.com/content/dam/crucial/ssd-products/p3-plus/flyers/b2c/crucial-p3plus-productflyer-consumer.pdf",
+        "sourceType": "manufacturer",
+        "specStatus": "Manufacturer datasheet performance figures."
+      },
+      {
+        "id": "acer-predator-gm7000-1tb",
+        "name": "Acer Predator GM7000 1TB",
+        "brand": "Acer",
+        "sku": null,
+        "capacityGB": 1000,
+        "interface": "M.2 2280 PCIe 4.0 x4 NVMe",
+        "readMBps": 7400,
+        "writeMBps": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/storage",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing indicates up to 7,400MB/s read; confirm exact SKU and write rating."
+      },
+      {
+        "id": "acer-predator-gm7000-2tb",
+        "name": "Acer Predator GM7000 2TB",
+        "brand": "Acer",
+        "sku": null,
+        "capacityGB": 2000,
+        "interface": "M.2 2280 PCIe 4.0 x4 NVMe",
+        "readMBps": 7400,
+        "writeMBps": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/storage",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing indicates up to 7,400MB/s read; confirm exact SKU and write rating."
+      },
+      {
+        "id": "kingston-kc3000-2tb",
+        "name": "Kingston KC3000 2TB",
+        "brand": "Kingston",
+        "sku": "SKC3000D/2048G",
+        "capacityGB": 2000,
+        "interface": "M.2 2280 PCIe 4.0 x4 NVMe",
+        "readMBps": 7000,
+        "writeMBps": 7000,
+        "sourceUrl": "https://www.kingston.com/en/ssd/kc3000-nvme-m2-solid-state-drive",
+        "sourceType": "manufacturer",
+        "specStatus": "Kingston product family specification; exact capacity SKU should be matched before purchase."
+      },
+      {
+        "id": "kingston-fury-renegade-g5-2tb",
+        "name": "Kingston FURY Renegade G5 2TB",
+        "brand": "Kingston",
+        "sku": null,
+        "capacityGB": 2000,
+        "interface": "M.2 2280 PCIe 5.0 x4 NVMe",
+        "readMBps": 14700,
+        "writeMBps": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/storage",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing indicates up to 14,700MB/s read; verify exact product number and write rating."
+      },
+      {
+        "id": "msi-spatium-m450-1tb",
+        "name": "MSI SPATIUM M450 1TB",
+        "brand": "MSI",
+        "sku": null,
+        "capacityGB": 1000,
+        "interface": "M.2 2280 PCIe 4.0 x4 NVMe",
+        "readMBps": 5000,
+        "writeMBps": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/storage",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing; verify exact model revision and full endurance/performance details."
+      },
+      {
+        "id": "adata-legend-860-1tb",
+        "name": "ADATA LEGEND 860 1TB",
+        "brand": "ADATA",
+        "sku": null,
+        "capacityGB": 1000,
+        "interface": "M.2 2280 PCIe 4.0 x4 NVMe",
+        "readMBps": 6000,
+        "writeMBps": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/storage",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing shows up to 6,000MB/s read; verify exact SKU."
+      },
+      {
+        "id": "biwin-black-opal-x570-1tb",
+        "name": "BIWIN Black Opal X570 1TB",
+        "brand": "BIWIN",
+        "sku": null,
+        "capacityGB": 1000,
+        "interface": "M.2 2280 PCIe 5.0 x4 NVMe",
+        "readMBps": 10000,
+        "writeMBps": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/storage",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing shows up to 10,000MB/s read; verify exact SKU."
+      }
+    ],
+    "psu": [
+      {
+        "id": "corsair-rm750e-atx31",
+        "name": "Corsair RM750e (2025) ATX 3.1",
+        "brand": "Corsair",
+        "sku": "CP-9020295-IN",
+        "wattageW": 750,
+        "efficiency": "80 PLUS Gold / Cybenetics Gold",
+        "modularity": "Fully modular",
+        "atxVersion": "ATX 3.1",
+        "gpuCable": "12V-2x6 native cable",
+        "sourceUrl": "https://www.corsair.com/ww/en/p/psu/CP-9020295-IN/rme-series-rm750e-fully-modular-low-noise-atx-power-supply-in-cp-9020295-in",
+        "sourceType": "manufacturer",
+        "specStatus": "India-specific manufacturer product page; verify exact SKU revision."
+      },
+      {
+        "id": "coolermaster-mwe-gold-750-v2-atx31",
+        "name": "Cooler Master MWE Gold 750 V2 ATX 3.1",
+        "brand": "Cooler Master",
+        "sku": "MPE-7501-AFAAG-3E**",
+        "wattageW": 750,
+        "efficiency": "80 PLUS Gold",
+        "modularity": "Fully modular",
+        "atxVersion": "ATX 3.1",
+        "gpuCable": "12V-2x6 cable",
+        "sourceUrl": "https://www.coolermaster.com/en-in/products/mwe-gold-750-v2-atx-3-1-white-edition.html",
+        "sourceType": "manufacturer",
+        "specStatus": "Manufacturer specification; check regional colour/SKU suffix."
+      },
+      {
+        "id": "msi-mag-a850gl-pcie5",
+        "name": "MSI MAG A850GL PCIE5",
+        "brand": "MSI",
+        "sku": null,
+        "wattageW": 850,
+        "efficiency": "80 PLUS Gold",
+        "modularity": "Fully modular",
+        "atxVersion": "ATX 3.x / PCIe 5",
+        "gpuCable": "Native high-power GPU cable; check SKU revision",
+        "sourceUrl": "https://pcspecs.in/hardwaredb/psu",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing; confirm exact hardware revision, connector and ATX version."
+      },
+      {
+        "id": "antec-csk-pro-850-atx31",
+        "name": "Antec CSK PRO ATX 3.1 850W Bronze",
+        "brand": "Antec",
+        "sku": null,
+        "wattageW": 850,
+        "efficiency": "80 PLUS Bronze",
+        "modularity": "Non-modular",
+        "atxVersion": "ATX 3.1",
+        "gpuCable": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/psu",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing; confirm exact model number and connector count."
+      },
+      {
+        "id": "coolermaster-mwe550-v3",
+        "name": "Cooler Master MWE 550 V3 Bronze ATX 3.1",
+        "brand": "Cooler Master",
+        "sku": null,
+        "wattageW": 550,
+        "efficiency": "80 PLUS Bronze",
+        "modularity": "Non-modular",
+        "atxVersion": "ATX 3.1",
+        "gpuCable": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/psu",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing; confirm exact SKU and connector layout."
+      },
+      {
+        "id": "corsair-cx550",
+        "name": "Corsair CX550 550W Bronze",
+        "brand": "Corsair",
+        "sku": null,
+        "wattageW": 550,
+        "efficiency": "80 PLUS Bronze",
+        "modularity": "Non-modular",
+        "atxVersion": "ATX (revision varies)",
+        "gpuCable": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/psu",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Family listing; exact generation and cable layout must be checked."
+      },
+      {
+        "id": "gigabyte-aorus-elite-p850w-pg5",
+        "name": "Gigabyte AORUS ELITE P850W PG5",
+        "brand": "Gigabyte",
+        "sku": null,
+        "wattageW": 850,
+        "efficiency": "80 PLUS Platinum",
+        "modularity": "Fully modular",
+        "atxVersion": "ATX 3.1",
+        "gpuCable": "PCIe 5 GPU cable",
+        "sourceUrl": "https://pcspecs.in/hardwaredb/psu",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing; confirm exact product revision and cable connectors."
+      },
+      {
+        "id": "antec-hcg1200-pro-platinum",
+        "name": "Antec HCG1200 PRO Platinum",
+        "brand": "Antec",
+        "sku": null,
+        "wattageW": 1200,
+        "efficiency": "80 PLUS Platinum",
+        "modularity": "Fully modular",
+        "atxVersion": "ATX 3.1",
+        "gpuCable": "Check exact SKU",
+        "sourceUrl": "https://pcspecs.in/hardwaredb/psu",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing; confirm exact model/connector layout."
+      }
+    ],
+    "case": [
+      {
+        "id": "msi-100r-pano",
+        "name": "MSI 100R Pano",
+        "brand": "MSI",
+        "caseType": "Mid tower",
+        "boardFormats": null,
+        "maxGpuLengthMm": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/case",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
+      },
+      {
+        "id": "corsair-5000t",
+        "name": "Corsair 5000T Mid-Tower",
+        "brand": "Corsair",
+        "caseType": "Mid tower",
+        "boardFormats": null,
+        "maxGpuLengthMm": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/case",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
+      },
+      {
+        "id": "aerocool-cronus-argb",
+        "name": "AeroCool Cronus ARGB E-ATX",
+        "brand": "AeroCool",
+        "caseType": "Mid tower",
+        "boardFormats": null,
+        "maxGpuLengthMm": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/case",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
+      },
+      {
+        "id": "aerocool-cylon-rgb",
+        "name": "AeroCool Cylon RGB ATX",
+        "brand": "AeroCool",
+        "caseType": "Mid tower",
+        "boardFormats": null,
+        "maxGpuLengthMm": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/case",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
+      },
+      {
+        "id": "cougar-airface-180-argb",
+        "name": "Cougar Airface 180 ARGB",
+        "brand": "Cougar",
+        "caseType": "Mid tower",
+        "boardFormats": null,
+        "maxGpuLengthMm": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/case",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
+      },
+      {
+        "id": "ant-esports-205-mini-6f",
+        "name": "Ant Esports 205 Mini 6F",
+        "brand": "Ant Esports",
+        "caseType": "Mini tower",
+        "boardFormats": null,
+        "maxGpuLengthMm": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/case",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
+      },
+      {
+        "id": "ant-esports-511-air-5f",
+        "name": "Ant Esports 511 Air 5F ARGB",
+        "brand": "Ant Esports",
+        "caseType": "Mid tower",
+        "boardFormats": null,
+        "maxGpuLengthMm": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/case",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
+      },
+      {
+        "id": "ant-esports-621-c3-argb",
+        "name": "Ant Esports 621 C3 ARGB",
+        "brand": "Ant Esports",
+        "caseType": "Mid tower",
+        "boardFormats": null,
+        "maxGpuLengthMm": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/case",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Indian catalogue discovery entry. Exact supported motherboard sizes, GPU length, cooler height and radiator clearance must be checked against the manufacturer's exact case model."
+      }
+    ],
+    "cooler": [
+      {
+        "id": "adata-maestro-plus-42sa",
+        "name": "ADATA MAESTRO PLUS 42SA",
+        "brand": "ADATA",
+        "coolerType": "120mm tower air cooler",
+        "radiatorMm": null,
+        "supportedSockets": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/cooler",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue type only; verify socket mounting kit and height with the exact package."
+      },
+      {
+        "id": "aerocool-mirage-5-argb",
+        "name": "AeroCool Mirage 5 ARGB",
+        "brand": "AeroCool",
+        "coolerType": "Tower air cooler",
+        "radiatorMm": null,
+        "supportedSockets": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/cooler",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing; check included mounting brackets."
+      },
+      {
+        "id": "aerocool-mirage-l240-argb",
+        "name": "AeroCool Mirage L240 ARGB",
+        "brand": "AeroCool",
+        "coolerType": "Liquid AIO",
+        "radiatorMm": 240,
+        "supportedSockets": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/cooler",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing; confirm included socket brackets and case radiator space."
+      },
+      {
+        "id": "aerocool-mirage-l360",
+        "name": "AeroCool Mirage L360",
+        "brand": "AeroCool",
+        "coolerType": "Liquid AIO",
+        "radiatorMm": 360,
+        "supportedSockets": null,
+        "sourceUrl": "https://pcspecs.in/hardwaredb/cooler",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Catalogue listing; confirm included socket brackets and case radiator space."
+      },
+      {
+        "id": "ant-esports-glacius-240d",
+        "name": "Ant Esports Glacius 240D",
+        "brand": "Ant Esports",
+        "coolerType": "Liquid AIO",
+        "radiatorMm": 240,
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700",
+          "LGA1851"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/cooler",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Some current listings state AM5/LGA1851; verify exact version and in-box mounting kit."
+      },
+      {
+        "id": "ant-esports-glacius-360d",
+        "name": "Ant Esports Glacius 360D",
+        "brand": "Ant Esports",
+        "coolerType": "Liquid AIO",
+        "radiatorMm": 360,
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700",
+          "LGA1851"
+        ],
+        "sourceUrl": "https://pcspecs.in/hardwaredb/cooler",
+        "sourceType": "India-catalogue-index",
+        "specStatus": "Some current listings state AM5/LGA1851; verify exact version and in-box mounting kit."
+      },
+      {
+        "id": "deepcool-ak620",
+        "name": "DeepCool AK620",
+        "brand": "DeepCool",
+        "coolerType": "Dual-tower air cooler",
+        "radiatorMm": null,
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700"
+        ],
+        "sourceUrl": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK620/2021/13067.shtml",
+        "sourceType": "manufacturer-family",
+        "specStatus": "Manufacturer product family; confirm the exact package includes the mounting kit for the intended motherboard socket. LGA1851 support is not assumed."
+      },
+      {
+        "id": "thermalright-peerless-assassin-120-se",
+        "name": "Thermalright Peerless Assassin 120 SE",
+        "brand": "Thermalright",
+        "coolerType": "Dual-tower air cooler",
+        "radiatorMm": null,
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700",
+          "LGA1851"
+        ],
+        "sourceUrl": "https://www.thermalright.com/product/peerless-assassin-120-se/",
+        "sourceType": "manufacturer",
+        "specStatus": "Check exact SKU revision and mounting hardware in the box."
+      }
+    ]
+  }
+}

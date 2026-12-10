@@ -12,7 +12,7 @@
 <body>
 <header class="topbar">
   <a class="brand" href="#" aria-label="PCForge home"><span class="brand-mark">PF</span><span>PC<span class="accent">FORGE</span><small>2.0 · INDIA EDITION</small></span></a>
-  <nav aria-label="Main navigation"><a href="#builder">Builder</a><a href="#benchmarks">Benchmarks</a><a href="#prices">Price notes</a></nav>
+  <nav aria-label="Main navigation"><a href="#builder">Builder</a><a href="#compatibility">Compatibility</a><a href="#benchmarks">Benchmarks</a><a href="#hardware-catalog">Hardware</a><a href="#prices">Prices</a></nav>
 </header>
 <main class="page">
   <section class="hero">
@@ -31,8 +31,8 @@
   </section>
 
   <section class="notice" role="note">
-    <strong>Prototype data notice</strong>
-    <p>Live retailer pricing and per-game FPS feeds are not connected. Price notes are entered manually and stored in this browser. Benchmark figures are published GPU suite results, not predictions for an individual game or the selected full build.</p>
+    <strong>Hardware catalogue · 158 curated records</strong>
+    <p>Browse 8 desktop PC component categories, including 54 CPUs and 48 benchmark-matched GPU families. Model-level details link to manufacturers or Indian catalogue references. Exact SKU revisions, BIOS support, prices and physical dimensions still require verification.</p>
   </section>
 
   <section id="builder" class="section-heading">
@@ -74,7 +74,7 @@
   </section>
 
   <section class="two-column section-gap">
-    <article class="panel">
+    <article id="compatibility" class="panel">
       <div class="panel-heading"><div><p class="eyebrow">02 / VALIDATION</p><h3>Compatibility report</h3></div><span id="compat-pill" class="status-pill status-neutral">Checking</span></div>
       <div id="compat-report" class="report-list" aria-live="polite"></div>
     </article>
@@ -86,8 +86,40 @@
     </article>
   </section>
 
+  <section id="hardware-catalog" class="panel catalog-panel section-gap">
+    <div class="panel-heading">
+      <div><p class="eyebrow">04 / HARDWARE DATABASE</p><h2>Explore the component catalogue</h2><p class="section-description" id="catalog-total">Loading curated hardware records…</p></div>
+    </div>
+    <div class="catalog-toolbar">
+      <label>Search hardware<input id="hardware-search" type="search" placeholder="Search model, brand, SKU, socket or chipset"></label>
+      <label>Component category<select id="hardware-category">
+        <option value="all">All categories</option>
+        <option value="cpu">Processors</option>
+        <option value="gpu">Graphics cards</option>
+        <option value="motherboard">Motherboards</option>
+        <option value="memory">Memory / RAM</option>
+        <option value="storage">Storage</option>
+        <option value="psu">Power supplies</option>
+        <option value="case">Cases / cabinets</option>
+        <option value="cooler">CPU coolers</option>
+      </select></label>
+    </div>
+    <div class="catalog-directory">
+      <strong>Browse larger Indian listing directories:</strong>
+      <div id="hardware-directory-links" class="catalog-directory-links"></div>
+    </div>
+    <div id="hardware-result-count" class="catalog-result-count" aria-live="polite"></div>
+    <div id="hardware-results" class="catalog-grid" aria-live="polite"></div>
+    <div class="catalog-pagination" aria-label="Hardware catalogue pages">
+      <button id="catalog-prev" class="button button-quiet" type="button" disabled>Previous</button>
+      <span id="catalog-page-status" aria-live="polite">Page 1</span>
+      <button id="catalog-next" class="button button-quiet" type="button" disabled>Next</button>
+    </div>
+    <p class="fine-print">The local catalogue is curated, not every worldwide retail SKU. Entries marked “Indian catalogue discovery” need exact manufacturer SKU verification. No current prices are embedded in this database.</p>
+  </section>
+
   <section id="prices" class="section-heading section-gap">
-    <div><p class="eyebrow">04 / INDIA PRICE NOTES</p><h2>Record a retailer observation</h2><p class="section-description">Add a price you personally checked. PCForge stores it in this browser only and displays the source and date beside it.</p></div>
+    <div><p class="eyebrow">05 / INDIA PRICE NOTES</p><h2>Record a retailer observation</h2><p class="section-description">Add a price you personally checked. PCForge stores it in this browser only and displays the source and date beside it.</p></div>
   </section>
   <section class="price-layout">
     <form class="panel price-form" id="price-form">

@@ -1,84 +1,72 @@
-# PCForge 2.0
+# PCForge 2.1 — Hardware Catalogue
 
-India-focused PC planning prototype: assemble a parts list, check basic compatibility, save retailer price observations, and view sourced GPU benchmark context.
+India-focused PC planning and component research prototype. Build a parts list, check basic platform compatibility, browse a curated desktop hardware catalogue, save manual retailer price observations, and view source-linked GPU benchmark context.
 
-> **Accuracy first:** PCForge does not fetch live retailer prices and does not predict per-game FPS for arbitrary CPU/GPU combinations. Price observations are entered by the user. Performance figures appear only where a matching published benchmark record is included, and describe the publisher's GPU testbed rather than your complete PC.
+> **Scope note:** “Complete” here means all eight major desktop build categories are represented in a structured local catalogue. The local dataset is curated rather than exhaustive of every global or regional retail SKU. The linked Indian listing directories contain much larger, changing catalogues. Exact variant, BIOS, dimensions and stock details must be checked against the selected product page.
 
-## Current features
+## Included catalogue
 
-- CPU, GPU, motherboard platform, memory, storage, PSU, case and cooler selection.
-- 48 GPU options matching the source benchmark hierarchy.
-- Basic CPU socket and memory-generation compatibility checks.
-- Explicit warnings where validation requires exact model-level dimensions, connector maps, BIOS data or electrical specifications.
-- Manual component price observations in INR with retailer name, product URL and date checked.
-- Price notes saved only in the current browser using local storage.
-- A partial price subtotal that includes only selected components with a saved price note.
-- Sourced 11-game geometric-mean GPU suite results and relative hierarchy indices at 1080p, 1440p and 4K.
-- Responsive desktop and mobile layout.
+- 54 desktop CPU records across AMD Ryzen AM4/AM5 and Intel LGA1700/LGA1851 families.
+- 48 GPU family records aligned with the bundled GPU benchmark hierarchy.
+- 15 motherboard records across AM4, AM5, LGA1700 and LGA1851.
+- 8 RAM product/family records, 9 SSD/storage records, 8 power supplies, 8 cases and 8 CPU coolers.
+- **158 curated records total** across the eight categories. The linked PCSpecs India directory separately displays 8,454 indexed listings at the 9 December 2026 snapshot (counts change); those external listings are not copied into this project's local database.
+- Hardware search/filter by model, brand, SKU, socket and chipset.
+- Source link and source-quality label on each catalogue card.
+- Basic checks for CPU socket, CPU family, memory generation/capacity, cooler socket support and M.2 availability; unknown case fit remains a warning until exact case specifications are added.
 
-## Performance data: what the numbers mean
+## Data files
 
-The bundled data is from Tom's Hardware's [GPU Benchmarks Hierarchy 2026](https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html), last updated **18 November 2026**. Its 2026 raster test suite comprises 11 games. The FPS score is the geometric mean (equal weighting) across those titles. The publisher tests at 1080p, 1440p and 4K using a mix of high and ultra settings, depending on the game. The raster table includes native-rendered results without upscaling or frame generation and gives a percentage index alongside suite-level FPS. The test platform uses an AMD Ryzen 7 9800X3D.
+- `data/hardware.json` — curated hardware catalogue and category directory links.
+- `data/benchmarks.json` — separate published GPU benchmark reference dataset.
+- `app.js` — catalogue loading, searching, build summary, compatibility checks and manual price notes.
+- `docs/data-sourcing.md` — provenance, limitations and data rules.
 
-PCForge shows these published suite-level FPS results and relative indices for GPUs with a matching record in `data/benchmarks.json`. They are not per-game FPS, not 1% lows and not a prediction for the selected CPU/GPU build. CPU, memory, software versions and settings in a user's build may differ. The source hierarchy covers 48 GPUs; this repository includes those 48 table entries. Check the linked source for any later revisions before relying on a record.
+## Accuracy and data integrity
 
-## Indian component pricing
+- No static retail prices are stored in `hardware.json` because prices and availability change frequently.
+- Manual INR price notes are saved in the current browser only; they are not live prices or synced to GitHub.
+- Manufacturer-sourced records are labelled separately from Indian catalogue discovery entries that need exact model/SKU verification.
+- GPU entries identify reference GPU families, not every board-partner graphics card. Board-partner dimensions, power limit, boost and connectors can differ.
+- CPU socket checks are preliminary. Always check motherboard CPU support lists, BIOS version and memory QVL.
+- A compatibility report is not a certification that a complete PC is safe or purchase-ready.
+- Benchmark suite FPS is not per-game FPS and is not a forecast for a selected CPU/GPU pair.
 
-PCForge does not currently integrate retailer APIs. Enter a price only after checking the exact product listing. Each manual note contains the selected catalogue part, INR price, retailer, product URL and date checked. Notes remain in this browser; they are not synced to GitHub.
+## Indian hardware listing directories
 
-The displayed total is a **known-price subtotal**, not a full build quote. It excludes parts without saved observations and may not include shipping, checkout changes, taxes or other fees. Always verify availability, exact variant and final checkout price with the seller.
+PCSpecs currently exposes public category directories for processors, graphics cards, motherboards, memory, storage, PSUs, coolers and cabinets. PCForge links to these directories for broader discovery. They are external listings, not an API integration or data license. Confirm exact SKU, offer freshness, seller and checkout terms on the provider/retailer site.
 
-Price discovery references:
+- [Processors](https://pcspecs.in/hardwaredb/cpu)
+- [Graphics cards](https://pcspecs.in/hardwaredb/gpu)
+- [Motherboards](https://pcspecs.in/hardwaredb/motherboard)
+- [Memory](https://pcspecs.in/hardwaredb/memory)
+- [Storage](https://pcspecs.in/hardwaredb/storage)
+- [Power supplies](https://pcspecs.in/hardwaredb/psu)
+- [CPU coolers](https://pcspecs.in/hardwaredb/cooler)
+- [Cases](https://pcspecs.in/hardwaredb/case)
 
-- [PCSpecs price tracker](https://pcspecs.in/price-tracker) and [collection methodology](https://pcspecs.in/methodology).
-- [PriceRig](https://pricerig.in/) and its [price report](https://pricerig.in/price-report).
-- [PC Part Hunt](https://pcparthunt.com/) and its [methodology](https://pcparthunt.com/methodology).
-- [PCPartsPicker India](https://cdn.pcpartspicker.in/parts/).
-
-These are external references, not authorised data feeds for PCForge. Automated integrations require documented API access or permission and must comply with current terms, attribution, rate limits and caching rules.
+These are external references, not authorised data feeds. Automated integrations require documented API access or permission and must comply with current terms, attribution, rate limits and caching rules.
 
 ## Run locally
 
-The benchmark catalogue is loaded with `fetch()`, so serve the project over HTTP rather than opening `index.html` via `file://`.
+Serve the project over HTTP so the JSON catalogues can load:
 
 ```bash
 git clone https://github.com/Shesha-007/PCForge2.git
 cd PCForge2
-python -m http.server 8000
+python3 -m http.server 8000
 ```
 
-Open [http://localhost:8000](http://localhost:8000).
+Open `http://localhost:8000`.
 
-## Repository structure
+## Future work
 
-```text
-PCForge2/
-├── index.html
-├── styles.css
-├── app.js
-├── data/
-│   └── benchmarks.json
-└── docs/
-    └── data-sourcing.md
-```
-
-## Roadmap
-
-1. Expand the catalogue with exact manufacturer part numbers and validated specifications for all component categories.
-2. Integrate retailer prices only through authorised feeds; retain capture time, seller, stock and exact SKU matching.
-3. Add source-backed per-game test records with CPU/testbed, game version, preset, RT/upscaling state, average FPS, 1% low, date and URL.
-4. Improve model-level checks for BIOS support, chipset, form factor, cooler/radiator fit, GPU length, PSU connectors and power headroom.
-5. Add automated tests for price freshness, partial totals, compatibility and benchmark selection.
-6. Add build export and optional server-backed synchronisation.
-
-## Data integrity rules
-
-- Never label manual or cached records as live.
-- Never convert generic GPU scores into invented per-game FPS.
-- Display source, test setup, date and scope for benchmark records.
-- Treat missing data as unknown, not as compatible or zero.
-- Keep retailer price observations separate from benchmark measurements.
+1. Add more exact SKU variants for motherboards, memory kits, SSDs, PSUs, cases and coolers.
+2. Add authorized retailer price feeds only after checking terms, rate limits, API access and caching rights.
+3. Add exact per-game benchmark records and 1% lows from traceable test sources.
+4. Add board-partner GPU size/power/connector checks and more exact CPU BIOS/QVL support.
+5. Add automated unit tests and browser end-to-end tests.
 
 ## License
 
-No license is currently declared. Add a license before inviting external reuse or redistribution.
+No repository license is currently declared. Add a license before inviting external reuse or redistribution.

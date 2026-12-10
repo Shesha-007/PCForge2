@@ -1,110 +1,18 @@
-const CATALOG = {
-  cpu: [
-    {id:"r5-5500",name:"AMD Ryzen 5 5500",socket:"AM4",memory:["DDR4"]},
-    {id:"r5-5600",name:"AMD Ryzen 5 5600",socket:"AM4",memory:["DDR4"]},
-    {id:"r5-7600",name:"AMD Ryzen 5 7600",socket:"AM5",memory:["DDR5"]},
-    {id:"i5-12400f",name:"Intel Core i5-12400F",socket:"LGA1700",memory:["DDR4","DDR5"]},
-    {id:"i5-13400f",name:"Intel Core i5-13400F",socket:"LGA1700",memory:["DDR4","DDR5"]},
-    {id:"i5-14600k",name:"Intel Core i5-14600K",socket:"LGA1700",memory:["DDR4","DDR5"]},
-    {id:"r7-7800x3d",name:"AMD Ryzen 7 7800X3D",socket:"AM5",memory:["DDR5"]}
-  ],
-  gpu: [
-    {id:"rtx-5090",name:"NVIDIA GeForce RTX 5090"},
-    {id:"rtx-4090",name:"NVIDIA GeForce RTX 4090"},
-    {id:"rtx-5080",name:"NVIDIA GeForce RTX 5080"},
-    {id:"rx-7900-xtx",name:"AMD Radeon RX 7900 XTX"},
-    {id:"rtx-4080-super",name:"NVIDIA GeForce RTX 4080 SUPER"},
-    {id:"rtx-4080",name:"NVIDIA GeForce RTX 4080"},
-    {id:"rtx-5070-ti",name:"NVIDIA GeForce RTX 5070 Ti"},
-    {id:"rx-9070-xt",name:"AMD Radeon RX 9070 XT"},
-    {id:"rx-7900-xt",name:"AMD Radeon RX 7900 XT"},
-    {id:"rtx-4070-ti-super",name:"NVIDIA GeForce RTX 4070 Ti SUPER"},
-    {id:"rx-9070",name:"AMD Radeon RX 9070"},
-    {id:"rtx-3090-ti",name:"NVIDIA GeForce RTX 3090 Ti"},
-    {id:"rtx-4070-ti",name:"NVIDIA GeForce RTX 4070 Ti"},
-    {id:"rtx-5070",name:"NVIDIA GeForce RTX 5070"},
-    {id:"rtx-3090",name:"NVIDIA GeForce RTX 3090"},
-    {id:"rtx-4070-super",name:"NVIDIA GeForce RTX 4070 SUPER"},
-    {id:"rx-6950-xt",name:"AMD Radeon RX 6950 XT"},
-    {id:"rtx-3080-ti",name:"NVIDIA GeForce RTX 3080 Ti"},
-    {id:"rx-9070-gre",name:"AMD Radeon RX 9070 GRE"},
-    {id:"rx-7800-xt",name:"AMD Radeon RX 7800 XT"},
-    {id:"rx-6900-xt",name:"AMD Radeon RX 6900 XT"},
-    {id:"rtx-3080",name:"NVIDIA GeForce RTX 3080"},
-    {id:"rx-6800-xt",name:"AMD Radeon RX 6800 XT"},
-    {id:"rtx-4070",name:"NVIDIA GeForce RTX 4070"},
-    {id:"rtx-5060-ti-16gb",name:"NVIDIA GeForce RTX 5060 Ti 16GB"},
-    {id:"rx-7700-xt",name:"AMD Radeon RX 7700 XT"},
-    {id:"rx-9060-xt-16gb",name:"AMD Radeon RX 9060 XT 16GB"},
-    {id:"rtx-5060-ti-8gb",name:"NVIDIA GeForce RTX 5060 Ti 8GB"},
-    {id:"rtx-3070-ti",name:"NVIDIA GeForce RTX 3070 Ti"},
-    {id:"rx-9060-xt-8gb",name:"AMD Radeon RX 9060 XT 8GB"},
-    {id:"rtx-4060-ti-16gb",name:"NVIDIA GeForce RTX 4060 Ti 16GB"},
-    {id:"rx-7600-xt",name:"AMD Radeon RX 7600 XT"},
-    {id:"rtx-3070",name:"NVIDIA GeForce RTX 3070"},
-    {id:"rtx-4060-ti-8gb",name:"NVIDIA GeForce RTX 4060 Ti 8GB"},
-    {id:"rx-6750-xt",name:"AMD Radeon RX 6750 XT"},
-    {id:"rtx-5060",name:"NVIDIA GeForce RTX 5060"},
-    {id:"rx-6700-xt",name:"AMD Radeon RX 6700 XT"},
-    {id:"arc-b580",name:"Intel Arc B580"},
-    {id:"rtx-3060-ti",name:"NVIDIA GeForce RTX 3060 Ti"},
-    {id:"rtx-4060",name:"NVIDIA GeForce RTX 4060"},
-    {id:"rx-7600",name:"AMD Radeon RX 7600"},
-    {id:"rtx-5050",name:"NVIDIA GeForce RTX 5050"},
-    {id:"arc-b570",name:"Intel Arc B570"},
-    {id:"rtx-3060-12gb",name:"NVIDIA GeForce RTX 3060 12GB"},
-    {id:"rx-6650-xt",name:"AMD Radeon RX 6650 XT"},
-    {id:"rx-6600-xt",name:"AMD Radeon RX 6600 XT"},
-    {id:"rx-6600",name:"AMD Radeon RX 6600"},
-    {id:"rtx-3050",name:"NVIDIA GeForce RTX 3050"}
-  ],
-  motherboard: [
-    {id:"am4-ddr4",name:"AM4 · DDR4 board (exact model required)",socket:"AM4",memory:"DDR4"},
-    {id:"am5-ddr5",name:"AM5 · DDR5 board (exact model required)",socket:"AM5",memory:"DDR5"},
-    {id:"lga1700-ddr4",name:"LGA1700 · DDR4 board (exact model required)",socket:"LGA1700",memory:"DDR4"},
-    {id:"lga1700-ddr5",name:"LGA1700 · DDR5 board (exact model required)",socket:"LGA1700",memory:"DDR5"}
-  ],
-  memory: [
-    {id:"16-ddr4",name:"16GB DDR4 kit",generation:"DDR4"},
-    {id:"32-ddr4",name:"32GB DDR4 kit",generation:"DDR4"},
-    {id:"16-ddr5",name:"16GB DDR5 kit",generation:"DDR5"},
-    {id:"32-ddr5",name:"32GB DDR5 kit",generation:"DDR5"},
-    {id:"64-ddr5",name:"64GB DDR5 kit",generation:"DDR5"}
-  ],
-  storage: [
-    {id:"500-nvme",name:"500GB NVMe SSD"},
-    {id:"1tb-nvme",name:"1TB NVMe SSD"},
-    {id:"2tb-nvme",name:"2TB NVMe SSD"}
-  ],
-  psu: [
-    {id:"550w",name:"550W PSU · exact model/connectors required"},
-    {id:"650w",name:"650W PSU · exact model/connectors required"},
-    {id:"750w",name:"750W PSU · exact model/connectors required"},
-    {id:"850w",name:"850W PSU · exact model/connectors required"}
-  ],
-  case: [
-    {id:"matx-case",name:"Micro-ATX case · exact model/clearance required"},
-    {id:"atx-case",name:"ATX mid-tower · exact model/clearance required"}
-  ],
-  cooler: [
-    {id:"air-basic",name:"Air cooler · exact model/socket support required"},
-    {id:"tower-air",name:"Tower air cooler · exact model/height required"},
-    {id:"aio-240",name:"240mm AIO · exact model/radiator clearance required"}
-  ]
-};
+let CATALOG = {};
 const LABELS={cpu:"CPU",gpu:"GPU",motherboard:"Motherboard",memory:"Memory",storage:"Storage",psu:"Power supply",case:"Case",cooler:"CPU cooler"};
 const STORAGE_KEY="pcforge2.priceNotes.v1";
+let hardwareDatabase=null;
+let benchmarkData=null;
+let catalogPage=1;
+const CATALOG_PAGE_SIZE=9;
 const $=id=>document.getElementById(id);
 const getPart=type=>CATALOG[type].find(part=>part.id===$(type).value);
 const allParts=()=>Object.entries(CATALOG).flatMap(([type,parts])=>parts.map(part=>({...part,type})));
 const money=value=>new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(value);
-let benchmarkData=null;
-
 function fillSelect(type){
   const select=$(type);
   select.replaceChildren(...CATALOG[type].map(part=>{const option=document.createElement("option");option.value=part.id;option.textContent=part.name;return option;}));
 }
-Object.keys(CATALOG).forEach(fillSelect);
 
 function loadPrices(){
   try{const value=JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]");return Array.isArray(value)?value:[];}
@@ -123,20 +31,56 @@ function report(kind,title,detail){
   text.append(strong,span);row.append(icon,text);return row;
 }
 function renderCompatibility(){
-  const cpu=getPart("cpu"),board=getPart("motherboard"),ram=getPart("memory"),rows=[];
+  const cpu=getPart("cpu"),board=getPart("motherboard"),ram=getPart("memory");
+  const selectedCase=getPart("case"),cooler=getPart("cooler"),drive=getPart("storage"),psu=getPart("psu");
+  const rows=[];
   const socketOK=cpu.socket===board.socket;
-  rows.push(report(socketOK?"pass":"fail","CPU socket ↔ motherboard",socketOK?cpu.socket+" matches.":"Mismatch: CPU is "+cpu.socket+" but board is "+board.socket+"."));
-  const supported=cpu.memory.includes(board.memory);
-  rows.push(report(supported?"pass":"fail","CPU memory support",supported?"The selected CPU family supports "+board.memory+".":"This CPU family is not listed for "+board.memory+"."));
-  const ramOK=ram.generation===board.memory;
-  rows.push(report(ramOK?"pass":"fail","RAM generation ↔ motherboard",ramOK?ram.generation+" matches.":"Selected RAM is "+ram.generation+" but board is "+board.memory+"."));
-  rows.push(report("warn","GPU clearance","Exact graphics-card length and case clearance are not in this starter catalogue. Check manufacturer dimensions."));
-  rows.push(report("warn","PSU wattage and connectors","No exact GPU board-partner model, measured system power or connector mapping is available. Verify the PSU maker's guidance."));
-  rows.push(report("warn","Cooler and case fit","Exact cooler socket support, cooler height, radiator clearance and case model have not been verified."));
-  rows.push(report("warn","Exact motherboard model","Platform-only placeholders are used. Select a real motherboard SKU before treating the build as purchase-ready."));
+  rows.push(report(socketOK?"pass":"fail","CPU socket ↔ motherboard",
+    socketOK?cpu.socket+" matches.":"Mismatch: CPU is "+cpu.socket+" but board is "+board.socket+"."));
+  const familyOK=!board.cpuFamilies||board.cpuFamilies.includes(cpu.platformFamily);
+  rows.push(report(familyOK?"pass":"fail","CPU family support",
+    familyOK?"The board lists support for "+cpu.platformFamily+".":"The board catalogue entry does not list "+cpu.platformFamily+". Check the exact CPU support list and BIOS version."));
+  const cpuMemoryOK=cpu.memoryGenerations.includes(board.memoryGeneration);
+  rows.push(report(cpuMemoryOK?"pass":"fail","CPU memory generation",
+    cpuMemoryOK?"The CPU platform supports "+board.memoryGeneration+".":"This CPU platform does not support "+board.memoryGeneration+"."));
+  const ramOK=ram.memoryGeneration===board.memoryGeneration;
+  rows.push(report(ramOK?"pass":"fail","RAM generation ↔ motherboard",
+    ramOK?ram.memoryGeneration+" matches.":"Selected RAM is "+ram.memoryGeneration+" but board is "+board.memoryGeneration+"."));
+  if(typeof board.maxMemoryGB==="number"){
+    const capacityOK=ram.capacityGB<=board.maxMemoryGB;
+    rows.push(report(capacityOK?"pass":"fail","Installed memory capacity",
+      capacityOK?ram.capacityGB+"GB is within the board's listed "+board.maxMemoryGB+"GB maximum.":"Selected memory capacity exceeds the board's listed maximum."));
+  }else{
+    rows.push(report("warn","Maximum memory capacity","This board's maximum capacity is not recorded in the local catalogue."));
+  }
+  if(Array.isArray(selectedCase.boardFormats)){
+    const caseOK=selectedCase.boardFormats.includes(board.formFactor);
+    rows.push(report(caseOK?"pass":"fail","Motherboard ↔ case form factor",
+      caseOK?board.formFactor+" is listed as supported by "+selectedCase.name+".":selectedCase.name+" does not list support for "+board.formFactor+"."));
+  }else{
+    rows.push(report("warn","Motherboard ↔ case fit","The case's supported motherboard formats have not been verified."));
+  }
+  if(Array.isArray(cooler.supportedSockets)){
+    const coolerOK=cooler.supportedSockets.includes(cpu.socket);
+    rows.push(report(coolerOK?"pass":"fail","CPU cooler socket support",
+      coolerOK?cooler.name+" lists "+cpu.socket+" support.":"The cooler entry does not list "+cpu.socket+" support. Check the exact package and mounting kit."));
+  }else{
+    rows.push(report("warn","CPU cooler mounting","The exact cooler's included CPU socket brackets are not verified."));
+  }
+  if(typeof board.m2Slots==="number"){
+    rows.push(report(board.m2Slots>0?"pass":"fail","M.2 storage slot",
+      board.m2Slots>0?board.name+" lists "+board.m2Slots+" M.2 slot(s); check the selected drive key and PCIe generation.":"No M.2 slots are recorded for this board."));
+  }else{
+    rows.push(report("warn","M.2 storage support","The exact number and PCIe generation of M.2 slots are not recorded for this motherboard."));
+  }
+  rows.push(report("warn","GPU clearance","The database identifies the GPU family, not your exact board-partner card length. Compare the specific graphics-card dimensions with the case."));
+  rows.push(report("warn","PSU capacity and connectors",
+    psu.wattageW+"W "+psu.name+" is selected, but the exact GPU board-partner power limit, CPU power limit and cable layout must be checked before purchase."));
+  rows.push(report("warn","BIOS and QVL verification","Socket and platform checks are preliminary. Check the motherboard CPU support list, BIOS revision and memory QVL for the exact models."));
   $("compat-report").replaceChildren(...rows);
   const hasFail=rows.some(row=>row.querySelector(".report-icon").classList.contains("fail"));
   $("compat-pill").textContent=hasFail?"Issue found":"Partial checks only";
+  $("compat-pill").className="status-pill "+(hasFail?"status-neutral":"status-info");
   $("compat-status").textContent=hasFail?"Review issues":"Partial only";
 }
 function renderBenchmark(){
@@ -194,7 +138,105 @@ function renderPriceList(){
     row.append(details,amount);return row;
   }));
 }
-function renderAll(){renderCompatibility();renderBenchmark();renderSummary();renderPriceList();}
+function prettySpecPairs(part){
+  const values=[];
+  const add=(label,value)=>{if(value!==undefined&&value!==null&&value!=="")values.push([label,String(value)]);};
+  add("Socket",part.socket);
+  add("Chipset",part.chipset);
+  add("Cores / threads",part.cores!==undefined?part.cores+" / "+part.threads:undefined);
+  add("Max boost",part.maxBoostGHz!==undefined?part.maxBoostGHz+" GHz":undefined);
+  add("TDP",part.tdpW!==undefined?part.tdpW+" W":undefined);
+  add("Integrated graphics",part.integratedGraphics===true?"Yes":part.integratedGraphics===false?"No / discrete GPU required":undefined);
+  add("VRAM",part.vramGB!==undefined?part.vramGB+" GB":undefined);
+  add("Memory",part.memoryGeneration);
+  add("Capacity",part.capacityGB!==undefined?part.capacityGB+" GB":undefined);
+  add("Modules",part.modules);
+  add("Speed",part.speedMTs!==undefined?part.speedMTs+" MT/s":undefined);
+  add("Latency",part.casLatency!==undefined?"CL"+part.casLatency:undefined);
+  add("Interface",part.interface);
+  add("Sequential read",part.readMBps!==undefined?part.readMBps+" MB/s":undefined);
+  add("Sequential write",part.writeMBps!==undefined?part.writeMBps+" MB/s":undefined);
+  add("Form factor",part.formFactor);
+  add("DIMM slots",part.dimmSlots);
+  add("Max memory",part.maxMemoryGB!==undefined&&part.maxMemoryGB!==null?part.maxMemoryGB+" GB":undefined);
+  add("M.2 slots",part.m2Slots);
+  add("Board support",Array.isArray(part.boardFormats)?part.boardFormats.join(", "):undefined);
+  add("Power",part.wattageW!==undefined?part.wattageW+" W":undefined);
+  add("Efficiency",part.efficiency);
+  add("Modularity",part.modularity);
+  add("ATX standard",part.atxVersion);
+  add("Type",part.caseType||part.coolerType);
+  add("Radiator",part.radiatorMm?part.radiatorMm+" mm":undefined);
+  add("Cooler socket support",Array.isArray(part.supportedSockets)?part.supportedSockets.join(", "):undefined);
+  add("Part number",part.sku);
+  return values;
+}
+function sourceLabel(part){
+  return part.sourceType==="manufacturer"?"Manufacturer specification":
+    part.sourceType==="manufacturer-family"?"Manufacturer product family":
+    "Indian catalogue discovery entry — verify exact SKU";
+}
+function renderHardwareBrowser(){
+  if(!hardwareDatabase)return;
+  const query=$("hardware-search").value.trim().toLowerCase();
+  const category=$("hardware-category").value;
+  const all=[];
+  Object.entries(CATALOG).forEach(([type,parts])=>{
+    if(category!=="all"&&category!==type)return;
+    parts.forEach(part=>all.push({...part,type}));
+  });
+  const matches=all.filter(part=>{
+    const haystack=[part.name,part.brand,part.sku,part.socket,part.chipset,part.memoryGeneration,part.formFactor,part.caseType,part.coolerType].filter(Boolean).join(" ").toLowerCase();
+    return haystack.includes(query);
+  });
+  const pageCount=Math.max(1,Math.ceil(matches.length/CATALOG_PAGE_SIZE));
+  catalogPage=Math.min(Math.max(1,catalogPage),pageCount);
+  const start=(catalogPage-1)*CATALOG_PAGE_SIZE;
+  const pageItems=matches.slice(start,start+CATALOG_PAGE_SIZE);
+  $("hardware-result-count").textContent=matches.length
+    ?"Showing "+(start+1)+"–"+Math.min(start+CATALOG_PAGE_SIZE,matches.length)+" of "+matches.length+" matching records"
+    :"No matching hardware records";
+  $("catalog-page-status").textContent="Page "+catalogPage+" of "+pageCount;
+  $("catalog-prev").disabled=catalogPage<=1;
+  $("catalog-next").disabled=catalogPage>=pageCount;
+  const target=$("hardware-results");
+  if(!pageItems.length){
+    const empty=document.createElement("div");empty.className="empty-state";empty.textContent="No matching hardware found. Try another model name, brand or category.";
+    target.replaceChildren(empty);
+  }else{
+    target.replaceChildren(...pageItems.map(part=>{
+      const card=document.createElement("article");card.className="catalog-card";
+      const top=document.createElement("div");top.className="catalog-card-top";
+      const badge=document.createElement("span");badge.className="catalog-category";badge.textContent=LABELS[part.type];
+      const brand=document.createElement("span");brand.className="catalog-brand";brand.textContent=part.brand||"";
+      top.append(badge,brand);
+      const title=document.createElement("h3");title.textContent=part.name;
+      const source=document.createElement("p");source.className="catalog-source";
+      source.textContent=part.sourceType==="manufacturer"?"Manufacturer listing":
+        part.sourceType==="manufacturer-family"?"Manufacturer product family":
+        "Indian catalogue entry · verify exact model";
+      const details=document.createElement("details");details.className="catalog-details";
+      const summary=document.createElement("summary");summary.textContent="View technical details";
+      const specs=document.createElement("div");specs.className="catalog-specs catalog-specs-expanded";
+      prettySpecPairs(part).forEach(([key,value])=>{
+        const pill=document.createElement("span");pill.textContent=key+": "+value;specs.append(pill);
+      });
+      const note=document.createElement("p");note.className="catalog-detail-note";note.textContent=part.specStatus||"Check the linked manufacturer page for exact SKU details.";
+      const link=document.createElement("a");link.className="catalog-link";link.href=part.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Open source ↗";
+      details.append(summary,specs,note,link);
+      card.append(top,title,source,details);
+      return card;
+    }));
+  }
+  const links=$("hardware-directory-links");
+  links.replaceChildren(...hardwareDatabase.directories.map(entry=>{
+    const link=document.createElement("a");link.href=entry.url;link.target="_blank";link.rel="noopener noreferrer";
+    link.textContent=entry.label+" ("+Number(entry.indexedItems||0).toLocaleString("en-IN")+" indexed) ↗";return link;
+  }));
+}
+function renderAll(){
+  renderCompatibility();renderBenchmark();renderSummary();renderPriceList();renderHardwareBrowser();
+}
 function savePrice(event){
   event.preventDefault();
   const id=$("price-component").value,part=allParts().find(item=>item.id===id);
@@ -211,32 +253,71 @@ function toast(message){
   window.clearTimeout(toast.timer);toast.timer=window.setTimeout(()=>node.classList.remove("show"),2300);
 }
 function resetBuild(){
-  $("cpu").value="r5-5600";$("gpu").value="rtx-4070-super";$("motherboard").value="am4-ddr4";$("memory").value="32-ddr4";
-  $("storage").value="1tb-nvme";$("psu").value="750w";$("case").value="atx-case";$("cooler").value="tower-air";
-  $("resolution").value="1080p";renderAll();
+  $("cpu").value="r5-5600";
+  $("gpu").value="rtx-4070-super";
+  $("motherboard").value="asrock-b550m-hdv";
+  $("memory").value="kingston-fury-beast-ddr4-32gb";
+  $("storage").value="crucial-p3plus-1tb";
+  $("psu").value="corsair-rm750e-atx31";
+  $("case").value="msi-100r-pano";
+  $("cooler").value="deepcool-ak620";
+  $("resolution").value="1080p";
+  renderAll();
 }
 function randomBuild(){
   const cpu=CATALOG.cpu[Math.floor(Math.random()*CATALOG.cpu.length)];
   $("cpu").value=cpu.id;
-  const boards=CATALOG.motherboard.filter(board=>board.socket===cpu.socket&&cpu.memory.includes(board.memory));
-  const board=boards[Math.floor(Math.random()*boards.length)];
+  const compatibleBoards=CATALOG.motherboard.filter(board=>
+    board.socket===cpu.socket &&
+    cpu.memoryGenerations.includes(board.memoryGeneration) &&
+    (!board.cpuFamilies||board.cpuFamilies.includes(cpu.platformFamily))
+  );
+  if(!compatibleBoards.length){toast("No compatible sample motherboard is in the catalogue for this CPU.");return;}
+  const board=compatibleBoards[Math.floor(Math.random()*compatibleBoards.length)];
   $("motherboard").value=board.id;
-  $("memory").value=CATALOG.memory.find(ram=>ram.generation===board.memory).id;
+  const memory=CATALOG.memory.find(item=>item.memoryGeneration===board.memoryGeneration);
+  if(memory)$("memory").value=memory.id;
   $("gpu").value=CATALOG.gpu[Math.floor(Math.random()*CATALOG.gpu.length)].id;
   renderAll();
 }
-Object.keys(CATALOG).forEach(type=>$(type).addEventListener("change",renderAll));
-$("resolution").addEventListener("change",renderBenchmark);
-$("price-form").addEventListener("submit",savePrice);
-$("reset-build").addEventListener("click",resetBuild);
-$("random-build").addEventListener("click",randomBuild);
-$("clear-prices").addEventListener("click",()=>{
-  if(!window.confirm("Clear all manual price notes stored in this browser?"))return;
-  localStorage.removeItem(STORAGE_KEY);renderAll();toast("Local price notes cleared.");
-});
-renderPriceComponent();
-$("checked-date").value=new Date().toISOString().slice(0,10);
-fetch("data/benchmarks.json").then(response=>{if(!response.ok)throw new Error("Benchmark data request failed");return response.json();})
-  .then(data=>{benchmarkData=data;renderBenchmark();})
-  .catch(()=>{benchmarkData=null;renderBenchmark();});
-resetBuild();
+async function initApp(){
+  try{
+    const response=await fetch("./data/hardware.json");
+    if(!response.ok)throw new Error("Hardware database request failed: "+response.status);
+    hardwareDatabase=await response.json();
+    CATALOG=hardwareDatabase.categories;
+    Object.keys(CATALOG).forEach(fillSelect);
+    Object.keys(CATALOG).forEach(type=>$(type).addEventListener("change",renderAll));
+    $("resolution").addEventListener("change",renderBenchmark);
+    $("hardware-search").addEventListener("input",()=>{catalogPage=1;renderHardwareBrowser();});
+    $("hardware-category").addEventListener("change",()=>{catalogPage=1;renderHardwareBrowser();});
+    $("catalog-prev").addEventListener("click",()=>{catalogPage=Math.max(1,catalogPage-1);renderHardwareBrowser();});
+    $("catalog-next").addEventListener("click",()=>{catalogPage+=1;renderHardwareBrowser();});
+    $("price-form").addEventListener("submit",savePrice);
+    $("reset-build").addEventListener("click",resetBuild);
+    $("random-build").addEventListener("click",randomBuild);
+    $("clear-prices").addEventListener("click",()=>{
+      if(!window.confirm("Clear all manual price notes stored in this browser?"))return;
+      localStorage.removeItem(STORAGE_KEY);renderAll();toast("Local price notes cleared.");
+    });
+    renderPriceComponent();
+    $("checked-date").value=new Date().toISOString().slice(0,10);
+    renderHardwareBrowser();
+    resetBuild();
+    try{
+      const benchmarkResponse=await fetch("./data/benchmarks.json");
+      if(!benchmarkResponse.ok)throw new Error("Benchmark data request failed");
+      benchmarkData=await benchmarkResponse.json();
+      renderBenchmark();
+    }catch(error){
+      benchmarkData=null;renderBenchmark();
+      console.warn("PCForge benchmark database:",error);
+    }
+    $("catalog-total").textContent=Object.values(CATALOG).reduce((sum,items)=>sum+items.length,0)+" curated records across 8 component categories";
+  }catch(error){
+    console.error("PCForge startup failed:",error);
+    toast("Could not load the hardware database. Refresh the page or check data/hardware.json.");
+    $("compat-report").replaceChildren(report("fail","Hardware database unavailable","Refresh the page. If the issue continues, check the data/hardware.json file."));
+  }
+}
+initApp();
