@@ -1,6 +1,6 @@
 # Pixetronics — PC Building & Hardware Intelligence
 
-India-focused PC planning and component research prototype. Build a parts list, check basic platform compatibility, inspect a detailed 3D PC and its individual components, browse a curated desktop hardware catalogue, and view source-linked GPU game benchmark context.
+India-focused PC building and performance workspace. Configure a parts list, check platform compatibility, inspect detailed 3D component models one at a time, browse a curated hardware catalogue, explore source-linked game FPS measurements and run browser-based tests.
 
 > **Scope note:** “Complete” here means all eight major desktop build categories are represented in a structured local catalogue. The local dataset is curated rather than exhaustive of every global or regional retail SKU. The linked Indian listing directories contain much larger, changing catalogues. Exact variant, BIOS, dimensions and stock details must be checked against the selected product page.
 
@@ -34,7 +34,7 @@ India-focused PC planning and component research prototype. Build a parts list, 
 
 ## Indian hardware listing directories
 
-PCSpecs currently exposes public category directories for processors, graphics cards, motherboards, memory, storage, PSUs, coolers and cabinets. Pixetronics links to these directories for broader discovery. They are external listings, not an API integration or data license. Confirm exact SKU, offer freshness, seller and checkout terms on the provider/retailer site.
+PCSpecs exposes public category directories for processors, graphics cards, motherboards, memory, storage, PSUs, coolers and cabinets. Pixetronics links to these directories for broader component discovery. They are external catalogue references, not imported or mirrored product data.
 
 - [Processors](https://pcspecs.in/hardwaredb/cpu)
 - [Graphics cards](https://pcspecs.in/hardwaredb/gpu)
@@ -78,6 +78,14 @@ The Studio workspace adds:
 - Individual inspection mode for the case, motherboard, CPU, GPU, RAM, NVMe SSD, PSU, CPU cooler and case fans.
 - A Game FPS explorer that fetches published per-game benchmark records from Open GPU Benchmarks when the user opens that section. Matching is by GPU model family; only records available for the selected GPU/game/resolution/preset are displayed.
 - A browser 3D rendering test that measures this tab's render loop, plus a single-thread JavaScript calculation-throughput test.
+
+
+### 3D model accuracy
+
+- The Studio builds detailed representative component geometry in Three.js: the case frame and glass, motherboard PCB and slots, CPU package, triple-fan GPU, memory modules, M.2 drive, PSU housing and grille, dual-tower cooler, and case fans.
+- The component picker isolates each model, adjusts the camera, and lets visitors rotate and zoom.
+- These are realistic product-class representations, not exact manufacturer CAD for every selected SKU. Exact SKU appearance, dimensions, shroud design and connector placement require manufacturer-provided or separately licensed GLB/GLTF assets.
+- Pixetronics should only add external 3D assets when their license permits website use and any required attribution is displayed.
 
 ### Important performance-data limits
 
