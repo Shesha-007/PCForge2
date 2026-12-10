@@ -70,3 +70,23 @@ Open `http://localhost:8000`.
 ## License
 
 No repository license is currently declared. Add a license before inviting external reuse or redistribution.
+
+## Pixetronics Performance Studio
+
+The Studio workspace adds:
+- A Three.js interactive stylised PC model with orbit, zoom, reset and exploded-view controls.
+- A Game FPS explorer that fetches published per-game benchmark records from Open GPU Benchmarks when the user opens that section. Matching is by GPU model family; only records available for the selected GPU/game/resolution/preset are displayed.
+- A browser 3D rendering test that measures this tab's render loop, plus a single-thread JavaScript calculation-throughput test.
+
+### Important performance-data limits
+
+- Published game FPS values are measurements from the source test systems, not live telemetry from the visitor's computer and not guaranteed predictions for a custom full build.
+- Browser tests measure the current browser/device workload only. They do not measure native game FPS, CPU/GPU temperature, power, clock speed or utilisation.
+- True live telemetry from a running game would require an optional desktop companion application installed and running on the user's computer.
+- The 3D case is a stylised visualiser, not an exact manufacturer CAD model. Verify exact part dimensions and SKU fit separately.
+- The Open GPU Benchmarks feed is an external source and may be unavailable, change schema or update on its own schedule. Pixetronics displays the feed's reported generation date where supplied.
+
+### Benchmark attribution
+
+Game-result records are fetched from [Open GPU Benchmarks](https://opengpubenchmarks.com/). The dataset is made available under the [Creative Commons Attribution 4.0 International licence](https://opengpubenchmarks.com/license/). The Game FPS panel links to the source and labels official and community results.
+
