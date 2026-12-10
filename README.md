@@ -25,8 +25,7 @@ India-focused PC planning and component research prototype. Build a parts list, 
 
 ## Accuracy and data integrity
 
-- Price tracking and manual price-entry controls have intentionally been removed from the current interface.
-- No retail prices or live stock values are shown in this version.
+- This version does not fetch or display retail prices or live stock.
 - Manufacturer-sourced records are labelled separately from Indian catalogue discovery entries that need exact model/SKU verification.
 - GPU entries identify reference GPU families, not every board-partner graphics card. Board-partner dimensions, power limit, boost and connectors can differ.
 - CPU socket checks are preliminary. Always check motherboard CPU support lists, BIOS version and memory QVL.
