@@ -3,6 +3,8 @@ const LABELS={cpu:"CPU",gpu:"GPU",motherboard:"Motherboard",memory:"Memory",stor
 const STORAGE_KEY="pcforge2.priceNotes.v1";
 let hardwareDatabase=null;
 let benchmarkData=null;
+let catalogPage=1;
+const CATALOG_PAGE_SIZE=9;
 const $=id=>document.getElementById(id);
 const getPart=type=>CATALOG[type].find(part=>part.id===$(type).value);
 const allParts=()=>Object.entries(CATALOG).flatMap(([type,parts])=>parts.map(part=>({...part,type})));
@@ -187,26 +189,42 @@ function renderHardwareBrowser(){
     const haystack=[part.name,part.brand,part.sku,part.socket,part.chipset,part.memoryGeneration,part.formFactor,part.caseType,part.coolerType].filter(Boolean).join(" ").toLowerCase();
     return haystack.includes(query);
   });
-  $("hardware-result-count").textContent="Showing "+matches.length+" of "+all.length+" records";
+  const pageCount=Math.max(1,Math.ceil(matches.length/CATALOG_PAGE_SIZE));
+  catalogPage=Math.min(Math.max(1,catalogPage),pageCount);
+  const start=(catalogPage-1)*CATALOG_PAGE_SIZE;
+  const pageItems=matches.slice(start,start+CATALOG_PAGE_SIZE);
+  $("hardware-result-count").textContent=matches.length
+    ?"Showing "+(start+1)+"–"+Math.min(start+CATALOG_PAGE_SIZE,matches.length)+" of "+matches.length+" matching records"
+    :"No matching hardware records";
+  $("catalog-page-status").textContent="Page "+catalogPage+" of "+pageCount;
+  $("catalog-prev").disabled=catalogPage<=1;
+  $("catalog-next").disabled=catalogPage>=pageCount;
   const target=$("hardware-results");
-  if(!matches.length){
+  if(!pageItems.length){
     const empty=document.createElement("div");empty.className="empty-state";empty.textContent="No matching hardware found. Try another model name, brand or category.";
     target.replaceChildren(empty);
   }else{
-    target.replaceChildren(...matches.map(part=>{
+    target.replaceChildren(...pageItems.map(part=>{
       const card=document.createElement("article");card.className="catalog-card";
       const top=document.createElement("div");top.className="catalog-card-top";
       const badge=document.createElement("span");badge.className="catalog-category";badge.textContent=LABELS[part.type];
       const brand=document.createElement("span");brand.className="catalog-brand";brand.textContent=part.brand||"";
       top.append(badge,brand);
       const title=document.createElement("h3");title.textContent=part.name;
-      const specs=document.createElement("div");specs.className="catalog-specs";
-      prettySpecPairs(part).slice(0,6).forEach(([key,value])=>{
+      const source=document.createElement("p");source.className="catalog-source";
+      source.textContent=part.sourceType==="manufacturer"?"Manufacturer listing":
+        part.sourceType==="manufacturer-family"?"Manufacturer product family":
+        "Indian catalogue entry · verify exact model";
+      const details=document.createElement("details");details.className="catalog-details";
+      const summary=document.createElement("summary");summary.textContent="View technical details";
+      const specs=document.createElement("div");specs.className="catalog-specs catalog-specs-expanded";
+      prettySpecPairs(part).forEach(([key,value])=>{
         const pill=document.createElement("span");pill.textContent=key+": "+value;specs.append(pill);
       });
-      const source=document.createElement("p");source.className="catalog-source";source.textContent=sourceLabel(part);
+      const note=document.createElement("p");note.className="catalog-detail-note";note.textContent=part.specStatus||"Check the linked manufacturer page for exact SKU details.";
       const link=document.createElement("a");link.className="catalog-link";link.href=part.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Open source ↗";
-      card.append(top,title,specs,source,link);
+      details.append(summary,specs,note,link);
+      card.append(top,title,source,details);
       return card;
     }));
   }
@@ -271,8 +289,10 @@ async function initApp(){
     Object.keys(CATALOG).forEach(fillSelect);
     Object.keys(CATALOG).forEach(type=>$(type).addEventListener("change",renderAll));
     $("resolution").addEventListener("change",renderBenchmark);
-    $("hardware-search").addEventListener("input",renderHardwareBrowser);
-    $("hardware-category").addEventListener("change",renderHardwareBrowser);
+    $("hardware-search").addEventListener("input",()=>{catalogPage=1;renderHardwareBrowser();});
+    $("hardware-category").addEventListener("change",()=>{catalogPage=1;renderHardwareBrowser();});
+    $("catalog-prev").addEventListener("click",()=>{catalogPage=Math.max(1,catalogPage-1);renderHardwareBrowser();});
+    $("catalog-next").addEventListener("click",()=>{catalogPage+=1;renderHardwareBrowser();});
     $("price-form").addEventListener("submit",savePrice);
     $("reset-build").addEventListener("click",resetBuild);
     $("random-build").addEventListener("click",randomBuild);
