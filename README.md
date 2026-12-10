@@ -1,4 +1,4 @@
-# PCForge 2.1 — Hardware Catalogue
+# Pixetronics — PC Building & Hardware Intelligence
 
 India-focused PC planning and component research prototype. Build a parts list, check basic platform compatibility, browse a curated desktop hardware catalogue, save manual retailer price observations, and view source-linked GPU benchmark context.
 
@@ -34,7 +34,7 @@ India-focused PC planning and component research prototype. Build a parts list, 
 
 ## Indian hardware listing directories
 
-PCSpecs currently exposes public category directories for processors, graphics cards, motherboards, memory, storage, PSUs, coolers and cabinets. PCForge links to these directories for broader discovery. They are external listings, not an API integration or data license. Confirm exact SKU, offer freshness, seller and checkout terms on the provider/retailer site.
+PCSpecs currently exposes public category directories for processors, graphics cards, motherboards, memory, storage, PSUs, coolers and cabinets. Pixetronics links to these directories for broader discovery. They are external listings, not an API integration or data license. Confirm exact SKU, offer freshness, seller and checkout terms on the provider/retailer site.
 
 - [Processors](https://pcspecs.in/hardwaredb/cpu)
 - [Graphics cards](https://pcspecs.in/hardwaredb/gpu)
@@ -52,8 +52,8 @@ These are external references, not authorised data feeds. Automated integrations
 Serve the project over HTTP so the JSON catalogues can load:
 
 ```bash
-git clone https://github.com/Shesha-007/PCForge2.git
-cd PCForge2
+git clone https://github.com/Shesha-007/Pixetronics2.git
+cd Pixetronics2
 python3 -m http.server 8000
 ```
 
