@@ -584,3 +584,67 @@ body{min-height:100vh}
 @media(prefers-reduced-motion:reduce){
   .nav-link,.catalog-card,.button{transition:none!important}
 }
+
+
+
+/* Detailed 3D component inspection controls */
+.viewer-selected-label{
+  margin:4px 0 0;color:#d6b36a;font-size:10px;font-weight:650;letter-spacing:.04em;
+}
+.pc3d-stage{
+  min-height:500px;
+  height:clamp(450px,48vw,610px);
+  background:
+    radial-gradient(ellipse at 52% 52%,#58d69a19,transparent 40%),
+    radial-gradient(ellipse at 82% 18%,#b58be81b,transparent 32%),
+    linear-gradient(145deg,#171d26 0%,#0c1017 56%,#090b10 100%);
+}
+.pc3d-stage canvas{cursor:grab}
+.pc3d-stage canvas:active{cursor:grabbing}
+.model-part-picker{
+  margin-top:14px;padding:14px;
+  border:1px solid #383d47;border-radius:10px;
+  background:linear-gradient(145deg,#171b23,#0e1117);
+  box-shadow:inset 0 1px 0 #ffffff0b,0 8px 20px #0005;
+}
+.model-picker-heading{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin-bottom:11px;
+}
+.model-picker-heading strong{font-size:11px;color:#e8ebf0}
+.model-picker-heading span{font-size:8px;letter-spacing:.14em;color:#8993a1}
+.model-part-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.model-part-button{
+  min-width:0;min-height:36px;padding:7px 8px;
+  border:1px solid #343b45;border-radius:6px;
+  background:linear-gradient(145deg,#1e242e,#11151c);
+  color:#aeb6c3;font:inherit;font-size:9px;font-weight:700;
+  cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  transition:border-color .15s ease,background .15s ease,color .15s ease,transform .15s ease,box-shadow .15s ease;
+}
+.model-part-button:hover{
+  transform:translateY(-1px);border-color:#8c7548;color:#f3e4c3;
+  box-shadow:0 5px 14px #0007,0 0 12px #d6b36a12;
+}
+.model-part-button.active{
+  color:#20180d;border-color:#e4c77f;
+  background:linear-gradient(145deg,#f0dcae,#d6b36a 58%,#a77f46);
+  box-shadow:inset 0 1px 0 #fff9,0 4px 14px #0006,0 0 17px #d6b36a1c;
+}
+.model-part-button:focus-visible{outline:2px solid #58d69a;outline-offset:3px}
+.viewer-note{max-width:960px}
+.stage-badge{color:#d8c393;border-color:#c9a76a44}
+.stage-badge span{background:#58d69a;box-shadow:0 0 9px #58d69a}
+.inspector-item{border-radius:5px}
+@media(max-width:850px){
+  .pc3d-stage{height:480px;min-height:420px}
+  .model-part-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .build-inspector{display:none}
+}
+@media(max-width:620px){
+  .pc3d-stage{height:370px;min-height:330px}
+  .model-part-picker{padding:11px}
+  .model-part-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .model-part-button{min-height:38px;font-size:9px}
+  .model-picker-heading{align-items:flex-start;flex-direction:column;gap:3px}
+}
