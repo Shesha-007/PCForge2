@@ -379,16 +379,22 @@ function gameSummaries(gpu) {
     record.synthetic !== true && Number(record.avg_fps ?? record.metrics?.avg_fps) > 0
   );
 }
-function findGpu(data, partName) {
+function findGpu(data, partName, partId) {
   const target = normalName(partName);
   const candidates = (data.gpus || []).filter((gpu) => {
     const name = normalName(gpu?.identity?.name || gpu?.name || "");
     return name && (name === target || name.startsWith(target + " ") || target.startsWith(name + " "));
   });
+  const idVram = String(partId || "").match(/(?:^|-)(\d+)gb(?:-|$)/i);
+  const wantedVram = idVram ? Number(idVram[1]) : null;
   candidates.sort((a, b) => {
-    const ac = Number(a?.official?.run_count || 0) + Number(a?.community?.run_count || 0);
-    const bc = Number(b?.official?.run_count || 0) + Number(b?.community?.run_count || 0);
-    return bc - ac;
+    const aVram = Number(a?.memory?.capacity_gb || 0);
+    const bVram = Number(b?.memory?.capacity_gb || 0);
+    const aMatch = wantedVram && aVram === wantedVram ? 1 : 0;
+    const bMatch = wantedVram && bVram === wantedVram ? 1 : 0;
+    const aRuns = Number(a?.official?.run_count || 0) + Number(a?.community?.run_count || 0);
+    const bRuns = Number(b?.official?.run_count || 0) + Number(b?.community?.run_count || 0);
+    return (bMatch - aMatch) || (bRuns - aRuns);
   });
   return candidates[0] || null;
 }
@@ -482,7 +488,7 @@ function refreshGpu() {
   const name = selectedOption("gpu");
   text("game-selected-gpu-name", name || "Select GPU in PC Builder");
   if (!state.gpuData || !name) return;
-  const record = findGpu(state.gpuData, name);
+  const record = findGpu(state.gpuData, name, gpuSelect?.value);
   state.selectedGpu = record;
   state.games = record ? gameSummaries(record) : [];
   const select = $("game-select");
