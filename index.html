@@ -34,7 +34,7 @@
       <a class="nav-link" href="#bench-lab"><span class="nav-icon">◫</span><span>Bench Lab</span></a>
       <a class="nav-link" href="#compatibility"><span class="nav-icon">✓</span><span>Compatibility</span></a>
       <a class="nav-link" href="#hardware-catalog"><span class="nav-icon">▤</span><span>Hardware Lab</span></a>
-      <a class="nav-link" href="#prices"><span class="nav-icon">₹</span><span>Price Tracker</span></a>
+      
     </nav>
     <div class="sidebar-bottom">
       <span class="sidebar-status-dot"></span>
@@ -102,10 +102,10 @@
     <aside class="panel summary-panel">
       <p class="eyebrow">BUILD SUMMARY</p>
       <h3 id="build-title">Your configuration</h3>
-      <div class="summary-number" id="known-total">No prices yet</div>
-      <p class="summary-caption">Known prices for selected parts</p>
+      <div class="summary-number" id="build-component-count">08 / 08</div>
+      <p class="summary-caption">Components in your current configuration</p>
       <div class="summary-divider"></div>
-      <div class="summary-row"><span>Parts with saved price notes</span><strong id="priced-count">0 / 8</strong></div>
+      <div class="summary-row"><span>Selected components</span><strong id="selected-component-count">8 / 8</strong></div>
       <div class="summary-row"><span>Compatibility checks</span><strong id="compat-status">Pending</strong></div>
       <div class="summary-row"><span>GPU benchmark reference</span><strong id="benchmark-status">Pending</strong></div>
       <p class="summary-footnote">This is not a full build quote. Delivery, fees, taxes not represented by the source listing, peripherals and unpriced parts may be excluded.</p>
@@ -246,36 +246,6 @@
     <p class="fine-print">The local catalogue is curated, not every worldwide retail SKU. Entries marked “Indian catalogue discovery” need exact manufacturer SKU verification. No current prices are embedded in this database.</p>
   </section>
 
-  <section id="prices" class="section-heading section-gap">
-    <div><p class="eyebrow">05 / INDIA PRICE NOTES</p><h2>Record a retailer observation</h2><p class="section-description">Add a price you personally checked. Pixetronics stores it in this browser only and displays the source and date beside it.</p></div>
-  </section>
-  <section class="price-layout">
-    <form class="panel price-form" id="price-form">
-      <label>Selected component<select id="price-component" required></select></label>
-      <label>Observed price (₹)<input id="price-value" type="number" min="1" step="1" placeholder="e.g. 18999" required></label>
-      <label>Retailer name<input id="retailer" type="text" maxlength="80" placeholder="Retailer name" required></label>
-      <label>Exact product page URL<input id="product-url" type="url" placeholder="https://…" required></label>
-      <label>Date checked<input id="checked-date" type="date" required></label>
-      <button class="button" type="submit">Save price note</button>
-      <p class="fine-print">Manual observation only. Verify the exact variant, final price, stock, shipping and warranty at checkout.</p>
-    </form>
-    <article class="panel price-notes-panel">
-      <div class="panel-heading"><div><p class="eyebrow">YOUR LOCAL RECORDS</p><h3>Saved price notes</h3></div><button id="clear-prices" class="button button-quiet" type="button">Clear notes</button></div>
-      <div id="price-list" class="price-list" aria-live="polite"></div>
-      <p class="fine-print">These notes stay in this browser on this device. They are not uploaded to GitHub or shared with retailers.</p>
-    </article>
-  </section>
-
-  <section class="sources-strip">
-    <div><p class="eyebrow">DATA REFERENCES TO EVALUATE</p><h3>Indian price discovery</h3><p>These sites publish Indian component listings or comparisons. Pixetronics does not import their feeds; verify current terms and API permission before integrating anything.</p></div>
-    <div class="source-links">
-      <a href="https://pcspecs.in/price-tracker" target="_blank" rel="noopener noreferrer">PCSpecs ↗</a>
-      <a href="https://pricerig.in/" target="_blank" rel="noopener noreferrer">PriceRig ↗</a>
-      <a href="https://pcparthunt.com/" target="_blank" rel="noopener noreferrer">PC Part Hunt ↗</a>
-      <a href="https://cdn.pcpartspicker.in/parts/" target="_blank" rel="noopener noreferrer">PCPartsPicker India ↗</a>
-    </div>
-  </section>
-</main>
 <footer class="footer"><span>Pixetronics Studio</span><span>Build · Visualise · Benchmark · Compare</span></footer>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </div>
