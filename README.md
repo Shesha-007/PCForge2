@@ -1,6 +1,6 @@
 # Pixetronics — PC Building & Hardware Intelligence
 
-India-focused PC building and performance workspace. Configure a parts list, check platform compatibility, inspect detailed 3D component models one at a time, browse a curated hardware catalogue, explore source-linked game FPS measurements and run browser-based tests.
+India-focused PC building and performance workspace. Configure a parts list, check platform compatibility, inspect detailed 3D component models one at a time, browse a curated hardware catalogue, review GPU benchmark context and run browser-based tests.
 
 > **Scope note:** “Complete” here means all eight major desktop build categories are represented in a structured local catalogue. The local dataset is curated rather than exhaustive of every global or regional retail SKU. The linked Indian listing directories contain much larger, changing catalogues. Exact variant, BIOS, dimensions and stock details must be checked against the selected product page.
 
@@ -20,7 +20,7 @@ India-focused PC building and performance workspace. Configure a parts list, che
 - `data/hardware.json` — curated hardware catalogue and category directory links.
 - `data/benchmarks.json` — separate published GPU benchmark reference dataset.
 - `app.js` — catalogue loading, searching, build summary and compatibility checks.
-- `studio.js` — interactive Three.js component viewer, Game FPS explorer and browser Bench Lab.
+- `studio.js` — interactive Three.js component viewer and browser Bench Lab.
 - `docs/data-sourcing.md` — provenance, limitations and data rules.
 
 ## Accuracy and data integrity
@@ -63,7 +63,7 @@ Open `http://localhost:8000`.
 
 1. Add more exact SKU variants for motherboards, memory kits, SSDs, PSUs, cases and coolers.
 2. Add licensed, exact manufacturer GLB/GLTF assets for more product-accurate component visualisation.
-3. Add exact per-game benchmark records and 1% lows from traceable test sources.
+3. Optionally reintroduce per-game benchmark results when a stable, authorised data source and traceable test records are available.
 4. Add board-partner GPU size/power/connector checks and more exact CPU BIOS/QVL support.
 5. Add automated unit tests and browser end-to-end tests.
 
@@ -76,8 +76,7 @@ No repository license is currently declared. Add a license before inviting exter
 The Studio workspace adds:
 - A Three.js interactive PC model with orbit, zoom, reset, exploded-view controls, detailed case internals, motherboard slots and heatsinks, GPU fans/heatsink, RAM, NVMe storage, PSU grille, and dual-tower CPU cooler.
 - Individual inspection mode for the case, motherboard, CPU, GPU, RAM, NVMe SSD, PSU, CPU cooler and case fans.
-- A Game FPS explorer that fetches published per-game benchmark records from Open GPU Benchmarks when the user opens that section. Matching is by GPU model family; only records available for the selected GPU/game/resolution/preset are displayed.
-- A browser 3D rendering test that measures this tab's render loop, plus a single-thread JavaScript calculation-throughput test.
+- - A browser 3D rendering test that measures this tab's render loop, plus a single-thread JavaScript calculation-throughput test.
 
 
 ### 3D model accuracy
@@ -89,13 +88,8 @@ The Studio workspace adds:
 
 ### Important performance-data limits
 
-- Published game FPS values are measurements from the source test systems, not live telemetry from the visitor's computer and not guaranteed predictions for a custom full build.
+- The bundled GPU summary is a test-suite geometric mean from the source test system, not per-game FPS, live telemetry or a prediction for a custom full build.
 - Browser tests measure the current browser/device workload only. They do not measure native game FPS, CPU/GPU temperature, power, clock speed or utilisation.
 - True live telemetry from a running game would require an optional desktop companion application installed and running on the user's computer.
 - The 3D parts are detailed representative models, not exact manufacturer CAD files. Exact product shapes, dimensions and fit require licensed model assets or manufacturer CAD files for each specific SKU.
-- The Open GPU Benchmarks feed is an external source and may be unavailable, change schema or update on its own schedule. Pixetronics displays the feed's reported generation date where supplied.
-
-### Benchmark attribution
-
-Game-result records are fetched from [Open GPU Benchmarks](https://opengpubenchmarks.com/). The dataset is made available under the [Creative Commons Attribution 4.0 International licence](https://opengpubenchmarks.com/license/). The Game FPS panel links to the source and labels official and community results.
 
