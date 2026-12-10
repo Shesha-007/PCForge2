@@ -52,8 +52,8 @@ These are external references, not authorised data feeds. Automated integrations
 Serve the project over HTTP so the JSON catalogues can load:
 
 ```bash
-git clone https://github.com/Shesha-007/Pixetronics2.git
-cd Pixetronics2
+git clone https://github.com/Shesha-007/Pixetronics.git
+cd Pixetronics
 python3 -m http.server 8000
 ```
 
