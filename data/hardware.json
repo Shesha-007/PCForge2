@@ -4,7 +4,7 @@
   "coverage": {
     "title": "PCForge curated desktop hardware catalogue",
     "note": "This is a curated compatibility/building catalogue, not an exhaustive list of every worldwide retail SKU. It includes desktop product families and selected exact model/SKU records. Board-partner GPU variants, RAM revisions, regional PSU revisions and BIOS-specific CPU support must be checked against the manufacturer's exact product page. Unknown case board formats and cooler mounting kits are intentionally left unverified.",
-    "prices": "No static prices are stored in the hardware database. Add a dated manual observation in the Price notes section, or check the linked Indian listing index.",
+    "prices": "Retail pricing and live stock are not part of the current Pixetronics interface.",
     "sources": "Manufacturer pages are preferred for technical specifications. India catalogue index entries are discovery leads only and are clearly marked for exact-SKU verification.",
     "benchmarkNote": "GPU family records are linked to the separate benchmark reference database. Their suite FPS results are testbed context, not per-game predictions."
   },

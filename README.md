@@ -1,6 +1,6 @@
 # Pixetronics — PC Building & Hardware Intelligence
 
-India-focused PC planning and component research prototype. Build a parts list, check basic platform compatibility, browse a curated desktop hardware catalogue, save manual retailer price observations, and view source-linked GPU benchmark context.
+India-focused PC building and performance workspace. Configure a parts list, check platform compatibility, inspect detailed 3D component models one at a time, browse a curated hardware catalogue, review GPU benchmark context and run browser-based tests.
 
 > **Scope note:** “Complete” here means all eight major desktop build categories are represented in a structured local catalogue. The local dataset is curated rather than exhaustive of every global or regional retail SKU. The linked Indian listing directories contain much larger, changing catalogues. Exact variant, BIOS, dimensions and stock details must be checked against the selected product page.
 
@@ -19,13 +19,13 @@ India-focused PC planning and component research prototype. Build a parts list, 
 
 - `data/hardware.json` — curated hardware catalogue and category directory links.
 - `data/benchmarks.json` — separate published GPU benchmark reference dataset.
-- `app.js` — catalogue loading, searching, build summary, compatibility checks and manual price notes.
+- `app.js` — catalogue loading, searching, build summary and compatibility checks.
+- `studio.js` — interactive Three.js component viewer and browser Bench Lab.
 - `docs/data-sourcing.md` — provenance, limitations and data rules.
 
 ## Accuracy and data integrity
 
-- No static retail prices are stored in `hardware.json` because prices and availability change frequently.
-- Manual INR price notes are saved in the current browser only; they are not live prices or synced to GitHub.
+- This version does not fetch or display retail prices or live stock.
 - Manufacturer-sourced records are labelled separately from Indian catalogue discovery entries that need exact model/SKU verification.
 - GPU entries identify reference GPU families, not every board-partner graphics card. Board-partner dimensions, power limit, boost and connectors can differ.
 - CPU socket checks are preliminary. Always check motherboard CPU support lists, BIOS version and memory QVL.
@@ -34,7 +34,7 @@ India-focused PC planning and component research prototype. Build a parts list, 
 
 ## Indian hardware listing directories
 
-PCSpecs currently exposes public category directories for processors, graphics cards, motherboards, memory, storage, PSUs, coolers and cabinets. Pixetronics links to these directories for broader discovery. They are external listings, not an API integration or data license. Confirm exact SKU, offer freshness, seller and checkout terms on the provider/retailer site.
+PCSpecs exposes public category directories for processors, graphics cards, motherboards, memory, storage, PSUs, coolers and cabinets. Pixetronics links to these directories for broader component discovery. They are external catalogue references, not imported or mirrored product data.
 
 - [Processors](https://pcspecs.in/hardwaredb/cpu)
 - [Graphics cards](https://pcspecs.in/hardwaredb/gpu)
@@ -62,11 +62,34 @@ Open `http://localhost:8000`.
 ## Future work
 
 1. Add more exact SKU variants for motherboards, memory kits, SSDs, PSUs, cases and coolers.
-2. Add authorized retailer price feeds only after checking terms, rate limits, API access and caching rights.
-3. Add exact per-game benchmark records and 1% lows from traceable test sources.
+2. Add licensed, exact manufacturer GLB/GLTF assets for more product-accurate component visualisation.
+3. Optionally reintroduce per-game benchmark results when a stable, authorised data source and traceable test records are available.
 4. Add board-partner GPU size/power/connector checks and more exact CPU BIOS/QVL support.
 5. Add automated unit tests and browser end-to-end tests.
 
 ## License
 
 No repository license is currently declared. Add a license before inviting external reuse or redistribution.
+
+## Pixetronics Performance Studio
+
+The Studio workspace adds:
+- A Three.js interactive PC model with orbit, zoom, reset, exploded-view controls, detailed case internals, motherboard slots and heatsinks, GPU fans/heatsink, RAM, NVMe storage, PSU grille, and dual-tower CPU cooler.
+- Individual inspection mode for the case, motherboard, CPU, GPU, RAM, NVMe SSD, PSU, CPU cooler and case fans.
+- - A browser 3D rendering test that measures this tab's render loop, plus a single-thread JavaScript calculation-throughput test.
+
+
+### 3D model accuracy
+
+- The Studio builds detailed representative component geometry in Three.js: the case frame and glass, motherboard PCB and slots, CPU package, triple-fan GPU, memory modules, M.2 drive, PSU housing and grille, dual-tower cooler, and case fans.
+- The component picker isolates each model, adjusts the camera, and lets visitors rotate and zoom.
+- These are realistic product-class representations, not exact manufacturer CAD for every selected SKU. Exact SKU appearance, dimensions, shroud design and connector placement require manufacturer-provided or separately licensed GLB/GLTF assets.
+- Pixetronics should only add external 3D assets when their license permits website use and any required attribution is displayed.
+
+### Important performance-data limits
+
+- The bundled GPU summary is a test-suite geometric mean from the source test system, not per-game FPS, live telemetry or a prediction for a custom full build.
+- Browser tests measure the current browser/device workload only. They do not measure native game FPS, CPU/GPU temperature, power, clock speed or utilisation.
+- True live telemetry from a running game would require an optional desktop companion application installed and running on the user's computer.
+- The 3D parts are detailed representative models, not exact manufacturer CAD files. Exact product shapes, dimensions and fit require licensed model assets or manufacturer CAD files for each specific SKU.
+

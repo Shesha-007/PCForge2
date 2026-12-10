@@ -1,27 +1,16 @@
 let CATALOG = {};
 const LABELS={cpu:"CPU",gpu:"GPU",motherboard:"Motherboard",memory:"Memory",storage:"Storage",psu:"Power supply",case:"Case",cooler:"CPU cooler"};
-const STORAGE_KEY="pcforge2.priceNotes.v1";
 let hardwareDatabase=null;
 let benchmarkData=null;
 let catalogPage=1;
 const CATALOG_PAGE_SIZE=9;
 const $=id=>document.getElementById(id);
 const getPart=type=>CATALOG[type].find(part=>part.id===$(type).value);
-const allParts=()=>Object.entries(CATALOG).flatMap(([type,parts])=>parts.map(part=>({...part,type})));
-const money=value=>new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(value);
 function fillSelect(type){
   const select=$(type);
   select.replaceChildren(...CATALOG[type].map(part=>{const option=document.createElement("option");option.value=part.id;option.textContent=part.name;return option;}));
 }
 
-function loadPrices(){
-  try{const value=JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]");return Array.isArray(value)?value:[];}
-  catch{return [];}
-}
-function latestPrice(part){
-  const notes=loadPrices().filter(note=>note.componentId===part.id).sort((a,b)=>b.checkedDate.localeCompare(a.checkedDate));
-  return notes[0]||null;
-}
 function report(kind,title,detail){
   const row=document.createElement("div");row.className="report-item";
   const icon=document.createElement("span");icon.className="report-icon "+kind;icon.textContent=kind==="pass"?"✓":kind==="fail"?"!":"i";
@@ -109,34 +98,10 @@ function renderBenchmark(){
   $("benchmark-status").textContent="Sourced GPU index";
 }
 function renderSummary(){
-  const build=Object.entries(CATALOG).map(([type])=>({type,part:getPart(type)}));
-  const priced=build.map(row=>({...row,note:latestPrice(row.part)})).filter(row=>row.note);
-  const total=priced.reduce((sum,row)=>sum+Number(row.note.price),0);
+  const build=Object.keys(CATALOG).map(type=>getPart(type)).filter(Boolean);
   $("build-title").textContent=getPart("cpu").name+" + "+getPart("gpu").name;
-  $("known-total").textContent=priced.length?money(total):"No prices yet";
-  $("priced-count").textContent=priced.length+" / "+build.length;
-}
-function safeHttps(value){
-  try{const url=new URL(value);return url.protocol==="https:"?url.href:null;}catch{return null;}
-}
-function renderPriceComponent(){
-  const select=$("price-component");
-  select.replaceChildren(...allParts().map(part=>{
-    const option=document.createElement("option");option.value=part.id;option.textContent=LABELS[part.type]+" — "+part.name;return option;
-  }));
-}
-function renderPriceList(){
-  const list=$("price-list"),notes=loadPrices().sort((a,b)=>b.checkedDate.localeCompare(a.checkedDate));
-  if(!notes.length){const empty=document.createElement("div");empty.className="empty-state";empty.textContent="No manual price notes saved yet. Add an observation from a retailer product page.";list.replaceChildren(empty);return;}
-  list.replaceChildren(...notes.map(note=>{
-    const row=document.createElement("div");row.className="price-record";
-    const details=document.createElement("div"),name=document.createElement("strong"),meta=document.createElement("p"),link=document.createElement("a");
-    name.textContent=note.partName;meta.textContent=note.retailer+" · Checked "+note.checkedDate+" · Manual";
-    link.href=note.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Open product page ↗";
-    details.append(name,meta,link);
-    const amount=document.createElement("div");amount.className="amount";amount.textContent=money(note.price);
-    row.append(details,amount);return row;
-  }));
+  $("build-component-count").textContent=String(build.length).padStart(2,"0")+" / 08";
+  $("selected-component-count").textContent=build.length+" / 8";
 }
 function prettySpecPairs(part){
   const values=[];
@@ -235,18 +200,7 @@ function renderHardwareBrowser(){
   }));
 }
 function renderAll(){
-  renderCompatibility();renderBenchmark();renderSummary();renderPriceList();renderHardwareBrowser();
-}
-function savePrice(event){
-  event.preventDefault();
-  const id=$("price-component").value,part=allParts().find(item=>item.id===id);
-  const price=Number($("price-value").value),retailer=$("retailer").value.trim(),url=safeHttps($("product-url").value.trim()),checkedDate=$("checked-date").value;
-  if(!part||!Number.isFinite(price)||price<=0||!retailer||!url||!checkedDate){toast("Enter a valid price, retailer, HTTPS product link and date.");return;}
-  const notes=loadPrices();notes.push({componentId:part.id,partName:part.name,price,retailer,url,checkedDate});
-  try{localStorage.setItem(STORAGE_KEY,JSON.stringify(notes));}
-  catch{toast("This browser could not save the price note.");return;}
-  $("price-form").reset();$("checked-date").value=new Date().toISOString().slice(0,10);
-  renderAll();toast("Manual price note saved on this device.");
+  renderCompatibility();renderBenchmark();renderSummary();renderHardwareBrowser();
 }
 function toast(message){
   const node=$("toast");node.textContent=message;node.classList.add("show");
@@ -293,15 +247,8 @@ async function initApp(){
     $("hardware-category").addEventListener("change",()=>{catalogPage=1;renderHardwareBrowser();});
     $("catalog-prev").addEventListener("click",()=>{catalogPage=Math.max(1,catalogPage-1);renderHardwareBrowser();});
     $("catalog-next").addEventListener("click",()=>{catalogPage+=1;renderHardwareBrowser();});
-    $("price-form").addEventListener("submit",savePrice);
     $("reset-build").addEventListener("click",resetBuild);
     $("random-build").addEventListener("click",randomBuild);
-    $("clear-prices").addEventListener("click",()=>{
-      if(!window.confirm("Clear all manual price notes stored in this browser?"))return;
-      localStorage.removeItem(STORAGE_KEY);renderAll();toast("Local price notes cleared.");
-    });
-    renderPriceComponent();
-    $("checked-date").value=new Date().toISOString().slice(0,10);
     renderHardwareBrowser();
     resetBuild();
     try{
