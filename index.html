@@ -108,13 +108,13 @@
       <div class="summary-row"><span>Selected components</span><strong id="selected-component-count">8 / 8</strong></div>
       <div class="summary-row"><span>Compatibility checks</span><strong id="compat-status">Pending</strong></div>
       <div class="summary-row"><span>GPU benchmark reference</span><strong id="benchmark-status">Pending</strong></div>
-      <p class="summary-footnote">This is not a full build quote. Delivery, fees, taxes not represented by the source listing, peripherals and unpriced parts may be excluded.</p>
+      <p class="summary-footnote">A live snapshot of your selected parts. Check exact SKU dimensions, BIOS support and manufacturer fit notes before purchasing.</p>
     </aside>
   </section>
 
   <section id="studio3d" class="studio-section section-gap">
     <div class="section-heading">
-      <div><p class="eyebrow">02 / INTERACTIVE BUILD VISUALISER</p><h2>Your PC, in three dimensions.</h2><p class="section-description">Drag to rotate, scroll to zoom, and inspect a stylised model of your selected build.</p></div>
+      <div><p class="eyebrow">02 / INTERACTIVE BUILD VISUALISER</p><h2>Your PC, in three dimensions.</h2><p class="section-description">Rotate the assembled system or isolate any component for a closer inspection.</p></div>
       <span class="status-pill status-info">3D PREVIEW</span>
     </div>
     <div class="studio-grid">
@@ -122,6 +122,7 @@
         <div class="panel-heading viewer-heading">
           <div><p class="eyebrow">PIXETRONICS 3D STUDIO</p><h3>Realistic component viewer</h3><p class="viewer-selected-label" id="viewer-selection-label">Full PC build</p></div>
           <div class="viewer-controls">
+            <button id="viewer-all" class="button button-quiet" type="button">Full system</button>
             <button id="viewer-reset" class="button button-quiet" type="button">Reset view</button>
             <button id="viewer-explode" class="button button-secondary" type="button">Exploded view</button>
           </div>
@@ -129,6 +130,7 @@
         <div id="pc3d-stage" class="pc3d-stage" aria-label="Interactive three-dimensional PC model">
           <div class="stage-badge"><span></span> INTERACTIVE MODEL</div>
           <div class="stage-help">DRAG TO ROTATE · SCROLL TO ZOOM</div>
+          <div class="stage-focus-label" id="stage-focus-label">FULL SYSTEM VIEW</div>
           <div class="stage-loading" id="pc3d-status">Preparing 3D studio…</div>
         </div>
         <div class="model-part-picker" aria-label="Inspect individual components">
@@ -148,19 +150,24 @@
         </div>
         <p class="fine-print viewer-note">Detailed representative component models with metallic finishes, cooling hardware, slots and connectors. These are not manufacturer CAD files; exact SKU dimensions and physical fit still require verification.</p>
       </article>
-      <aside class="panel build-inspector">
-        <div class="panel-heading"><div><p class="eyebrow">LIVE CONFIGURATION</p><h3>Build components</h3></div><span class="status-pill">8 PARTS</span></div>
+      <aside class="panel build-inspector component-explorer">
+        <div class="panel-heading"><div><p class="eyebrow">COMPONENT INSPECTOR</p><h3>Explore each part</h3></div><span class="status-pill">8 MODELS</span></div>
+        <p class="component-explorer-intro">Choose a component to isolate it, rotate it and inspect its details in 3D.</p>
+        <button class="component-view-button active" type="button" data-component-target="all">
+          <span class="inspector-type">PC</span><span class="component-button-copy"><strong>Full PC build</strong><small>View assembled system</small></span><span class="component-arrow">↗</span>
+        </button>
         <div class="inspector-list">
-          <div class="inspector-item"><span class="inspector-type">CPU</span><div><strong id="viewer-cpu-name">Choose a processor</strong><small>Processor</small></div></div>
-          <div class="inspector-item"><span class="inspector-type">GPU</span><div><strong id="viewer-gpu-name">Choose a graphics card</strong><small>Graphics card</small></div></div>
-          <div class="inspector-item"><span class="inspector-type">MB</span><div><strong id="viewer-board-name">Choose a motherboard</strong><small>Motherboard</small></div></div>
-          <div class="inspector-item"><span class="inspector-type">RAM</span><div><strong id="viewer-memory-name">Choose memory</strong><small>Memory</small></div></div>
-          <div class="inspector-item"><span class="inspector-type">SSD</span><div><strong id="viewer-storage-name">Choose storage</strong><small>Storage</small></div></div>
-          <div class="inspector-item"><span class="inspector-type">PSU</span><div><strong id="viewer-psu-name">Choose a power supply</strong><small>Power supply</small></div></div>
-          <div class="inspector-item"><span class="inspector-type">CASE</span><div><strong id="viewer-case-name">Choose a case</strong><small>Chassis</small></div></div>
-          <div class="inspector-item"><span class="inspector-type">COOL</span><div><strong id="viewer-cooler-name">Choose a cooler</strong><small>CPU cooling</small></div></div>
+          <button class="inspector-item component-view-button" type="button" data-component-target="case"><span class="inspector-type">CASE</span><span class="component-button-copy"><strong id="viewer-case-name">Choose a case</strong><small>Chassis · glass · fans</small></span></button>
+          <button class="inspector-item component-view-button" type="button" data-component-target="motherboard"><span class="inspector-type">MB</span><span class="component-button-copy"><strong id="viewer-board-name">Choose a motherboard</strong><small>PCB · slots · heatsinks</small></span></button>
+          <button class="inspector-item component-view-button" type="button" data-component-target="cpu"><span class="inspector-type">CPU</span><span class="component-button-copy"><strong id="viewer-cpu-name">Choose a processor</strong><small>Processor package</small></span></button>
+          <button class="inspector-item component-view-button" type="button" data-component-target="gpu"><span class="inspector-type">GPU</span><span class="component-button-copy"><strong id="viewer-gpu-name">Choose a graphics card</strong><small>Shroud · fans · heatsink</small></span></button>
+          <button class="inspector-item component-view-button" type="button" data-component-target="memory"><span class="inspector-type">RAM</span><span class="component-button-copy"><strong id="viewer-memory-name">Choose memory</strong><small>DIMMs · heat spreaders</small></span></button>
+          <button class="inspector-item component-view-button" type="button" data-component-target="storage"><span class="inspector-type">SSD</span><span class="component-button-copy"><strong id="viewer-storage-name">Choose storage</strong><small>NVMe drive · controller</small></span></button>
+          <button class="inspector-item component-view-button" type="button" data-component-target="psu"><span class="inspector-type">PSU</span><span class="component-button-copy"><strong id="viewer-psu-name">Choose a power supply</strong><small>Fan · housing · connectors</small></span></button>
+          <button class="inspector-item component-view-button" type="button" data-component-target="cooler"><span class="inspector-type">COOL</span><span class="component-button-copy"><strong id="viewer-cooler-name">Choose a cooler</strong><small>Tower · fins · heat pipes</small></span></button>
         </div>
-        <a class="text-link" href="#builder">Edit selected components ↗</a>
+        <div class="component-focus-meta"><span class="sidebar-status-dot"></span><span id="component-focus-label">Full build · all components</span></div>
+        <a class="text-link" href="#builder">Change selected parts ↗</a>
       </aside>
     </div>
   </section>
