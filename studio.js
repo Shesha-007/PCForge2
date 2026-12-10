@@ -1,5 +1,6 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 
 const $ = (id) => document.getElementById(id);
 const API_URL = "https://opengpubenchmarks.com/api/v1/gpus.json";
@@ -27,7 +28,9 @@ function metal(color, roughness, metalness) {
   });
 }
 function box(parent, size, position, material, bevelScale) {
-  const geometry = new THREE.BoxGeometry(size[0], size[1], size[2]);
+  const geometry = bevelScale
+    ? new RoundedBoxGeometry(size[0], size[1], size[2], 3, bevelScale)
+    : new THREE.BoxGeometry(size[0], size[1], size[2]);
   const mesh = new THREE.Mesh(geometry, material);
   mesh.position.set(position[0], position[1], position[2]);
   mesh.castShadow = true;
@@ -123,8 +126,8 @@ function createCase(){
     box(g,[0.10,4.4,0.13],[x,0,-0.98],frame);
   }
   for(const y of [-2.18,2.18]){
-    box(g,[3.46,0.10,0.14],[0,y,0.92],frame);
-    box(g,[3.46,0.10,0.14],[0,y,-0.98],frame);
+    box(g,[3.46,0.10,0.14],[0,y,0.92],frame,0.025);
+    box(g,[3.46,0.10,0.14],[0,y,-0.98],frame,0.025);
   }
   // Glass side panel with gold corner rails.
   const glass=new THREE.Mesh(
@@ -144,10 +147,10 @@ function createCase(){
   for(let i=0;i<11;i++){
     box(g,[0.025,0.018,0.62],[-1.52+i*0.075,2.175,0.05],frame);
   }
-  box(g,[3.32,0.55,1.92],[0,-1.89,-0.02],dark);
+  box(g,[3.32,0.55,1.92],[0,-1.89,-0.02],dark,0.06);
   box(g,[3.20,0.05,1.86],[0,-1.59,-0.02],frame);
   // Rear cable-side panel and expansion slots.
-  box(g,[3.25,4.18,0.045],[0,0,-1.02],dark);
+  box(g,[3.25,4.18,0.045],[0,0,-1.02],dark,0.018);
   for(let i=0;i<7;i++){
     box(g,[0.24,0.035,0.025],[1.36,-0.34-i*0.16,-0.99],frame);
   }
@@ -223,8 +226,8 @@ function createMotherboard(){
 }
 function createCpu(){
   const g=new THREE.Group();
-  box(g,[0.70,0.70,0.12],[0,0,0],metal(0x232a32,0.25,0.76));
-  box(g,[0.53,0.53,0.065],[0,0,0.085],metal(0xbac0c5,0.2,0.84));
+  box(g,[0.70,0.70,0.12],[0,0,0],metal(0x232a32,0.25,0.76),0.035);
+  box(g,[0.53,0.53,0.065],[0,0,0.085],metal(0xbac0c5,0.2,0.84),0.022);
   box(g,[0.42,0.42,0.012],[0,0,0.124],metal(0x8d969d,0.22,0.72));
   // A tidy field of gold contact pads along the package underside.
   const contacts=metal(0xc5a55e,0.3,0.82);
@@ -243,8 +246,8 @@ function createGpu(){
   const g=new THREE.Group();
   const body=metal(0x252b34,0.3,0.78);
   const backplate=metal(0x343b45,0.26,0.84);
-  box(g,[2.78,0.66,0.82],[0,0,0],body);
-  box(g,[2.70,0.06,0.77],[0,0.34,0.02],backplate);
+  box(g,[2.78,0.66,0.82],[0,0,0],body,0.075);
+  box(g,[2.70,0.06,0.77],[0,0.34,0.02],backplate,0.025);
   box(g,[2.61,0.035,0.70],[0,-0.35,0.02],metal(0x171c23,0.42,0.65));
   // Long exposed heatsink fin stacks and three axial fans.
   for(let i=0;i<32;i++){
@@ -292,7 +295,7 @@ function createStorage(){
 function createPsu(){
   const g=new THREE.Group();
   const shell=metal(0x222830,0.38,0.78);
-  box(g,[2.30,0.66,0.88],[0,0,0],shell);
+  box(g,[2.30,0.66,0.88],[0,0,0],shell,0.075);
   box(g,[2.21,0.035,0.82],[0,0.35,0],metal(0x4a515b,0.25,0.84));
   const fanGroup=fan(-0.55,0,0.45,0.235,0xb58be8);
   g.add(fanGroup);
