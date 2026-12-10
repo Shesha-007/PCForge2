@@ -353,9 +353,10 @@ function createRig(){
 
   const plinth=new THREE.Mesh(new THREE.CylinderGeometry(2.7,2.7,0.06,96),metal(0x161a21,0.45,0.7));
   plinth.position.y=-2.49;
+  plinth.userData.stageDecoration=true;
   state.rig.add(plinth);
   const ring=new THREE.Mesh(new THREE.TorusGeometry(2.5,0.018,8,96),new THREE.MeshBasicMaterial({color:0xd6b36a,transparent:true,opacity:0.65}));
-  ring.rotation.x=Math.PI/2;ring.position.y=-2.45;state.rig.add(ring);
+  ring.rotation.x=Math.PI/2;ring.position.y=-2.45;ring.userData.stageDecoration=true;state.rig.add(ring);
 
   const goldLight=new THREE.PointLight(0xd6b36a,4.5,9);
   goldLight.position.set(3.5,3.1,4.4);state.scene.add(goldLight);
@@ -454,6 +455,9 @@ function focusModelPart(key){
     part.visible=fullBuild||part.userData.key===key;
     part.userData.exploded=false;
     if(part.userData.closedPosition)part.position.copy(part.userData.closedPosition);
+  });
+  state.rig.children.forEach((child)=>{
+    if(child.userData.stageDecoration)child.visible=fullBuild;
   });
   const profiles={
     all:{target:new THREE.Vector3(0,-0.08,0),distance:9.3},
