@@ -120,7 +120,7 @@
     <div class="studio-grid">
       <article class="panel viewer-panel">
         <div class="panel-heading viewer-heading">
-          <div><p class="eyebrow">PIXETRONICS 3D STUDIO</p><h3>Tempered-glass rig</h3></div>
+          <div><p class="eyebrow">PIXETRONICS 3D STUDIO</p><h3>Realistic component viewer</h3><p class="viewer-selected-label" id="viewer-selection-label">Full PC build</p></div>
           <div class="viewer-controls">
             <button id="viewer-reset" class="button button-quiet" type="button">Reset view</button>
             <button id="viewer-explode" class="button button-secondary" type="button">Exploded view</button>
@@ -131,7 +131,22 @@
           <div class="stage-help">DRAG TO ROTATE · SCROLL TO ZOOM</div>
           <div class="stage-loading" id="pc3d-status">Preparing 3D studio…</div>
         </div>
-        <p class="fine-print viewer-note">This is a stylised visual model, not an exact manufacturer CAD model. Component dimensions and physical fit still require SKU-level verification.</p>
+        <div class="model-part-picker" aria-label="Inspect individual components">
+          <div class="model-picker-heading"><strong>Inspect a component</strong><span>SELECT TO ISOLATE</span></div>
+          <div class="model-part-grid">
+            <button class="model-part-button active" type="button" data-model-part="all" aria-pressed="true">Full build</button>
+            <button class="model-part-button" type="button" data-model-part="case" aria-pressed="false">Case</button>
+            <button class="model-part-button" type="button" data-model-part="motherboard" aria-pressed="false">Motherboard</button>
+            <button class="model-part-button" type="button" data-model-part="cpu" aria-pressed="false">CPU</button>
+            <button class="model-part-button" type="button" data-model-part="gpu" aria-pressed="false">Graphics card</button>
+            <button class="model-part-button" type="button" data-model-part="memory" aria-pressed="false">RAM</button>
+            <button class="model-part-button" type="button" data-model-part="storage" aria-pressed="false">NVMe SSD</button>
+            <button class="model-part-button" type="button" data-model-part="psu" aria-pressed="false">Power supply</button>
+            <button class="model-part-button" type="button" data-model-part="cooler" aria-pressed="false">CPU cooler</button>
+            <button class="model-part-button" type="button" data-model-part="fans" aria-pressed="false">Case fans</button>
+          </div>
+        </div>
+        <p class="fine-print viewer-note">Detailed representative component models with metallic finishes, cooling hardware, slots and connectors. These are not manufacturer CAD files; exact SKU dimensions and physical fit still require verification.</p>
       </article>
       <aside class="panel build-inspector">
         <div class="panel-heading"><div><p class="eyebrow">LIVE CONFIGURATION</p><h3>Build components</h3></div><span class="status-pill">8 PARTS</span></div>
