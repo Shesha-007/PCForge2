@@ -494,10 +494,7 @@ function reset3D(){
   if(state.controls&&state.targetGoal){state.controls.target.copy(state.targetGoal);state.controls.update();}
 }
 function toggleExplode(){
-  if(state.soloPart){
-    text("pc3d-status","Choose Full build before using exploded view.");
-    return;
-  }
+  if(state.soloPart)focusModelPart("all");
   state.exploded=!state.exploded;
   $("viewer-explode").textContent=state.exploded?"Close exploded view":"Exploded view";
   state.parts.forEach((part)=>{part.userData.exploded=state.exploded;});
@@ -538,8 +535,9 @@ function updateViewerText() {
   Object.keys(ids).forEach((key) => text(ids[key], selectedOption(key) || "Select component"));
   text("game-selected-gpu-name", selectedOption("gpu") || "Select GPU in PC Builder");
   if(state.soloPart){
-    const chosen=selectedOption(state.soloPart);
-    text("viewer-selection-label",chosen?chosen+" · isolated 3D view":"Component close-up");
+    const names={fans:"Case fans"};
+    const chosen=selectedOption(state.soloPart)||names[state.soloPart]||"Component";
+    text("viewer-selection-label",chosen+" · isolated 3D view");
   }
 }
 function startGpuTest() {
