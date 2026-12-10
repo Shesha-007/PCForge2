@@ -88,7 +88,7 @@ function renderBenchmark(){
   card.replaceChildren();
   if(!benchmarkData){
     const title=document.createElement("strong");title.textContent="Benchmark data could not be loaded.";
-    const note=document.createElement("p");note.className="fine-print";note.textContent="Run PCForge through a local web server to load its JSON benchmark file.";
+    const note=document.createElement("p");note.className="fine-print";note.textContent="Run Pixetronics through a local web server to load its JSON benchmark file.";
     card.append(title,note);$("benchmark-status").textContent="Unavailable";return;
   }
   const record=benchmarkData.records.find(item=>item.gpuId===gpu.id);
@@ -311,11 +311,11 @@ async function initApp(){
       renderBenchmark();
     }catch(error){
       benchmarkData=null;renderBenchmark();
-      console.warn("PCForge benchmark database:",error);
+      console.warn("Pixetronics benchmark database:",error);
     }
     $("catalog-total").textContent=Object.values(CATALOG).reduce((sum,items)=>sum+items.length,0)+" curated records across 8 component categories";
   }catch(error){
-    console.error("PCForge startup failed:",error);
+    console.error("Pixetronics startup failed:",error);
     toast("Could not load the hardware database. Refresh the page or check data/hardware.json.");
     $("compat-report").replaceChildren(report("fail","Hardware database unavailable","Refresh the page. If the issue continues, check the data/hardware.json file."));
   }

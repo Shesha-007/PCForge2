@@ -1,4 +1,4 @@
-# PCForge hardware data sourcing and accuracy policy
+# Pixetronics hardware data sourcing and accuracy policy
 
 ## Local hardware catalogue
 
@@ -10,7 +10,7 @@ GPU catalogue rows are GPU family/reference records aligned with the separate be
 
 ## Indian product discovery
 
-PCSpecs publishes indexed Indian hardware directories. Its directory pages show large and changing catalogue counts by category. PCForge links to these pages for additional discovery rather than copying their entire catalogue or using their prices as a live feed.
+PCSpecs publishes indexed Indian hardware directories. Its directory pages show large and changing catalogue counts by category. Pixetronics links to these pages for additional discovery rather than copying their entire catalogue or using their prices as a live feed.
 
 - [Processors](https://pcspecs.in/hardwaredb/cpu)
 - [Graphics cards](https://pcspecs.in/hardwaredb/gpu)
