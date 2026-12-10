@@ -409,7 +409,7 @@ body{min-height:100vh}
 .section-heading h2{font-size:clamp(23px,2.4vw,30px)}
 .section-heading .section-description{max-width:750px}
 .studio-section{min-width:0}
-.studio-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(245px,.75fr);gap:16px;align-items:stretch}
+.studio-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:stretch}
 .viewer-panel{min-width:0;padding:18px}
 .viewer-heading{align-items:center}
 .viewer-controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
@@ -514,7 +514,7 @@ body{min-height:100vh}
 @media(max-width:1120px){
   .sidebar{width:220px}
   .studio-main{margin-left:220px}
-  .studio-grid{grid-template-columns:minmax(0,1.4fr) minmax(225px,.8fr)}
+  .studio-grid{grid-template-columns:minmax(0,1fr)}
   .game-toolbar{grid-template-columns:1fr 1fr}
   .game-selected-gpu{padding:5px 5px 8px}
 }
@@ -647,4 +647,27 @@ body{min-height:100vh}
   .model-part-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .model-part-button{min-height:38px;font-size:9px}
   .model-picker-heading{align-items:flex-start;flex-direction:column;gap:3px}
+}
+
+
+/* Single-canvas 3D workbench: keep the component selector below the large model. */
+.studio-grid{grid-template-columns:minmax(0,1fr)!important}
+.viewer-panel{width:100%;min-width:0}
+.pc3d-stage{
+  width:100%;
+  height:clamp(500px,58vw,690px);
+  min-height:480px;
+}
+.model-part-picker{width:100%;margin-top:16px}
+.model-part-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.model-part-button{min-height:40px}
+.viewer-selected-label{max-width:80ch;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:850px){
+  .studio-grid{grid-template-columns:minmax(0,1fr)!important}
+  .pc3d-stage{height:500px;min-height:420px}
+}
+@media(max-width:620px){
+  .pc3d-stage{height:390px;min-height:340px}
+  .model-part-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .viewer-selected-label{white-space:normal}
 }
