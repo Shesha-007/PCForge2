@@ -27,12 +27,12 @@
     </a>
     <div class="sidebar-caption">WORKSPACE</div>
     <nav class="sidebar-nav" aria-label="Main navigation">
-      <a class="nav-link active" href="#dashboard"><span class="nav-icon">⌂</span><span>Overview</span></a>
-      <a class="nav-link" href="#builder"><span class="nav-icon">▦</span><span>PC Builder</span></a>
-      <a class="nav-link" href="#studio3d"><span class="nav-icon">◇</span><span>3D Studio</span><span class="nav-new">3D</span></a>
-      <a class="nav-link" href="#bench-lab"><span class="nav-icon">◫</span><span>Bench Lab</span></a>
-      <a class="nav-link" href="#compatibility"><span class="nav-icon">✓</span><span>Compatibility</span></a>
-      <a class="nav-link" href="#hardware-catalog"><span class="nav-icon">▤</span><span>Hardware Lab</span></a>
+      <a class="nav-link active" href="#dashboard"><span class="nav-icon">01</span><span>Overview</span></a>
+      <a class="nav-link" href="#builder"><span class="nav-icon">02</span><span>PC Builder</span></a>
+      <a class="nav-link" href="#studio3d"><span class="nav-icon">03</span><span>3D Studio</span><span class="nav-new">3D</span></a>
+      <a class="nav-link" href="#bench-lab"><span class="nav-icon">04</span><span>Bench Lab</span></a>
+      <a class="nav-link" href="#compatibility"><span class="nav-icon">05</span><span>Compatibility</span></a>
+      <a class="nav-link" href="#hardware-catalog"><span class="nav-icon">06</span><span>Hardware Lab</span></a>
       
     </nav>
     <div class="sidebar-bottom">
@@ -42,14 +42,14 @@
   </aside>
   <div class="studio-main">
     <header class="topbar">
-      <div class="topbar-heading"><span class="eyebrow">HARDWARE WORKSPACE</span><strong>Performance cockpit</strong></div>
-      <div class="topbar-actions"><span class="topbar-pill">INDIA · PC HARDWARE</span><span class="profile-mark">PX</span></div>
+      <div class="topbar-heading"><span class="eyebrow">PX // SYSTEM TERMINAL</span><strong>Hardware control interface</strong></div>
+      <div class="topbar-actions"><span class="topbar-pill">SYSTEM ONLINE // IN</span><span class="profile-mark">PX</span></div>
     </header>
 <main class="page">
   <section id="dashboard" class="hero dashboard-hero">
     <div class="hero-copy">
-      <p class="eyebrow">DESIGN · BENCHMARK · OPTIMISE</p>
-      <h1>Build your next<br><span class="accent">performance machine.</span></h1>
+      <p class="eyebrow">BOOT SEQUENCE // BUILD · INSPECT · TEST</p>
+      <h1>Build your next<br><span class="accent">performance machine<span class="cursor-block">_</span></span></h1>
       <p class="hero-text">Configure a custom PC, explore its components in 3D, and review GPU performance references before you choose your parts.</p>
       <div class="hero-tags"><span>158 hardware profiles</span><span>3D build studio</span><span>GPU benchmark references</span></div>
       <div class="hero-actions">
@@ -57,14 +57,31 @@
         <a class="button button-quiet hero-action" href="#studio3d">Explore in 3D</a>
       </div>
     </div>
-    <aside class="hero-panel dashboard-panel">
-      <span class="panel-kicker">YOUR HARDWARE WORKSPACE</span>
-      <div class="hero-number">01</div>
+    <aside class="hero-panel dashboard-panel ascii-terminal-panel">
+      <div class="ascii-monitor-head"><span>PX://CORE_DIAGNOSTICS</span><strong>[ ONLINE ]</strong></div>
+      <pre class="ascii-hero-art" aria-label="ASCII illustration of a desktop computer">
+        .--------------------------------.
+        |  PIXETRONICS // BUILD SYSTEM   |
+        |  ___________________________   |
+        | |                           |  |
+        | |   +-------------------+   |  |
+        | |   | CPU  : READY      |   |  |
+        | |   | GPU  : DETECTED   |   |  |
+        | |   | RAM  : MAPPED     |   |  |
+        | |   | SSD  : MOUNTED    |   |  |
+        | |   +-------------------+   |  |
+        | |___________________________|  |
+        '--------------------------------'
+             ||                  ||
+          ___||__________________||___
+         /____________________________\
+      </pre>
+      <div class="ascii-monitor-foot"><span>BUILD ENGINE</span><span>[ 08 / 08 MODULES ]</span></div>
       <h2>One rig. Every detail.</h2>
       <p>Configure the parts, inspect detailed component models individually, review GPU benchmark context, and run browser-based performance tests.</p>
       <div class="hero-microstats">
-        <div><strong>8</strong><span>component groups</span></div>
-        <div><strong>48</strong><span>GPU references</span></div>
+        <div><strong>08</strong><span>COMPONENT GROUPS</span></div>
+        <div><strong>48</strong><span>GPU REFERENCES</span></div>
       </div>
     </aside>
   </section>
@@ -74,7 +91,7 @@
   </section>
 
   <section id="builder" class="section-heading">
-    <div><p class="eyebrow">01 / CONFIGURATOR</p><h2>Build your configuration</h2></div>
+    <div><p class="eyebrow">[ 01 ] CONFIGURATOR</p><h2>Build your configuration</h2></div>
     <button id="reset-build" class="button button-quiet" type="button">Reset selections</button>
   </section>
 
@@ -113,7 +130,7 @@
 
   <section id="studio3d" class="studio-section section-gap">
     <div class="section-heading">
-      <div><p class="eyebrow">02 / INTERACTIVE BUILD VISUALISER</p><h2>Your PC, in three dimensions.</h2><p class="section-description">Rotate the assembled system or isolate any component for a closer inspection.</p></div>
+      <div><p class="eyebrow">[ 02 ] INTERACTIVE BUILD VISUALISER</p><h2>Your PC, in three dimensions.</h2><p class="section-description">Rotate the assembled system or isolate any component for a closer inspection.</p></div>
       <span class="status-pill status-info">3D PREVIEW</span>
     </div>
     <div class="studio-grid">
@@ -155,11 +172,11 @@
 
   <section class="two-column section-gap">
     <article id="compatibility" class="panel">
-      <div class="panel-heading"><div><p class="eyebrow">02 / VALIDATION</p><h3>Compatibility report</h3></div><span id="compat-pill" class="status-pill status-neutral">Checking</span></div>
+      <div class="panel-heading"><div><p class="eyebrow">[ 03 ] VALIDATION</p><h3>Compatibility report</h3></div><span id="compat-pill" class="status-pill status-neutral">Checking</span></div>
       <div id="compat-report" class="report-list" aria-live="polite"></div>
     </article>
     <article id="benchmarks" class="panel">
-      <div class="panel-heading"><div><p class="eyebrow">03 / PERFORMANCE EVIDENCE</p><h3>GPU benchmark context</h3></div><span class="status-pill status-info">Published test data</span></div>
+      <div class="panel-heading"><div><p class="eyebrow">[ 04 ] PERFORMANCE EVIDENCE</p><h3>GPU benchmark context</h3></div><span class="status-pill status-info">Published test data</span></div>
       <div id="benchmark-card" class="benchmark-card" aria-live="polite"></div>
       <p class="fine-print">These are geometric-mean results from an 11-game rasterisation test suite on the publisher’s test system. They are not per-game results or a prediction for your complete PC build.</p>
       <a class="text-link" href="https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html" target="_blank" rel="noopener noreferrer">Open published GPU hierarchy ↗</a>
@@ -168,7 +185,7 @@
 
   <section id="bench-lab" class="studio-section section-gap">
     <div class="section-heading">
-      <div><p class="eyebrow">04 / LOCAL BROWSER TESTS</p><h2>Bench Lab.</h2><p class="section-description">Run short tests on the browser and device you're using right now.</p></div>
+      <div><p class="eyebrow">[ 05 ] LOCAL BROWSER TESTS</p><h2>Bench Lab.</h2><p class="section-description">Run short tests on the browser and device you're using right now.</p></div>
       <span class="status-pill">LOCAL TEST</span>
     </div>
     <div class="bench-lab-grid">
@@ -196,7 +213,7 @@
 
   <section id="hardware-catalog" class="panel catalog-panel section-gap">
     <div class="panel-heading">
-      <div><p class="eyebrow">04 / HARDWARE DATABASE</p><h2>Explore the component catalogue</h2><p class="section-description" id="catalog-total">Loading curated hardware records…</p></div>
+      <div><p class="eyebrow">[ 06 ] HARDWARE DATABASE</p><h2>Explore the component catalogue</h2><p class="section-description" id="catalog-total">Loading curated hardware records…</p></div>
     </div>
     <div class="catalog-toolbar">
       <label>Search hardware<input id="hardware-search" type="search" placeholder="Search model, brand, SKU, socket or chipset"></label>
