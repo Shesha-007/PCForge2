@@ -3,7 +3,7 @@
 
   // FPSHQ's current public API. The older /api/v1/games catalogue route is no longer used here.
   const API_BASE = "https://fpshq.com/api/public/v1";
-  const GAME_LIMIT = 10;
+  const GAME_LIMIT = 24;
   const POPULAR_GAMES = [
     "Cyberpunk 2077",
     "Counter-Strike 2",
@@ -298,8 +298,18 @@
       const remote = rows.map(makeRemoteGame);
       const merged = new Map();
       const localMatches = games.filter(game => game.name.toLowerCase().includes(normalizedQuery.toLowerCase()));
-      localMatches.forEach(game => merged.set(game.key, game));
-      remote.forEach(game => merged.set(game.key, game));
+      localMatches.forEach(game => merged.set(normalizeName(game.name), game));
+      remote.forEach(game => {
+        const key = normalizeName(game.name);
+        const localMatch = merged.get(key);
+        if (localMatch) {
+          const upgraded = { ...localMatch, slug: game.slug, origin: "FPSHQ" };
+          merged.set(key, upgraded);
+          if (selectedGames.has(localMatch.key)) selectedGames.set(localMatch.key, upgraded);
+        } else {
+          merged.set(key, game);
+        }
+      });
       visibleGames = Array.from(merged.values()).slice(0, 60);
       renderGameList();
       setStatus(remote.length
