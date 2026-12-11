@@ -51,7 +51,7 @@
     "The Elder Scrolls V: Skyrim Special Edition",
     "Horizon Forbidden West Complete Edition",
     "Forza Motorsport",
-    "PUBG: Battlegrounds",
+    "Hades II",
     "Team Fortress 2"
   ];
 
