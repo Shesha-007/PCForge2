@@ -1525,3 +1525,202 @@ button:focus-visible,a:focus-visible,summary:focus-visible{
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+
+
+/* PIXETRONICS // BLACK & GOLD FINISH — KEEP CURRENT TYPEFACES */
+:root{
+  --bg:#070707;
+  --panel:#101010;
+  --line:#5f5028;
+  --muted:#aaa28f;
+  --text:#f4f0e4;
+  --mint:#d4af37;
+  --blue:#e6ca75;
+  --amber:#f0d98b;
+  --red:#df8271;
+  --rgb-cyan:#d4af37;
+  --rgb-magenta:#b99332;
+  --rgb-violet:#b99332;
+}
+body{
+  color:#f4f0e4!important;
+  background:
+    radial-gradient(ellipse at 12% 0%,#b18a2518 0,transparent 34%),
+    radial-gradient(ellipse at 88% 12%,#a77c1c12 0,transparent 30%),
+    linear-gradient(145deg,#070707 0%,#0c0c0c 52%,#050505 100%)!important;
+}
+body::before{
+  background-image:
+    linear-gradient(#d4af3709 1px,transparent 1px),
+    linear-gradient(90deg,#d4af3709 1px,transparent 1px)!important;
+}
+.sidebar{
+  background:linear-gradient(180deg,#101010,#070707 78%)!important;
+  border-right:1px solid #6c5927!important;
+}
+.brand-mark{
+  color:#151108!important;
+  background:linear-gradient(145deg,#f5e6a9 0%,#d4af37 54%,#9a7720 100%)!important;
+  border:1px solid #e8cd6c!important;
+  box-shadow:inset 0 1px 0 #fff9,0 7px 20px #000a,0 0 20px #d4af3728!important;
+}
+.brand small,.sidebar-caption{color:#b99b4f!important}
+.accent,.hero h1 .accent{color:#e0bd4e!important}
+.nav-link{color:#bdb7a7!important}
+.nav-link:hover{
+  background:#211c0e!important;border-color:#8c712a!important;color:#fff4ca!important;
+}
+.nav-link.active{
+  color:#f0d77e!important;
+  background:linear-gradient(100deg,#30250d,#17140b)!important;
+  border-color:#a4862e!important;
+  box-shadow:inset 3px 0 0 #d4af37,0 5px 18px #0008!important;
+}
+.nav-icon{
+  color:#e0bd4e!important;background:#17140b!important;border-color:#7c6529!important;
+}
+.sidebar-bottom{background:#15130b!important;border-color:#6c5927!important}
+.sidebar-status-dot{background:#d4af37!important;box-shadow:0 0 10px #d4af3799!important}
+.topbar{
+  background:#080808ed!important;border-bottom:1px solid #5f5028!important;
+}
+.topbar::after{
+  background:linear-gradient(90deg,transparent,#d4af37bb 24%,#f0d98b66 62%,transparent)!important;
+}
+.topbar-heading .eyebrow,.eyebrow{color:#dcb947!important}
+.topbar-pill{
+  color:#ead17b!important;background:#19160b!important;border-color:#8c732e!important;
+}
+.profile-mark{
+  color:#e3c35b!important;background:#18150a!important;border-color:#a4862e!important;
+}
+.hero h1{color:#f5f0e3!important}
+.hero h1 .accent{color:#e1bd4e!important;text-shadow:0 5px 28px #d4af3730!important}
+.hero-copy,.hero-text{color:#c3bdad!important}
+.hero-tags span{
+  color:#e2dac4!important;background:#11100b!important;border-color:#5b4c25!important;
+}
+.hero-tags span::before{background:#d4af37!important;box-shadow:0 0 8px #d4af3788!important}
+.hero-tags span:nth-child(2)::before,.hero-tags span:nth-child(3)::before{
+  background:#e6ca75!important;box-shadow:0 0 8px #e6ca7588!important;
+}
+.hero-panel,.panel{
+  background:linear-gradient(145deg,#171717 0%,#101010 60%,#0b0b0b 100%)!important;
+  border:1px solid #514521!important;
+  box-shadow:inset 0 1px 0 #ffffff0b,0 18px 48px #000b!important;
+}
+.hero-panel{
+  border-color:#92772e!important;
+  background:
+    radial-gradient(ellipse at 100% 0%,#d4af371b 0,transparent 48%),
+    linear-gradient(145deg,#1c1a12 0%,#121212 64%,#0b0b0b 100%)!important;
+}
+.hero-panel::before,.component-panel::before,.catalog-panel::before,
+.summary-panel::before,.price-notes-panel::before{
+  background:linear-gradient(90deg,transparent,#e2c65c66,transparent)!important;
+}
+.hero-panel::after{border-color:#d4af3744!important;box-shadow:0 0 0 16px #d4af3709,0 0 0 34px #d4af3707,0 0 0 54px #d4af3705!important}
+.ascii-monitor-head,.ascii-monitor-foot{color:#b9a66a!important;border-color:#695728!important}
+.ascii-monitor-head strong,.ascii-monitor-foot span:last-child{color:#e7c75b!important}
+.ascii-hero-art{color:#e2c052!important;text-shadow:0 0 10px #d4af3738!important}
+.ascii-terminal-panel h2{color:#f5edda!important}
+.ascii-terminal-panel p{color:#bbb3a1!important}
+.hero-microstats{border-top-color:#645326!important}
+.hero-microstats strong{color:#e2c052!important}
+.hero-microstats span{color:#aea078!important}
+.notice{
+  border-color:#7d672b!important;border-left-color:#d4af37!important;
+  background:linear-gradient(100deg,#2c240f,#17150e 66%,#101010)!important;
+}
+.notice strong{color:#f0d77e!important}
+.notice p{color:#c7bfa9!important}
+.section-heading h2,.catalog-panel h2{color:#f4eddd!important}
+.panel-heading{border-bottom-color:#4c411f!important}
+.panel-heading h3,.hero-panel h2,.bench-test-card h3{color:#f0eadb!important}
+.component-panel{border-top-color:#d4af37!important}
+.summary-panel{
+  border-color:#8a702b!important;
+  background:radial-gradient(ellipse at 100% 0%,#d4af3724,transparent 48%),linear-gradient(145deg,#211b0e,#12110c 68%,#101010)!important;
+  box-shadow:inset 3px 0 0 #d4af37,inset 0 1px 0 #ffffff0c,0 18px 48px #0009!important;
+}
+.summary-number{color:#e7c654!important;text-shadow:0 5px 22px #d4af3730!important}
+.summary-row{border-bottom-color:#40371d!important;color:#b3aa93!important}
+.summary-row strong,.summary-caption,.summary-footnote{color:#eee5d1!important}
+label{color:#d6cdb8!important}
+select,input{
+  color:#f3ecdb!important;background:#080808!important;
+  border-color:#5e5029!important;
+}
+select:hover,input:hover{border-color:#b49436!important}
+select:focus,input:focus{border-color:#e0bd4e!important;box-shadow:0 0 0 3px #d4af3726,0 0 15px #d4af3712!important}
+.button{
+  color:#171306!important;
+  background:linear-gradient(145deg,#f4e6a8 0%,#d4af37 54%,#a78322 100%)!important;
+  border-color:#ebd276!important;
+  box-shadow:inset 0 1px 0 #fff9,0 5px 16px #0008!important;
+}
+.button:hover{
+  color:#100d03!important;
+  background:linear-gradient(145deg,#fff0b5,#e5c34c 55%,#b88f27)!important;
+  box-shadow:inset 0 1px 0 #fff,0 8px 22px #000a,0 0 18px #d4af3725!important;
+}
+.button-secondary{
+  color:#efd77b!important;background:linear-gradient(145deg,#29220f,#17140b)!important;
+  border-color:#9b7d2c!important;
+}
+.button-secondary:hover{color:#fff0b1!important;background:#352a10!important}
+.button-quiet{color:#d4c9ad!important;background:#17150e!important;border-color:#615027!important}
+.button-quiet:hover{color:#f4dc87!important;border-color:#c2a03a!important;background:#28210e!important}
+.status-pill{color:#ead17b!important;border-color:#806a2c!important;background:#211b0c!important}
+.status-pill.status-info,.status-pill.info{color:#ead17b!important;border-color:#a18432!important;background:#211b0c!important}
+.report-item{background:linear-gradient(145deg,#171717,#0d0d0d)!important;border-color:#45401f!important}
+.report-icon.pass{background:#29230f!important;color:#e5c45a!important}
+.report-icon.warn{background:#342710!important;color:#f0d17a!important}
+.benchmark-card{
+  border-color:#79652b!important;
+  background:radial-gradient(ellipse at 100% 0%,#d4af371b,transparent 54%),linear-gradient(145deg,#17160f,#0b0b0b)!important;
+}
+.benchmark-value{color:#e6c354!important;text-shadow:0 5px 22px #d4af3730!important}
+.benchmark-meta div{background:#ffffff08!important;border-color:#554826!important}
+.benchmark-meta strong{color:#eee5d1!important}
+.text-link,.source-links a,.price-record a,.catalog-directory-links a,.catalog-link{color:#e2c052!important}
+.text-link:hover,.catalog-link:hover{color:#ffedaa!important}
+.price-record{background:linear-gradient(145deg,#171717,#0d0d0d)!important;border-color:#514521!important}
+.price-record .amount{color:#e6c354!important}
+.catalog-directory{color:#ded4be!important;background:#12110c!important;border-color:#5b4c25!important}
+.catalog-card{background:linear-gradient(145deg,#191919,#0d0d0d)!important;border-color:#514521!important}
+.catalog-category{color:#171306!important;background:linear-gradient(145deg,#f4e6a8,#d4af37)!important}
+.catalog-card h3{color:#f1e9d8!important}
+.catalog-brand,.catalog-source{color:#b8ae99!important}
+.catalog-specs span{color:#ded4be!important;background:#ffffff06!important;border-color:#504423!important}
+.catalog-details{border-top-color:#514521!important}
+.catalog-details summary{color:#e2c052!important}
+.catalog-result-count,.catalog-pagination span{color:#b5aa90!important}
+.empty-state{color:#bcb29c!important;background:#11110c!important;border-color:#6a5826!important}
+.pc3d-stage{
+  border-color:#89702d!important;
+  background:
+    linear-gradient(#d4af3710 1px,transparent 1px),
+    linear-gradient(90deg,#d4af3710 1px,transparent 1px),
+    radial-gradient(ellipse at 50% 50%,#302611 0,transparent 58%),
+    #070707!important;
+  box-shadow:inset 0 0 55px #000c!important;
+}
+.stage-badge,.stage-focus-label{color:#e5c65e!important;background:#090909e8!important;border-color:#8d722c!important}
+.stage-badge span{background:#d4af37!important;box-shadow:0 0 9px #d4af37!important}
+.stage-help{color:#b6a16a!important}
+.model-part-picker{background:#11100b!important;border-color:#5b4c25!important}
+.model-picker-heading strong{color:#e9dfc9!important}
+.model-picker-heading span{color:#b5a06a!important}
+.model-part-button{color:#d7cbb0!important;background:#17150e!important;border-color:#5d4d25!important}
+.model-part-button:hover{color:#fff0ad!important;border-color:#d4af37!important;background:#29210d!important}
+.model-part-button.active{color:#171306!important;background:linear-gradient(145deg,#f4e6a8,#d4af37)!important;border-color:#f0d77e!important}
+.bench-symbol{color:#e5c45a!important;background:#1e1a0d!important;border-color:#87702e!important}
+.bench-result strong{color:#e6c354!important}
+.bench-meta{border-top-color:#514521!important;color:#b8ae99!important}
+.bench-status{color:#b8ae99!important}
+.sources-strip{background:linear-gradient(145deg,#1d1a10,#101010)!important;border-color:#6a5527!important;border-left-color:#d4af37!important}
+.footer{border-top-color:#514521!important;color:#b6a77f!important}
+.toast{color:#171306!important;background:#e1c253!important;border-color:#f4df8b!important}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:#e8c957!important}
