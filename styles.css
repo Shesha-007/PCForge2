@@ -1170,3 +1170,27 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px dashed va
     transition:none!important;
   }
 }
+
+
+
+/* Allow the diagnostics card's scan sweep while keeping other panel chrome flat. */
+.ascii-terminal-panel::before{
+  display:block!important;
+  content:""!important;
+  position:absolute!important;
+  left:0;right:0;top:0;height:2px;
+  z-index:3;pointer-events:none;
+  background:#a4ff78!important;
+  opacity:.65;
+  animation:px-terminal-scan 8s ease-in-out infinite;
+}
+.ascii-terminal-panel::after{
+  display:block!important;
+  content:""!important;
+  position:absolute!important;
+  right:10px;bottom:16px;width:52px;height:52px;
+  border:1px solid #4c885588;
+  border-radius:50%;
+  z-index:0;pointer-events:none;
+  animation:px-orbit 20s linear infinite;
+}
