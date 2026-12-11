@@ -1194,3 +1194,156 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px dashed va
   z-index:0;pointer-events:none;
   animation:px-orbit 20s linear infinite;
 }
+
+
+
+/* PIXETRONICS // EXTRA OVERVIEW MOTION DETAILS */
+.overview-boot-strip{
+  display:grid;
+  grid-template-columns:auto minmax(55px,1fr) auto;
+  align-items:center;
+  gap:9px;
+  margin:0 0 12px;
+  padding:7px 9px;
+  border:1px dashed #315b39;
+  background:#061009;
+  color:#85ae8b;
+  font:8px/1.2 "SFMono-Regular",Consolas,monospace;
+  letter-spacing:.08em;
+}
+.overview-boot-strip b{color:#a4ff78;font-weight:600}
+.overview-boot-track{
+  height:4px;
+  overflow:hidden;
+  background:#18301c;
+  border:1px solid #315b39;
+}
+.overview-boot-track i{
+  display:block;
+  width:32%;
+  height:100%;
+  background:#a4ff78;
+  box-shadow:0 0 8px #a4ff7866;
+  animation:px-boot-progress 3.2s ease-in-out infinite;
+}
+.ascii-ssd-status{
+  display:inline-block;
+  color:#b8f6a3;
+  animation:px-ssd-blink 2.6s steps(2,start) infinite;
+}
+.ascii-ssd-status::after{
+  content:"";
+  display:inline-block;
+  width:4px;height:4px;
+  margin-left:4px;
+  vertical-align:middle;
+  background:#a4ff78;
+  box-shadow:0 0 7px #a4ff7888;
+  animation:px-ssd-activity .8s steps(2,start) infinite;
+}
+.ascii-module-status{
+  position:relative;
+}
+.ascii-module-status::after{
+  content:"";
+  position:absolute;
+  width:13px;height:13px;
+  left:50%;top:50%;
+  border:1px solid #a4ff7866;
+  transform:translate(-50%,-50%) scale(.5);
+  border-radius:50%;
+  opacity:0;
+  pointer-events:none;
+  animation:px-cpu-ring 2.8s ease-out infinite;
+}
+.ascii-gpu-meter b{
+  display:inline-block;
+  animation:px-gpu-meter 2.3s ease-in-out infinite,px-gpu-shift 2.3s ease-in-out infinite;
+}
+.ascii-terminal-panel .ascii-fan{
+  filter:drop-shadow(0 0 2px #a4ff7844);
+}
+.ascii-terminal-panel .ascii-fan.fan-two{color:#8ce79b}
+.ascii-terminal-panel .ascii-fan.fan-three{color:#c4ffad}
+.ascii-terminal-panel .ascii-monitor-head{
+  position:relative;
+}
+.ascii-terminal-panel .ascii-monitor-head::after{
+  content:"";
+  display:block;
+  position:absolute;
+  left:0;bottom:-1px;height:1px;width:22%;
+  background:#a4ff78;
+  animation:px-header-trace 4.8s ease-in-out infinite;
+}
+#dashboard .hero-tags span{
+  transition:transform .18s ease,border-color .18s ease,background-color .18s ease;
+}
+#dashboard .hero-tags span:hover{
+  transform:translateY(-3px);
+  border-color:#7eae7e!important;
+  background:#0b1a0e!important;
+}
+#dashboard .hero-panel:hover{
+  border-color:#75a879!important;
+}
+#dashboard .hero-microstats>div{
+  transition:transform .2s ease;
+}
+#dashboard .hero-microstats>div:hover{transform:translateY(-2px)}
+#dashboard .hero-microstats strong{
+  display:inline-block;
+  animation:px-stat-glint 5s ease-in-out infinite;
+}
+#dashboard .hero-microstats>div:nth-child(2) strong{animation-delay:2.5s}
+.button{position:relative;overflow:hidden}
+.button:not(.button-quiet)::after{
+  content:"";
+  position:absolute;
+  top:-40%;bottom:-40%;left:-55%;
+  width:28%;
+  background:linear-gradient(90deg,transparent,#a4ff7820,transparent);
+  transform:skewX(-20deg);
+  animation:px-button-sheen 6s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes px-boot-progress{
+  0%{width:12%;transform:translateX(0)}
+  55%{width:85%;transform:translateX(0)}
+  80%{width:100%;transform:translateX(0)}
+  100%{width:12%;transform:translateX(0)}
+}
+@keyframes px-ssd-blink{0%,70%,100%{opacity:1}78%,88%{opacity:.45}}
+@keyframes px-ssd-activity{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes px-cpu-ring{
+  0%{opacity:0;transform:translate(-50%,-50%) scale(.4)}
+  30%{opacity:.75}
+  100%{opacity:0;transform:translate(-50%,-50%) scale(1.8)}
+}
+@keyframes px-gpu-shift{
+  0%,100%{letter-spacing:-.08em}
+  50%{letter-spacing:.02em}
+}
+@keyframes px-header-trace{
+  0%{left:0;width:8%;opacity:.25}
+  45%{width:30%;opacity:.9}
+  100%{left:92%;width:8%;opacity:.25}
+}
+@keyframes px-stat-glint{
+  0%,85%,100%{text-shadow:none}
+  92%{text-shadow:0 0 8px #a4ff7855}
+}
+@keyframes px-button-sheen{
+  0%,65%{left:-55%;opacity:0}
+  72%{opacity:1}
+  90%,100%{left:130%;opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .overview-boot-track i,.ascii-ssd-status,.ascii-ssd-status::after,
+  .ascii-module-status::after,.ascii-gpu-meter b,
+  .ascii-terminal-panel .ascii-monitor-head::after,
+  #dashboard .hero-microstats strong,.button:not(.button-quiet)::after{
+    animation:none!important;
+  }
+  #dashboard .hero-tags span,#dashboard .hero-microstats>div{transition:none!important}
+}
