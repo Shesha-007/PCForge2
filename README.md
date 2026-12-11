@@ -21,6 +21,7 @@ India-focused PC building and performance workspace. Configure a parts list, che
 - `data/benchmarks.json` — separate published GPU benchmark reference dataset.
 - `app.js` — catalogue loading, searching, build summary and compatibility checks.
 - `studio.js` — interactive Three.js component viewer and browser Bench Lab.
+- `fps.js` — Game FPS menu using FPSHQ's public API for per-game results.
 - `docs/data-sourcing.md` — provenance, limitations and data rules.
 
 ## Accuracy and data integrity
@@ -31,6 +32,7 @@ India-focused PC building and performance workspace. Configure a parts list, che
 - CPU socket checks are preliminary. Always check motherboard CPU support lists, BIOS version and memory QVL.
 - A compatibility report is not a certification that a complete PC is safe or purchase-ready.
 - Benchmark suite FPS is not per-game FPS and is not a forecast for a selected CPU/GPU pair.
+- The separate Game FPS menu queries FPSHQ for selected game/GPU/CPU/resolution/preset combinations. It labels measured results, review-data aggregates and model estimates separately; it is not a live game test.
 
 ## Indian hardware listing directories
 
@@ -63,7 +65,7 @@ Open `http://localhost:8000`.
 
 1. Add more exact SKU variants for motherboards, memory kits, SSDs, PSUs, cases and coolers.
 2. Add licensed, exact manufacturer GLB/GLTF assets for more product-accurate component visualisation.
-3. Optionally reintroduce per-game benchmark results when a stable, authorised data source and traceable test records are available.
+3. Expand Game FPS coverage as FPSHQ and other licensed benchmark sources add supported game/GPU combinations.
 4. Add board-partner GPU size/power/connector checks and more exact CPU BIOS/QVL support.
 5. Add automated unit tests and browser end-to-end tests.
 
