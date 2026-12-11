@@ -53,11 +53,11 @@ Never present missing data as zero, compatible, in-stock or currently priced.
 ## Per-game FPS menu
 
 Pixetronics' Game FPS menu uses the public FPSHQ API:
-- API documentation: https://fpshq.com/en/api-docs/
+- API documentation: https://fpshq.com/api/
 - Data and license: https://fpshq.com/en/data/
 - License: Creative Commons Attribution 4.0 (CC BY 4.0); attribution and source links are displayed beside the estimator and each result.
 
-The menu requests a result for the selected game, GPU, optional CPU, resolution and graphics preset. It labels each result as a measured benchmark, review-data aggregate or FPSHQ model estimate using the API's source and basis fields. Uncertainty ranges, 1% lows and CPU bottleneck notes are shown only when returned by the API.
+The menu uses the current public API's `/games?q=` and `/gpus?q=` search endpoints to resolve game and GPU slugs, then requests a result for the selected game, GPU, optional CPU, resolution and graphics preset. It labels each result as a measured benchmark, review-data aggregate or FPSHQ model estimate using the API's source and basis fields. Uncertainty ranges, 1% lows and CPU bottleneck notes are shown only when returned by the API.
 
 These results are not live tests performed on the visitor's PC. CPU correction is included only when the API matches the selected processor; otherwise the result should be treated as GPU-focused. Actual performance varies with exact board model and power limit, cooling, memory, drivers, game version, settings and scene.
 
