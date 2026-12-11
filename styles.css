@@ -747,7 +747,7 @@ body::after{background:radial-gradient(ellipse at center,transparent 35%,#000b 1
   background:transparent!important;
   border:1px solid #315b39;
   color:var(--mint)!important;
-  font:10px/1 inherit;
+  font-family:inherit;font-size:10px;line-height:1;
   letter-spacing:0;
 }
 .sidebar-bottom{
@@ -816,7 +816,7 @@ body::after{background:radial-gradient(ellipse at center,transparent 35%,#000b 1
   border-bottom:1px dashed #315b39;
   padding:8px 0;
   color:#85aa88;
-  font:10px/1.4 inherit;
+  font-family:inherit;font-size:10px;line-height:1.4;
   letter-spacing:.08em;
 }
 .ascii-monitor-head strong,.ascii-monitor-foot span:last-child{color:var(--mint)}
@@ -829,7 +829,7 @@ body::after{background:radial-gradient(ellipse at center,transparent 35%,#000b 1
   text-shadow:0 0 9px #83ff6b30;
   white-space:pre;
 }
-.ascii-terminal-panel h2{font:600 16px/1.4 inherit;color:#e1ffe0;margin:14px 0 4px}
+.ascii-terminal-panel h2{font-family:inherit;font-size:16px;font-weight:600;line-height:1.4;color:#e1ffe0;margin:14px 0 4px}
 .ascii-terminal-panel p{color:#9db79f!important}
 .hero-microstats{border-top:1px dashed #315b39!important}
 .hero-microstats strong{color:var(--mint)!important;font-family:inherit}
