@@ -16,6 +16,7 @@
 }
 </script>
 <script src="./app.js" defer></script>
+<script src="./fps.js" defer></script>
 <script type="module" src="./studio.js"></script>
 </head>
 <body>
@@ -30,9 +31,10 @@
       <a class="nav-link active" href="#dashboard"><span class="nav-icon">01</span><span>Overview</span></a>
       <a class="nav-link" href="#builder"><span class="nav-icon">02</span><span>PC Builder</span></a>
       <a class="nav-link" href="#studio3d"><span class="nav-icon">03</span><span>3D Studio</span><span class="nav-new">3D</span></a>
-      <a class="nav-link" href="#bench-lab"><span class="nav-icon">04</span><span>Bench Lab</span></a>
-      <a class="nav-link" href="#compatibility"><span class="nav-icon">05</span><span>Compatibility</span></a>
-      <a class="nav-link" href="#hardware-catalog"><span class="nav-icon">06</span><span>Hardware Lab</span></a>
+      <a class="nav-link" href="#game-fps"><span class="nav-icon">04</span><span>Game FPS</span></a>
+      <a class="nav-link" href="#bench-lab"><span class="nav-icon">05</span><span>Bench Lab</span></a>
+      <a class="nav-link" href="#compatibility"><span class="nav-icon">06</span><span>Compatibility</span></a>
+      <a class="nav-link" href="#hardware-catalog"><span class="nav-icon">07</span><span>Hardware Lab</span></a>
       
     </nav>
     <div class="sidebar-bottom">
@@ -189,9 +191,74 @@
     </article>
   </section>
 
-  <section id="bench-lab" class="studio-section section-gap">
+    <section id="game-fps" class="studio-section section-gap">
     <div class="section-heading">
-      <div><p class="eyebrow">[ 05 ] LOCAL BROWSER TESTS</p><h2>Bench Lab.</h2><p class="section-description">Run short tests on the browser and device you're using right now.</p></div>
+      <div>
+        <p class="eyebrow">[ 05 ] GAME PERFORMANCE</p>
+        <h2>Game FPS estimator</h2>
+        <p class="section-description">Choose several popular games and compare expected performance using the CPU and GPU selected in PC Builder.</p>
+      </div>
+      <span class="status-pill status-info">FPSHQ DATA</span>
+    </div>
+    <div class="game-fps-layout">
+      <article class="panel fps-controls-panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">CURRENT BUILD</p><h3>Test configuration</h3></div>
+          <span class="status-pill">FROM PC BUILDER</span>
+        </div>
+        <div class="fps-hardware-summary">
+          <div><span>PROCESSOR</span><strong id="fps-cpu-label">Reading PC Builder…</strong></div>
+          <div><span>GRAPHICS CARD</span><strong id="fps-gpu-label">Reading PC Builder…</strong></div>
+        </div>
+        <div class="field-grid fps-options-grid">
+          <label>Resolution
+            <select id="fps-resolution">
+              <option value="1080p">1080p</option>
+              <option value="1440p" selected>1440p</option>
+              <option value="4K">4K</option>
+            </select>
+          </label>
+          <label>Graphics preset
+            <select id="fps-preset">
+              <option value="low">Low</option>
+              <option value="medium">Medium</option>
+              <option value="high" selected>High</option>
+              <option value="ultra">Ultra</option>
+            </select>
+          </label>
+        </div>
+        <div class="fps-game-list-heading">
+          <div><strong>Choose games</strong><span id="fps-selection-count">Loading popular games…</span></div>
+          <div class="fps-game-list-actions">
+            <button id="fps-select-top" class="button button-quiet" type="button">Top picks</button>
+            <button id="fps-clear-games" class="button button-quiet" type="button">Clear</button>
+          </div>
+        </div>
+        <label class="fps-search-label">Find a game
+          <input id="fps-game-search" type="search" placeholder="Search popular games…" autocomplete="off">
+        </label>
+        <div id="fps-game-list" class="fps-game-list" aria-label="Popular games">
+          <div class="empty-state">Loading the game list from FPSHQ…</div>
+        </div>
+        <button id="fps-run" class="button fps-run-button" type="button" disabled>Estimate FPS for selected games</button>
+        <p id="fps-status" class="fine-print fps-status" role="status" aria-live="polite">Getting the popular games list…</p>
+      </article>
+      <article class="panel fps-results-panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">RESULTS</p><h3>Expected game performance</h3></div>
+          <span id="fps-result-status" class="status-pill">WAITING</span>
+        </div>
+        <div id="fps-results" class="fps-results" aria-live="polite">
+          <div class="empty-state">Select a few games, then run the estimator to see FPS results here.</div>
+        </div>
+      </article>
+    </div>
+    <p class="fine-print fps-attribution">These are published benchmarks or FPSHQ estimates, not a live test of games running on this website. Results vary with the exact laptop/desktop GPU, power limits, cooling, drivers, game version and scene. CPU correction is included only when FPSHQ matches the selected processor. <a href="https://fpshq.com/en/api-docs/" target="_blank" rel="noopener noreferrer">FPSHQ API methodology</a> · Data used under CC BY 4.0 with attribution.</p>
+  </section>
+
+<section id="bench-lab" class="studio-section section-gap">
+    <div class="section-heading">
+      <div><p class="eyebrow">[ 06 ] LOCAL BROWSER TESTS</p><h2>Bench Lab.</h2><p class="section-description">Run short tests on the browser and device you're using right now.</p></div>
       <span class="status-pill">LOCAL TEST</span>
     </div>
     <div class="bench-lab-grid">
@@ -219,7 +286,7 @@
 
   <section id="hardware-catalog" class="panel catalog-panel section-gap">
     <div class="panel-heading">
-      <div><p class="eyebrow">[ 06 ] HARDWARE DATABASE</p><h2>Explore the component catalogue</h2><p class="section-description" id="catalog-total">Loading curated hardware records…</p></div>
+      <div><p class="eyebrow">[ 07 ] HARDWARE DATABASE</p><h2>Explore the component catalogue</h2><p class="section-description" id="catalog-total">Loading curated hardware records…</p></div>
     </div>
     <div class="catalog-toolbar">
       <label>Search hardware<input id="hardware-search" type="search" placeholder="Search model, brand, SKU, socket or chipset"></label>
