@@ -1364,3 +1364,179 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px dashed va
   color:#6da875;
 }
 .button:not(.button-quiet)::before{content:"[ "!important}
+
+
+
+/* GAME FPS MENU — sourced estimates with the terminal visual language */
+#game-fps{scroll-margin-top:96px}
+.game-fps-layout{
+  display:grid;
+  grid-template-columns:minmax(320px,.78fr) minmax(0,1.22fr);
+  gap:15px;
+  align-items:start;
+}
+.fps-controls-panel,.fps-results-panel{min-width:0}
+.fps-hardware-summary{
+  display:grid;
+  gap:8px;
+  margin:0 0 16px;
+}
+.fps-hardware-summary>div{
+  display:grid;
+  grid-template-columns:92px minmax(0,1fr);
+  gap:10px;
+  align-items:center;
+  padding:9px 10px;
+  background:#07100a;
+  border:1px dashed #315b39;
+}
+.fps-hardware-summary span{
+  color:#73977a;
+  font:8px "SFMono-Regular",Consolas,monospace;
+  letter-spacing:.08em;
+}
+.fps-hardware-summary strong{
+  min-width:0;
+  color:#d9f3d8;
+  font-size:10px;
+  overflow-wrap:anywhere;
+}
+.fps-options-grid{margin:14px 0}
+.fps-game-list-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin:17px 0 9px;
+}
+.fps-game-list-heading>div:first-child{display:grid;gap:3px}
+.fps-game-list-heading strong{color:#d9f3d8;font-size:11px}
+.fps-game-list-heading span{color:#8eaa91;font-size:9px}
+.fps-game-list-actions{display:flex;gap:6px}
+.fps-game-list-actions .button{font-size:9px;padding:6px 8px}
+.fps-search-label{margin:8px 0 10px}
+.fps-search-label input{min-height:36px}
+.fps-game-list{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:6px;
+  max-height:320px;
+  overflow:auto;
+  padding:2px 3px 4px 0;
+}
+.fps-game-choice{
+  display:flex;
+  flex-direction:row;
+  align-items:flex-start;
+  gap:8px;
+  padding:9px 8px;
+  min-width:0;
+  border:1px solid #294b30;
+  background:#050b06;
+  cursor:pointer;
+  transition:background .15s ease,border-color .15s ease;
+}
+.fps-game-choice:hover{background:#0b170d;border-color:#5b8b60}
+.fps-game-choice input{
+  width:14px;height:14px;min-height:14px;
+  flex:0 0 14px;
+  margin:1px 0 0;
+  accent-color:#a4ff78;
+  box-shadow:none!important;
+}
+.fps-game-choice-copy{display:grid;gap:3px;min-width:0}
+.fps-game-choice-copy strong{
+  color:#d8f3d7;
+  font-size:9px;
+  line-height:1.35;
+  overflow-wrap:anywhere;
+}
+.fps-game-choice-copy small{
+  color:#79977d;
+  font:7px "SFMono-Regular",Consolas,monospace;
+  letter-spacing:.06em;
+}
+.fps-run-button{width:100%;margin-top:13px;min-height:42px}
+.fps-status{min-height:18px;margin:10px 0 0}
+.fps-status.is-error,.fps-result-error{color:#ff9a9a!important}
+.fps-results{min-width:0}
+.fps-results-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.fps-result-card{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  padding:12px;
+  background:#050b06;
+  border:1px solid #315b39;
+  animation:px-fps-card-in .35s ease-out both;
+}
+.fps-result-card:nth-child(2){animation-delay:.04s}
+.fps-result-card:nth-child(3){animation-delay:.08s}
+.fps-result-card:nth-child(4){animation-delay:.12s}
+.fps-result-card-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:8px;
+  border-bottom:1px dashed #315b39;
+  padding-bottom:8px;
+}
+.fps-result-card h4{
+  min-width:0;
+  margin:0;
+  color:#e4f6e2;
+  font-size:11px;
+  line-height:1.4;
+  overflow-wrap:anywhere;
+}
+.fps-source-badge{
+  flex:0 0 auto;
+  color:#b5e8a6;
+  font:7px "SFMono-Regular",Consolas,monospace;
+  border:1px solid #47794b;
+  padding:4px 5px;
+  text-align:center;
+}
+.fps-source-badge.is-error{color:#ffaaaa;border-color:#8a4343}
+.fps-result-main{display:flex;align-items:baseline;gap:8px;margin:12px 0 2px}
+.fps-result-main strong{
+  color:#a4ff78;
+  font:700 30px/1 "DM Sans",Arial,sans-serif;
+  letter-spacing:-.04em;
+}
+.fps-result-main span{
+  color:#81a783;
+  font:8px "SFMono-Regular",Consolas,monospace;
+  letter-spacing:.1em;
+}
+.fps-range-note{margin:4px 0;color:#a0c99a;font-size:9px}
+.fps-result-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:10px 0}
+.fps-result-stat{
+  display:grid;gap:4px;
+  min-width:0;padding:7px;
+  background:#0b170d;border:1px solid #1e3d25;
+}
+.fps-result-stat span{color:#78967c;font:7px "SFMono-Regular",Consolas,monospace}
+.fps-result-stat strong{color:#d7efd4;font-size:9px;overflow-wrap:anywhere}
+.fps-result-settings{margin:3px 0 7px;color:#8aa58c;font:8px "SFMono-Regular",Consolas,monospace}
+.fps-source-link{margin-top:auto;color:#a4ff78;font-size:9px;text-decoration:none}
+.fps-source-link:hover{color:#d8ffd2;text-decoration:underline}
+.fps-result-error{margin:10px 0 0;font-size:10px;line-height:1.5}
+.fps-attribution{max-width:1100px;margin-top:13px}
+.fps-attribution a{color:#a4ff78;text-decoration:none}
+.fps-attribution a:hover{text-decoration:underline}
+@keyframes px-fps-card-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:950px){
+  .game-fps-layout{grid-template-columns:1fr}
+  .fps-game-list{max-height:260px}
+}
+@media(max-width:620px){
+  .fps-game-list,.fps-results-grid{grid-template-columns:1fr}
+  .fps-game-list-heading{align-items:flex-start;flex-direction:column}
+  .fps-hardware-summary>div{grid-template-columns:78px minmax(0,1fr)}
+  .fps-result-main strong{font-size:28px}
+}
+@media(prefers-reduced-motion:reduce){
+  .fps-result-card{animation:none!important}
+  .fps-game-choice{transition:none!important}
+}
