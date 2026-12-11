@@ -1724,3 +1724,152 @@ select:focus,input:focus{border-color:#e0bd4e!important;box-shadow:0 0 0 3px #d4
 .footer{border-top-color:#514521!important;color:#b6a77f!important}
 .toast{color:#171306!important;background:#e1c253!important;border-color:#f4df8b!important}
 button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:#e8c957!important}
+
+
+
+/* PIXETRONICS // PURE YELLOW GOLD — NO AMBER / COPPER / ORANGE */
+:root{
+  --bg:#070707;
+  --panel:#101010;
+  --line:#5e5428;
+  --muted:#aaa58f;
+  --text:#f6f2df;
+  --mint:#e6c94f;
+  --blue:#f5e28a;
+  --amber:#f5e28a;
+  --rgb-cyan:#e6c94f;
+  --rgb-magenta:#c8ad3e;
+  --rgb-violet:#c8ad3e;
+}
+body{
+  background:
+    radial-gradient(ellipse at 12% 0%,#d6b94016 0,transparent 34%),
+    radial-gradient(ellipse at 88% 12%,#b69b2b10 0,transparent 30%),
+    linear-gradient(145deg,#070707 0%,#0c0c0b 52%,#050505 100%)!important;
+}
+body::before{
+  background-image:
+    linear-gradient(#e6c94f09 1px,transparent 1px),
+    linear-gradient(90deg,#e6c94f09 1px,transparent 1px)!important;
+}
+.sidebar{border-right-color:#655925!important}
+.brand-mark{
+  color:#151205!important;
+  background:linear-gradient(145deg,#fff3ad 0%,#e6c94f 55%,#b79b2d 100%)!important;
+  border-color:#f5df78!important;
+  box-shadow:inset 0 1px 0 #fff9,0 7px 20px #000a,0 0 20px #e6c94f28!important;
+}
+.brand small,.sidebar-caption{color:#c5b45d!important}
+.accent,.hero h1 .accent{color:#f0d65e!important}
+.nav-link:hover{background:#211e0d!important;border-color:#94802f!important;color:#fff8d5!important}
+.nav-link.active{
+  color:#f7e78f!important;
+  background:linear-gradient(100deg,#30290e,#17160b)!important;
+  border-color:#a18b32!important;
+  box-shadow:inset 3px 0 0 #e6c94f,0 5px 18px #0008!important;
+}
+.nav-icon{color:#f0d65e!important;background:#17160b!important;border-color:#81702c!important}
+.sidebar-bottom{background:#15140b!important;border-color:#6c6029!important}
+.sidebar-status-dot{background:#e6c94f!important;box-shadow:0 0 10px #e6c94f99!important}
+.topbar{border-bottom-color:#5d5329!important}
+.topbar::after{background:linear-gradient(90deg,transparent,#e6c94fbb 24%,#fff0a466 62%,transparent)!important}
+.topbar-heading .eyebrow,.eyebrow{color:#f0d65e!important}
+.topbar-pill{color:#f4e38d!important;background:#19180b!important;border-color:#92802f!important}
+.profile-mark{color:#f0d65e!important;background:#18170a!important;border-color:#a18b32!important}
+.hero h1 .accent{color:#f0d65e!important;text-shadow:0 5px 28px #e6c94f30!important}
+.hero-copy,.hero-text{color:#c9c4af!important}
+.hero-tags span{color:#e8e1c8!important;background:#11110b!important;border-color:#5c532a!important}
+.hero-tags span::before{background:#e6c94f!important;box-shadow:0 0 8px #e6c94f88!important}
+.hero-tags span:nth-child(2)::before,.hero-tags span:nth-child(3)::before{background:#f5e28a!important;box-shadow:0 0 8px #f5e28a88!important}
+.hero-panel,.panel{
+  background:linear-gradient(145deg,#171714 0%,#10100e 60%,#0b0b0a 100%)!important;
+  border-color:#514925!important;
+}
+.hero-panel{
+  border-color:#93802d!important;
+  background:radial-gradient(ellipse at 100% 0%,#e6c94f1b 0,transparent 48%),linear-gradient(145deg,#1c1a11 0%,#12120e 64%,#0b0b0a 100%)!important;
+}
+.hero-panel::before,.component-panel::before,.catalog-panel::before,.summary-panel::before,.price-notes-panel::before{
+  background:linear-gradient(90deg,transparent,#f2df7b66,transparent)!important;
+}
+.hero-panel::after{
+  border-color:#e6c94f44!important;
+  box-shadow:0 0 0 16px #e6c94f09,0 0 0 34px #e6c94f07,0 0 0 54px #e6c94f05!important;
+}
+.ascii-monitor-head,.ascii-monitor-foot{color:#c3b570!important;border-color:#6e612d!important}
+.ascii-monitor-head strong,.ascii-monitor-foot span:last-child{color:#f3dc70!important}
+.ascii-hero-art{color:#f0d65e!important;text-shadow:0 0 10px #e6c94f38!important}
+.hero-microstats{border-top-color:#695c2b!important}
+.hero-microstats strong{color:#f0d65e!important}
+.hero-microstats span{color:#b9ad7d!important}
+.notice{border-color:#807132!important;border-left-color:#e6c94f!important;background:linear-gradient(100deg,#2b260f,#17160e 66%,#10100e)!important}
+.notice strong{color:#f5e58e!important}
+.notice p{color:#d0c9ad!important}
+.panel-heading{border-bottom-color:#4e4623!important}
+.component-panel{border-top-color:#e6c94f!important}
+.summary-panel{
+  border-color:#8c792d!important;
+  background:radial-gradient(ellipse at 100% 0%,#e6c94f24,transparent 48%),linear-gradient(145deg,#211e0e,#12120c 68%,#10100e)!important;
+  box-shadow:inset 3px 0 0 #e6c94f,inset 0 1px 0 #ffffff0c,0 18px 48px #0009!important;
+}
+.summary-number{color:#f0d65e!important;text-shadow:0 5px 22px #e6c94f30!important}
+.summary-row{border-bottom-color:#403a1d!important}
+select,input{border-color:#60552a!important}
+select:hover,input:hover{border-color:#b39c36!important}
+select:focus,input:focus{border-color:#f0d65e!important;box-shadow:0 0 0 3px #e6c94f26,0 0 15px #e6c94f12!important}
+.button{
+  color:#171505!important;
+  background:linear-gradient(145deg,#fff5bb 0%,#e6c94f 54%,#b69c31 100%)!important;
+  border-color:#f5e58a!important;
+  box-shadow:inset 0 1px 0 #fff9,0 5px 16px #0008!important;
+}
+.button:hover{
+  color:#100f03!important;
+  background:linear-gradient(145deg,#fff9cf,#f1dc69 55%,#c5ac39)!important;
+  box-shadow:inset 0 1px 0 #fff,0 8px 22px #000a,0 0 18px #e6c94f25!important;
+}
+.button-secondary{color:#f3e18a!important;background:linear-gradient(145deg,#29250f,#17160b)!important;border-color:#a18b32!important}
+.button-secondary:hover{color:#fff8c6!important;background:#35300f!important}
+.button-quiet{border-color:#675a29!important}
+.button-quiet:hover{color:#fff1a6!important;border-color:#d1b843!important;background:#28240d!important}
+.status-pill{color:#f1df83!important;border-color:#89772f!important;background:#211e0d!important}
+.status-pill.status-info,.status-pill.info{color:#f1df83!important;border-color:#a18b32!important;background:#211e0d!important}
+.report-item{border-color:#494222!important}
+.report-icon.pass{background:#29250e!important;color:#ecd45e!important}
+.report-icon.warn{background:#342c10!important;color:#f5e58a!important}
+.benchmark-card{border-color:#7e6d2d!important;background:radial-gradient(ellipse at 100% 0%,#e6c94f1b,transparent 54%),linear-gradient(145deg,#17170f,#0b0b0a)!important}
+.benchmark-value{color:#f0d65e!important;text-shadow:0 5px 22px #e6c94f30!important}
+.benchmark-meta div{border-color:#574d26!important}
+.text-link,.source-links a,.price-record a,.catalog-directory-links a,.catalog-link{color:#f0d65e!important}
+.text-link:hover,.catalog-link:hover{color:#fff4b3!important}
+.price-record{border-color:#514925!important}
+.price-record .amount{color:#f0d65e!important}
+.catalog-directory{border-color:#5c532a!important}
+.catalog-card{border-color:#514925!important}
+.catalog-category{color:#171505!important;background:linear-gradient(145deg,#fff5bb,#e6c94f)!important}
+.catalog-specs span{border-color:#554b25!important}
+.catalog-details{border-top-color:#514925!important}
+.catalog-details summary{color:#f0d65e!important}
+.empty-state{border-color:#76652c!important}
+.pc3d-stage{
+  border-color:#93802d!important;
+  background:
+    linear-gradient(#e6c94f10 1px,transparent 1px),
+    linear-gradient(90deg,#e6c94f10 1px,transparent 1px),
+    radial-gradient(ellipse at 50% 50%,#302b12 0,transparent 58%),
+    #070707!important;
+}
+.stage-badge,.stage-focus-label{color:#f2df79!important;border-color:#988332!important}
+.stage-badge span{background:#e6c94f!important;box-shadow:0 0 9px #e6c94f!important}
+.stage-help{color:#c0b16b!important}
+.model-part-picker{border-color:#5c532a!important}
+.model-part-button{border-color:#62572a!important}
+.model-part-button:hover{color:#fff2a8!important;border-color:#e6c94f!important;background:#29250d!important}
+.model-part-button.active{color:#171505!important;background:linear-gradient(145deg,#fff5bb,#e6c94f)!important;border-color:#f5e58a!important}
+.bench-symbol{color:#ecd45e!important;background:#1e1c0d!important;border-color:#8c792f!important}
+.bench-result strong{color:#f0d65e!important}
+.bench-meta{border-top-color:#514925!important}
+.sources-strip{background:linear-gradient(145deg,#1d1c10,#10100e)!important;border-color:#70602b!important;border-left-color:#e6c94f!important}
+.footer{border-top-color:#514925!important}
+.toast{background:#ecd45e!important;border-color:#fff0a0!important;color:#171505!important}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:#f0d65e!important}
