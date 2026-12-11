@@ -2653,3 +2653,226 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #ed
   }
   #dashboard .hero-actions .button{transition:none!important}
 }
+
+
+
+/* PIXETRONICS // OBSIDIAN BURGUNDY + SMOKED PURPLE */
+:root{
+  --bg:#08080c;
+  --panel:#121016;
+  --line:#3b293f;
+  --muted:#aaa0ad;
+  --text:#f0ebf1;
+  --mint:#a3334b;
+  --blue:#a58abb;
+  --amber:#b18ba0;
+  --red:#bd405b;
+  --rgb-cyan:#806493;
+  --rgb-magenta:#77405d;
+  --rgb-violet:#806493;
+}
+body{
+  color:#f0ebf1!important;
+  background:#08080c!important;
+  background-image:none!important;
+}
+.sidebar{background:#09080d!important;border-right-color:#39263e!important}
+.brand-mark{
+  color:#f6edf5!important;
+  background:#54283f!important;
+  border-color:#92516e!important;
+}
+.brand small,.sidebar-caption{color:#a18ba7!important}
+.accent,.hero h1 .accent{color:#b13d57!important}
+.nav-link{color:#b8aebb!important}
+.nav-link:hover{
+  color:#f2eaf3!important;
+  background:#19121e!important;
+  border-color:#63446e!important;
+}
+.nav-link.active{
+  color:#e0c8e6!important;
+  background:#1d1423!important;
+  border-color:#704c7d!important;
+  box-shadow:inset 3px 0 0 #a3334b!important;
+}
+.nav-icon{
+  color:#b18cbe!important;
+  background:#17111d!important;
+  border-color:#60476c!important;
+}
+.sidebar-bottom{background:#120e17!important;border-color:#49334f!important}
+.sidebar-status-dot{background:#a3334b!important}
+.topbar{background:#0b090f!important;border-bottom-color:#38263e!important}
+.topbar-heading .eyebrow,.eyebrow{color:#ad83b7!important}
+.topbar-pill{
+  color:#d6bedc!important;
+  background:#1a1220!important;
+  border-color:#654875!important;
+}
+.profile-mark{
+  color:#d2b9dc!important;
+  background:#1b1321!important;
+  border-color:#704d7e!important;
+}
+.hero h1 .accent{color:#ae3852!important}
+.hero-copy,.hero-text{color:#b9afbc!important}
+.hero-tags span{
+  color:#d9cfdd!important;
+  background:#141019!important;
+  border-color:#47334f!important;
+}
+.hero-tags span::before{background:#a3334b!important}
+.hero-tags span:nth-child(2)::before,.hero-tags span:nth-child(3)::before{background:#806493!important}
+.hero-panel,.panel{
+  color:#eee8f0!important;
+  background:#121016!important;
+  border-color:#49334f!important;
+}
+.hero-panel{background:#130f17!important;border-color:#63446f!important}
+.ascii-monitor-head,.ascii-monitor-foot{
+  color:#ad9bb1!important;border-color:#49334f!important;
+}
+.ascii-monitor-head strong,.ascii-monitor-foot span:last-child{color:#c0a6ce!important}
+.ascii-hero-art{color:#bd7188!important}
+.ascii-terminal-panel h2{color:#f0e9f2!important}
+.ascii-terminal-panel p{color:#b9afbd!important}
+.hero-microstats{border-top-color:#49334f!important}
+.hero-microstats strong{color:#b77b9a!important}
+.hero-microstats span{color:#a99aad!important}
+.notice{
+  color:#e9e1eb!important;
+  background:#18121d!important;
+  border-color:#654775!important;
+  border-left-color:#9e304a!important;
+}
+.notice strong{color:#d4b2da!important}
+.notice p{color:#c0b4c4!important}
+.section-heading h2,.catalog-panel h2{color:#f0ebf2!important}
+.section-heading .muted,.section-description{color:#aaa0ae!important}
+.panel-heading{border-bottom-color:#443047!important}
+.panel-heading h3,.hero-panel h2,.bench-test-card h3{color:#eee8f1!important}
+.component-panel{border-top-color:#9e304a!important;background:#121016!important}
+.summary-panel{
+  background:#17111d!important;
+  border-color:#654775!important;
+  box-shadow:inset 3px 0 0 #9e304a!important;
+}
+.summary-number{color:#bb708a!important}
+.summary-row{border-bottom-color:#423047!important;color:#b5a9b9!important}
+.summary-row strong,.summary-caption,.summary-footnote{color:#e5dce8!important}
+label{color:#c9bdce!important}
+select,input{
+  color:#f0eaf2!important;
+  background:#0c0a10!important;
+  border-color:#4c3653!important;
+}
+select:hover,input:hover{border-color:#806493!important}
+select:focus,input:focus{
+  border-color:#a3334b!important;
+  box-shadow:0 0 0 2px #a3334b33!important;
+}
+.button{
+  color:#fff!important;
+  background:#8d263d!important;
+  border-color:#b24660!important;
+}
+.button:hover{color:#fff!important;background:#a22e49!important;border-color:#c65a72!important}
+.button-secondary{
+  color:#d2b6dc!important;
+  background:#21162a!important;
+  border-color:#77558a!important;
+}
+.button-secondary:hover{color:#f3e6f7!important;background:#30203b!important}
+.button-quiet{
+  color:#cfc2d4!important;
+  background:#17121c!important;
+  border-color:#55415f!important;
+}
+.button-quiet:hover{color:#f5eafa!important;background:#24182c!important;border-color:#806493!important}
+.status-pill{
+  color:#d3b9dc!important;
+  background:#1b1322!important;
+  border-color:#684a76!important;
+}
+.status-pill.status-info,.status-pill.info{
+  color:#c7a9d4!important;
+  background:#201627!important;
+  border-color:#806493!important;
+}
+.report-item{background:#100d14!important;border-color:#443047!important}
+.report-icon.pass{color:#b88fca!important;background:#21172a!important}
+.report-icon.warn{color:#c7a8c9!important;background:#281c29!important}
+.report-icon.fail{color:#c65c72!important;background:#2b141d!important}
+.report-copy strong{color:#eee8f1!important}
+.report-copy span{color:#aaa0ae!important}
+.benchmark-card{
+  background:#120f17!important;
+  border-color:#71547f!important;
+}
+.benchmark-value{color:#bda1cf!important}
+.benchmark-label,.benchmark-meta span{color:#aaa0ae!important}
+.benchmark-meta div{background:#1b1521!important;border-color:#493650!important}
+.benchmark-meta strong{color:#ece5ef!important}
+.text-link,.source-links a,.price-record a,.catalog-directory-links a,.catalog-link{color:#bc9bcc!important}
+.text-link:hover,.catalog-link:hover{color:#e0cae9!important}
+.price-record{background:#121018!important;border-color:#49334f!important}
+.price-record .amount{color:#bd829c!important}
+.catalog-directory{color:#d8cddd!important;background:#121018!important;border-color:#49334f!important}
+.catalog-card{background:#121018!important;border-color:#49334f!important}
+.catalog-category{color:#fff!important;background:#76263e!important;border-color:#a74460!important}
+.catalog-card h3{color:#eee8f1!important}
+.catalog-brand,.catalog-source{color:#aaa0ae!important}
+.catalog-specs span{color:#d7ccdc!important;background:#1b1521!important;border-color:#493650!important}
+.catalog-details{border-top-color:#49334f!important}
+.catalog-details summary{color:#bc9bcc!important}
+.catalog-result-count,.catalog-pagination span{color:#aaa0ae!important}
+.empty-state{color:#b5aabb!important;background:#121018!important;border-color:#654775!important}
+.pc3d-stage{
+  background:#100d15!important;
+  background-image:none!important;
+  border-color:#71547f!important;
+}
+.stage-badge,.stage-focus-label{
+  color:#d3b9dc!important;
+  background:#160f1b!important;
+  border-color:#806493!important;
+}
+.stage-badge span{background:#a3334b!important}
+.stage-help{color:#b0a0b7!important}
+.model-part-picker{background:#121018!important;border-color:#49334f!important}
+.model-picker-heading strong{color:#e2d8e7!important}
+.model-picker-heading span{color:#ad9bb5!important}
+.model-part-button{color:#d3c7d8!important;background:#1a1420!important;border-color:#56405f!important}
+.model-part-button:hover{color:#fff!important;background:#281a31!important;border-color:#8a6b9b!important}
+.model-part-button.active{color:#fff!important;background:#86263d!important;border-color:#b44962!important}
+.bench-symbol{color:#d0b2d9!important;background:#211628!important;border-color:#79588a!important}
+.bench-result strong{color:#bd829c!important}
+.bench-meta{border-top-color:#49334f!important;color:#aaa0ae!important}
+.bench-status{color:#aaa0ae!important}
+.sources-strip{
+  color:#e0d7e4!important;
+  background:#15111b!important;
+  border-color:#4e3658!important;
+  border-left-color:#806493!important;
+}
+.footer{border-top-color:#49334f!important;color:#a899ad!important}
+.toast{color:#fff!important;background:#85243b!important;border-color:#b34962!important}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:#b995ca!important}
+
+/* Keep the overview motion, recolour its indicators for the new palette. */
+.ascii-terminal-panel::before{background:#983149!important;box-shadow:none!important}
+.ascii-terminal-panel::after{border-color:#80649366!important}
+.overview-fan{border-color:#806493!important}
+.overview-fan i{background:#a3334b!important}
+.overview-fan b{background:#b995ca!important}
+.status-orb{background:#a3334b!important;box-shadow:0 0 0 0 #a3334b55!important}
+@keyframes px-art-pulse{
+  0%,100%{text-shadow:0 0 0 #a3334b00}
+  50%{text-shadow:0 0 8px #a3334b26}
+}
+@keyframes px-status-pulse{
+  0%{box-shadow:0 0 0 0 #a3334b55}
+  70%{box-shadow:0 0 0 7px #a3334b00}
+  100%{box-shadow:0 0 0 0 #a3334b00}
+}
