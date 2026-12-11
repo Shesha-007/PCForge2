@@ -62,23 +62,39 @@
     </div>
     <aside class="hero-panel dashboard-panel ascii-terminal-panel">
       <div class="ascii-monitor-head"><span>PIXETRONICS / COMPONENT OVERVIEW</span><span class="overview-fan" aria-hidden="true"><i></i><i></i><i></i><b></b></span><strong><span class="status-orb" aria-hidden="true"></span> READY</strong></div>
-      <pre class="ascii-hero-art" aria-label="ASCII illustration of a desktop computer">
-        .--------------------------------.
-        |  PIXETRONICS // BUILD SYSTEM   |
-        |  ___________________________   |
-        | |                           |  |
-        | |   +-------------------+   |  |
-        | |   | CPU  : READY      |   |  |
-        | |   | GPU  : DETECTED   |   |  |
-        | |   | RAM  : MAPPED     |   |  |
-        | |   | SSD  : MOUNTED    |   |  |
-        | |   +-------------------+   |  |
-        | |___________________________|  |
-        '--------------------------------'
-             ||                  ||
-          ___||__________________||___
-         /____________________________\
-      </pre>
+      <div class="overview-hardware" role="img" aria-label="Animated PC tower with spinning cooling fans, motherboard, memory and graphics card">
+        <div class="hardware-data-line data-line-a"></div>
+        <div class="hardware-data-line data-line-b"></div>
+        <div class="pc-tower">
+          <div class="pc-glass">
+            <div class="pc-mainboard">
+              <div class="pc-cpu"><span>PX</span><small>CPU</small></div>
+              <div class="pc-ram ram-a"></div>
+              <div class="pc-ram ram-b"></div>
+              <div class="pc-gpu"><span>GRAPHICS / RTX</span><i></i></div>
+              <div class="pc-board-trace trace-a"></div>
+              <div class="pc-board-trace trace-b"></div>
+              <div class="pc-board-trace trace-c"></div>
+              <div class="pc-fan-set">
+                <div class="pc-fan"><i></i><i></i><i></i><b></b></div>
+                <div class="pc-fan"><i></i><i></i><i></i><b></b></div>
+                <div class="pc-fan"><i></i><i></i><i></i><b></b></div>
+              </div>
+            </div>
+            <div class="pc-glass-shine"></div>
+          </div>
+          <div class="pc-tower-front">
+            <span class="front-led led-one"></span>
+            <span class="front-led led-two"></span>
+            <span class="front-led led-three"></span>
+            <span class="front-power"></span>
+          </div>
+          <div class="pc-tower-foot"></div>
+        </div>
+        <span class="hardware-callout callout-cpu">CPU / READY</span>
+        <span class="hardware-callout callout-gpu">GPU / ONLINE</span>
+        <span class="hardware-callout callout-cooling">3× COOLING</span>
+      </div>
       <div class="ascii-monitor-foot"><span>BUILD STUDIO</span><span>08 / 08 PARTS</span></div>
       <h2>A closer look at every detail.</h2>
       <p>Configure the parts, inspect detailed component models individually, review GPU benchmark context, and run browser-based performance tests.</p>
