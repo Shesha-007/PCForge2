@@ -1347,3 +1347,20 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px dashed va
   }
   #dashboard .hero-tags span,#dashboard .hero-microstats>div{transition:none!important}
 }
+
+
+
+/* Preserve the terminal bracket labels; avoid replacing them with the sheen pseudo-element. */
+.button:not(.button-quiet)::after{
+  content:" ]"!important;
+  position:static;
+  display:inline;
+  width:auto;height:auto;
+  margin:0;
+  padding:0;
+  background:none;
+  transform:none;
+  animation:none;
+  color:#6da875;
+}
+.button:not(.button-quiet)::before{content:"[ "!important}
