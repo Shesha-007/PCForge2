@@ -64,11 +64,13 @@ These results are not live tests performed on the visitor's PC. CPU correction i
 
 ## Current Game FPS API integration
 
-The Game FPS menu uses FPSHQ's current public API base URL, `https://fpshq.com/api/public/v1/`. The previous `/api/v1/games?page=...` catalogue request has been replaced by:
-- `GET /games?q={game name}` to resolve game slugs;
-- `GET /gpus?q={GPU name}` to resolve GPU slugs;
-- `GET /fps?game={slug}&gpu={slug}&res={resolution}&preset={preset}` for FPS results, with an optional CPU slug when available.
+Pixetronics uses FPSHQ's documented public API base URL: `https://fpshq.com/api/v1/`.
 
-The interface lists 48 curated popular titles locally and also searches the broader FPSHQ game catalogue as the user types. It allows up to 24 games per comparison run. A local title only returns an FPS result when FPSHQ can resolve that title and the selected GPU. Results display the API's measured/model source label, 1% low when available and the FPSHQ result link.
+The documented endpoints used by the Game FPS menu are:
+- `GET /search?q={name}&type=game&limit=10` to find a game's slug;
+- `GET /search?q={name}&type=gpu&limit=10` and `type=cpu` to match the selected hardware;
+- `GET /fps?game={slug}&gpu={slug}&cpu={slug}&res={resolution}&preset={preset}` to request FPS data. The CPU parameter is optional.
 
-FPSHQ documents CORS-enabled browser access without an API key, 60 requests per minute and 10,000 per day, and CC BY 4.0 attribution requirements. The feature links to the individual FPSHQ result page and identifies model values as estimates.
+The interface lists 48 curated popular titles locally and also searches FPSHQ's broader game catalogue as the user types. It allows up to 24 games per comparison run. A local title returns an FPS result only when FPSHQ can resolve that title and the selected GPU. Results use FPSHQ's documented `source` field to distinguish benchmark data from model predictions, and show the 1% low, FPS range and result URL when returned.
+
+FPSHQ documents browser CORS access without an API key, a fair-use rate of about 60 requests per minute, one-hour response caching and CC BY 4.0 attribution. Each result links to its FPSHQ source page; model predictions are labelled as estimates.
