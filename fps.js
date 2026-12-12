@@ -2,7 +2,7 @@
   "use strict";
 
   // FPSHQ's current public API. The older /api/v1/games catalogue route is no longer used here.
-  const API_BASE = "https://fpshq.com/api/public/v1";
+  const API_BASE = "https://fpshq.com/api/v1";
   const GAME_LIMIT = 24;
   const POPULAR_GAMES = [
     "Cyberpunk 2077",
@@ -105,16 +105,28 @@
   }
 
   async function apiGet(path) {
-    const response = await fetch(API_BASE + path, {
-      method: "GET",
-      headers: { "Accept": "application/json" },
-      cache: "default"
-    });
+    let response;
+    try {
+      response = await fetch(API_BASE + path, {
+        method: "GET",
+        headers: { "Accept": "application/json" },
+        cache: "default"
+      });
+    } catch (error) {
+      if (error && (error.name === "TypeError" || error.name === "NetworkError")) {
+        throw new Error("Pixetronics could not connect to FPSHQ. Check your internet connection or browser content blocker, then try again.");
+      }
+      throw error;
+    }
+
     const payload = await response.json().catch(() => null);
     if (!response.ok) {
       const message = payload && (payload.message || payload.error);
       if (response.status === 429) {
-        throw new Error("FPSHQ rate limit reached. Please wait about a minute and try again.");
+        throw new Error("FPSHQ rate limit reached. Wait about a minute before trying again.");
+      }
+      if (response.status === 404) {
+        throw new Error("FPSHQ did not find a matching game or hardware entry for this request.");
       }
       throw new Error(message || "FPSHQ returned HTTP " + response.status + ".");
     }
@@ -292,7 +304,7 @@
 
     setStatus("Searching FPSHQ for “" + normalizedQuery + "”…");
     try {
-      const payload = await apiGet("/games?q=" + encodeURIComponent(normalizedQuery) + "&lang=en");
+      const payload = await apiGet("/search?q=" + encodeURIComponent(normalizedQuery) + "&type=game&limit=10");
       if (requestToken !== remoteSearchToken) return;
       const rows = extractEntities(payload);
       const remote = rows.map(makeRemoteGame);
@@ -343,8 +355,10 @@
   }
 
   async function searchHardware(type, name) {
-    const endpoint = type === "gpu" ? "/gpus?q=" : "/cpus?q=";
-    const payload = await apiGet(endpoint + encodeURIComponent(name) + "&lang=en");
+    const payload = await apiGet(
+      "/search?q=" + encodeURIComponent(name) +
+      "&type=" + encodeURIComponent(type) + "&limit=10"
+    );
     return findBestMatch(extractEntities(payload), name);
   }
 
@@ -373,7 +387,7 @@
 
   async function resolveGameSlug(game) {
     if (game.slug) return game.slug;
-    const payload = await apiGet("/games?q=" + encodeURIComponent(game.name) + "&lang=en");
+    const payload = await apiGet("/search?q=" + encodeURIComponent(game.name) + "&type=game&limit=10");
     const matched = findBestMatch(extractEntities(payload), game.name);
     if (!matched || !matched.slug) {
       throw new Error("FPSHQ has no matching catalogue entry for “" + game.name + "”.");
@@ -389,9 +403,9 @@
   function sourceLabel(result) {
     const source = String(result.source || "").toLowerCase();
     const basis = String(result.basis || "").toLowerCase();
-    if (source === "measured" || basis === "measured") return "Measured result";
-    if (source === "benchmark") return "Published benchmark";
-    return "FPSHQ model estimate";
+    if (source === "benchmark" || basis === "measured") return "Measured benchmark";
+    if (source === "prediction" || basis === "model") return "FPSHQ estimate";
+    return "FPSHQ result";
   }
 
   function safeRange(value) {
@@ -453,7 +467,7 @@
     main.append(number, unit);
     card.append(main);
 
-    const range = safeRange(result.fps_range);
+    const range = safeRange(result.fps_range) || safeRange([result.fps_min, result.fps_max]);
     if (range) {
       const rangeText = document.createElement("p");
       rangeText.className = "fps-range-note";
@@ -468,7 +482,7 @@
 
     const stats = document.createElement("div");
     stats.className = "fps-result-stats";
-    const low = result.low1 ?? result.fps_1pct_low;
+    const low = result.fps_1pct_low ?? result.low1;
     if (low !== undefined && low !== null) stats.append(makeStat("1% LOW", formatFps(low) + " FPS"));
     const verdict = result.verdict && (result.verdict.text || result.verdict.key || result.verdict);
     if (verdict) stats.append(makeStat("VERDICT", String(verdict).replace(/[-_]/g, " ").toUpperCase()));
@@ -482,7 +496,7 @@
 
     const settings = document.createElement("p");
     settings.className = "fps-result-settings";
-    settings.textContent = (result.res || $("fps-resolution").value) + " · " +
+    settings.textContent = (result.resolution || result.res || $("fps-resolution").value) + " · " +
       (result.preset || $("fps-preset").value).toUpperCase() + " preset · " +
       (result.gpu && result.gpu.name ? result.gpu.name : getSelectedOption("gpu").name);
     card.append(settings);
